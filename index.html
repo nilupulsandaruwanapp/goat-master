@@ -1,217 +1,3482 @@
+```html
 <!DOCTYPE html>
 <html lang="si">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#123f32">
-<title>GOAT MASTER | එළු පාලන අධ්‍යාපන මධ්‍යස්ථානය</title>
-<style>
-:root{--bg:#f4f7f3;--surface:#fff;--ink:#17352c;--muted:#718078;--green:#176348;--green2:#247b58;--mint:#e5f3e9;--line:#e2eae3;--gold:#e6b85b;--shadow:0 12px 32px rgba(20,55,42,.08);--radius:18px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans Sinhala","Iskoola Pota",sans-serif;line-height:1.65}button,input,textarea,select{font:inherit}button{cursor:pointer}
-.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:258px;background:#123f32;color:#edf8f0;padding:22px 16px;display:flex;flex-direction:column;z-index:10;overflow:auto}.brand{display:flex;align-items:center;gap:11px;padding:3px 8px 23px;border-bottom:1px solid #ffffff20}.brand-mark{width:43px;height:43px;border-radius:14px;background:linear-gradient(145deg,#d7f0d9,#9bc99e);display:grid;place-items:center;color:#164b37;font-size:25px}.brand strong{display:block;font-size:17px;letter-spacing:1px}.brand small{color:#b9d5c4;font-size:11px}.nav-label{font-size:10px;color:#91b6a3;letter-spacing:1.5px;padding:20px 10px 7px}.nav{display:grid;gap:4px}.nav button{border:0;background:transparent;color:#d8e9df;text-align:left;padding:10px 12px;border-radius:11px;display:flex;align-items:center;gap:11px;font-size:13px}.nav button:hover,.nav button.active{background:#ffffff19;color:#fff}.nav button.active{box-shadow:inset 3px 0 #b6e2a9}.nav .ico{width:20px;text-align:center;font-size:16px}.side-bottom{margin-top:auto;padding:18px 8px 4px;color:#a8c6b4;font-size:11px}.main{margin-left:258px;min-height:100vh}.topbar{height:70px;background:#ffffffd9;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;position:sticky;top:0;z-index:5}.crumb{font-size:13px;color:var(--muted)}.top-actions{display:flex;align-items:center;gap:10px}.icon-btn{border:1px solid var(--line);background:#fff;width:38px;height:38px;border-radius:12px;color:var(--ink)}.profile{display:flex;align-items:center;gap:9px;font-size:12px}.avatar{width:34px;height:34px;border-radius:50%;background:var(--mint);display:grid;place-items:center;color:var(--green);font-weight:800}.content{max-width:1440px;margin:auto;padding:27px 30px 55px}.mobile-brand,.mobile-menu{display:none}.hero{background:linear-gradient(115deg,#123f32,#237451);border-radius:24px;padding:30px;color:white;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"🐐";position:absolute;right:5%;bottom:-40px;font-size:170px;opacity:.13;transform:rotate(-10deg)}.eyebrow{font-size:11px;letter-spacing:1.8px;color:#bde0c8;font-weight:700}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.25;margin:9px 0}.hero p{color:#d8eee0;max-width:650px;font-size:14px;margin:0}.hero-actions{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;position:relative;z-index:1}.btn{border:0;border-radius:11px;padding:10px 15px;font-weight:700;font-size:13px}.btn-primary{background:#d7efc9;color:#164832}.btn-light{background:#ffffff19;color:#fff;border:1px solid #ffffff42}.btn-green{background:var(--green);color:#fff}.btn-soft{background:var(--mint);color:var(--green)}.btn-outline{background:#fff;border:1px solid var(--line);color:var(--ink)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:18px 0 25px}.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow)}.stat-top{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.stat-icon{width:32px;height:32px;border-radius:10px;background:var(--mint);display:grid;place-items:center;font-size:16px}.stat strong{display:block;font-size:25px;margin-top:8px;line-height:1.3}.stat small{color:var(--muted);font-size:11px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:24px 0 13px}.section-head h2{font-size:20px;margin:0}.section-head p{font-size:12px;color:var(--muted);margin:2px 0 0}.link-btn{border:0;background:transparent;color:var(--green);font-size:12px;font-weight:700}.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.quick{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;text-align:left;box-shadow:var(--shadow);color:var(--ink)}.quick:hover,.lesson-card:hover{transform:translateY(-2px);border-color:#a9cdb2}.quick .qicon{font-size:24px}.quick b{display:block;font-size:13px;margin-top:7px}.quick small{color:var(--muted);font-size:11px}.two-col{display:grid;grid-template-columns:1.25fr .75fr;gap:15px}.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:var(--shadow)}.panel h3{margin:0 0 12px;font-size:15px}.progress-row{display:flex;justify-content:space-between;font-size:12px;margin:10px 0 5px}.bar{height:8px;background:#edf2ed;border-radius:30px;overflow:hidden}.bar span{display:block;height:100%;background:linear-gradient(90deg,#247b58,#9bcf8d);border-radius:30px}.tip{background:#fff8e8;border:1px solid #f2e4c2;border-radius:13px;padding:13px;font-size:12px;color:#68532b}.search-wrap{display:flex;gap:9px;margin:18px 0}.search-wrap input,.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:#fff;border-radius:11px;padding:11px 13px;outline:none;color:var(--ink)}input:focus,textarea:focus,select:focus{border-color:#77ad87!important;box-shadow:0 0 0 3px #dff0e3}.search-wrap input{max-width:460px}.chips{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.chip{border:1px solid var(--line);background:#fff;border-radius:30px;padding:6px 11px;font-size:11px;color:var(--muted)}.chip.active{background:var(--mint);color:var(--green);border-color:#b8d8bd}.lesson-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.lesson-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow);transition:.18s;cursor:pointer}.lesson-card .big{font-size:28px}.lesson-card h3{font-size:14px;margin:6px 0 4px}.lesson-card p{font-size:11px;color:var(--muted);margin:0;min-height:38px}.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:10px;color:var(--muted)}.tag{background:var(--mint);color:var(--green);border-radius:20px;padding:3px 8px}.page-title{margin:2px 0 5px;font-size:25px}.muted{color:var(--muted);font-size:13px}.lesson-view{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}.lesson-view h2{margin:0 0 8px;font-size:23px}.lesson-view h3{margin:22px 0 6px;font-size:16px;color:var(--green)}.lesson-view p,.lesson-view li{font-size:13px}.lesson-view ul{padding-left:22px}.callout{padding:13px 15px;border-left:4px solid #4b9b6c;background:#edf7ef;border-radius:8px;font-size:12px;margin:15px 0}.warning{border-left-color:#d4a23c;background:#fff8e8}.lesson-toolbar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:15px}.lesson-toolbar div{display:flex;gap:8px}.field{display:grid;gap:5px;margin:12px 0}.field label{font-size:12px;font-weight:700}.field textarea{min-height:100px;resize:vertical}.calc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.result{padding:13px;background:var(--mint);border-radius:12px;margin-top:12px;color:var(--green);font-weight:700}.quiz-option{display:block;padding:11px;border:1px solid var(--line);border-radius:11px;margin:8px 0;font-size:13px;cursor:pointer}.quiz-option input{margin-right:8px}.quiz-option:has(input:checked){background:var(--mint);border-color:#9bc6a3}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600}.empty{text-align:center;padding:35px;color:var(--muted);font-size:13px}.footer{border-top:1px solid var(--line);margin-top:35px;padding:18px 0;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.footer b{color:var(--ink)}.toast{position:fixed;bottom:20px;right:20px;background:#173f32;color:white;padding:11px 16px;border-radius:12px;font-size:12px;box-shadow:var(--shadow);opacity:0;transform:translateY(10px);transition:.2s;z-index:30;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}.hidden{display:none!important}
-@media(max-width:1050px){.sidebar{width:225px}.main{margin-left:225px}.lesson-grid{grid-template-columns:repeat(2,1fr)}.quick-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:760px){.sidebar{transform:translateX(-100%);transition:.25s;width:270px}.sidebar.open{transform:translateX(0)}.main{margin-left:0}.topbar{height:60px;padding:0 15px}.mobile-menu{display:inline-grid}.content{padding:18px 14px 40px}.stats{grid-template-columns:repeat(2,1fr);gap:9px}.stat{padding:12px}.stat strong{font-size:22px}.hero{padding:23px 19px}.hero:after{font-size:110px;right:-5px}.two-col{grid-template-columns:1fr}.lesson-grid{grid-template-columns:1fr 1fr}.calc-grid{grid-template-columns:1fr}.profile span{display:none}}
-@media(max-width:420px){.lesson-grid{grid-template-columns:1fr}.quick-grid{grid-template-columns:1fr 1fr}.section-head h2{font-size:18px}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GoatPro ERP | එළු ගොවිපළ කළමනාකරණය</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & THEME VARIABLES (Light & Dark Modern Glass/Card UI)
+       ========================================================================== */
+    :root {
+      --bg-canvas: #eef2f6;
+      --bg-glass: rgba(255, 255, 255, 0.88);
+      --bg-card: #ffffff;
+      --bg-subtle: #f8fafc;
+      --border-soft: #e2e8f0;
+      --text-main: #0f172a;
+      --text-sub: #475569;
+      --text-muted: #64748b;
+
+      --emerald: #059669;
+      --emerald-hover: #047857;
+      --emerald-bg: rgba(5, 150, 105, 0.12);
+      --emerald-txt: #065f46;
+
+      --sky: #0284c7;
+      --sky-bg: rgba(2, 132, 199, 0.12);
+      --amber: #d97706;
+      --amber-bg: rgba(217, 119, 6, 0.14);
+      --rose: #e11d48;
+      --rose-bg: rgba(225, 29, 72, 0.12);
+      --violet: #7c3aed;
+      --violet-bg: rgba(124, 58, 237, 0.12);
+
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 6px 20px -4px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 16px 36px -6px rgba(15, 23, 42, 0.14);
+      --r-sm: 10px;
+      --r-md: 16px;
+      --r-lg: 22px;
+      --ease: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    [data-theme="dark"] {
+      --bg-canvas: #070b14;
+      --bg-glass: rgba(15, 23, 42, 0.84);
+      --bg-card: #111827;
+      --bg-subtle: #1e293b;
+      --border-soft: #1f2937;
+      --text-main: #f8fafc;
+      --text-sub: #cbd5e1;
+      --text-muted: #94a3b8;
+
+      --emerald: #10b981;
+      --emerald-hover: #34d399;
+      --emerald-bg: rgba(16, 185, 129, 0.16);
+      --emerald-txt: #6ee7b7;
+
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+      --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.65);
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE TYPOGRAPHY
+       ========================================================================== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Sinhala', 'Noto Sans Tamil', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(16, 185, 129, 0.09), transparent 40%),
+        radial-gradient(circle at 88% 12%, rgba(2, 132, 199, 0.08), transparent 40%),
+        var(--bg-canvas);
+      color: var(--text-main);
+      line-height: 1.55;
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: 0.92rem;
+      color: inherit;
+    }
+
+    /* ==========================================================================
+       3. APP SHELL: SIDEBAR, GLASS TOPBAR & MOBILE BOTTOM NAV
+       ========================================================================== */
+    .shell {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      width: 276px;
+      background: var(--bg-card);
+      border-right: 1px solid var(--border-soft);
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 40;
+      display: flex;
+      flex-direction: column;
+      padding: 1.25rem 1rem;
+      overflow-y: auto;
+      transition: var(--ease);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.4rem 0.6rem 1.15rem;
+      border-bottom: 1px solid var(--border-soft);
+      margin-bottom: 0.9rem;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #059669, #10b981);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-size: 1.4rem;
+      box-shadow: 0 6px 16px rgba(16, 185, 129, 0.28);
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .brand span {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--emerald);
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      flex: 1;
+    }
+
+    .nav-item-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.7rem 0.85rem;
+      border: none;
+      background: transparent;
+      border-radius: var(--r-sm);
+      color: var(--text-sub);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-align: left;
+      cursor: pointer;
+      transition: var(--ease);
+    }
+
+    .nav-item-btn:hover {
+      background: var(--bg-subtle);
+      color: var(--text-main);
+    }
+
+    .nav-item-btn.active {
+      background: var(--emerald-bg);
+      color: var(--emerald-txt);
+    }
+
+    .nav-ico {
+      font-size: 1.12rem;
+      width: 22px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .sidebar-actions {
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .workspace {
+      flex: 1;
+      margin-left: 276px;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--bg-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .mobile-brand-pill {
+      display: none;
+      align-items: center;
+      gap: 0.4rem;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .topbar-title h2 {
+      font-size: 1.18rem;
+      font-weight: 700;
+    }
+
+    .topbar-title p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+    }
+
+    .lang-group {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-pill {
+      border: none;
+      background: transparent;
+      padding: 0.34rem 0.72rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-sub);
+      cursor: pointer;
+      transition: var(--ease);
+    }
+
+    .lang-pill.active {
+      background: var(--emerald);
+      color: #ffffff;
+    }
+
+    .icon-action {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-card);
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--ease);
+    }
+
+    .icon-action:hover {
+      border-color: var(--emerald);
+      color: var(--emerald);
+    }
+
+    .main-container {
+      padding: 1.5rem;
+      max-width: 1440px;
+      width: 100%;
+      margin: 0 auto;
+      flex: 1;
+    }
+
+    /* ==========================================================================
+       4. CARDS, KPI GRIDS, SUB-TABS & BREED GUIDE CARDS
+       ========================================================================== */
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .kpi-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--r-md);
+      padding: 1.15rem 1.25rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      transition: var(--ease);
+    }
+
+    .kpi-box:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .kpi-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .kpi-num {
+      font-size: 1.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .kpi-meta {
+      font-size: 0.76rem;
+      color: var(--text-sub);
+      margin-top: 0.3rem;
+    }
+
+    .kpi-icon-wrap {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .c-emerald { background: var(--emerald-bg); color: var(--emerald); }
+    .c-sky     { background: var(--sky-bg); color: var(--sky); }
+    .c-amber   { background: var(--amber-bg); color: var(--amber); }
+    .c-rose    { background: var(--rose-bg); color: var(--rose); }
+    .c-violet  { background: var(--violet-bg); color: var(--violet); }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--r-md);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 1.25rem;
+    }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .card-head h3 {
+      font-size: 1.04rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .subtab-bar {
+      display: inline-flex;
+      gap: 0.4rem;
+      background: var(--bg-subtle);
+      padding: 0.3rem;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border-soft);
+      margin-bottom: 1.15rem;
+      flex-wrap: wrap;
+    }
+
+    .subtab-btn {
+      border: none;
+      background: transparent;
+      padding: 0.48rem 0.9rem;
+      border-radius: 7px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: var(--text-sub);
+      cursor: pointer;
+      transition: var(--ease);
+    }
+
+    .subtab-btn.active {
+      background: var(--bg-card);
+      color: var(--emerald);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .breed-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--r-md);
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      transition: var(--ease);
+    }
+
+    .breed-card:hover {
+      border-color: var(--emerald);
+      transform: translateY(-2px);
+    }
+
+    .breed-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .breed-name {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .breed-spec {
+      font-size: 0.82rem;
+      color: var(--text-sub);
+    }
+
+    /* ==========================================================================
+       5. FORMS, BUTTONS, TABLES & BADGES
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.58rem 0.95rem;
+      border-radius: var(--r-sm);
+      font-weight: 600;
+      font-size: 0.86rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: var(--ease);
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--emerald);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: var(--emerald-hover);
+    }
+
+    .btn-secondary {
+      background: var(--bg-subtle);
+      border-color: var(--border-soft);
+      color: var(--text-main);
+    }
+    .btn-secondary:hover {
+      border-color: var(--emerald);
+    }
+
+    .btn-danger {
+      background: var(--rose-bg);
+      color: var(--rose);
+      border-color: rgba(225, 29, 72, 0.25);
+    }
+    .btn-danger:hover {
+      background: var(--rose);
+      color: #ffffff;
+    }
+
+    .btn-sm {
+      padding: 0.36rem 0.65rem;
+      font-size: 0.78rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.32rem;
+    }
+
+    .field.span-all {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-sub);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.56rem 0.72rem;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border-soft);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      transition: var(--ease);
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--emerald);
+      background: var(--bg-card);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.16);
+    }
+
+    .checkbox-inline {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-sub);
+      cursor: pointer;
+    }
+
+    .checkbox-inline input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--emerald);
+      cursor: pointer;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border-soft);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.86rem;
+    }
+
+    th {
+      background: var(--bg-subtle);
+      color: var(--text-sub);
+      font-weight: 700;
+      padding: 0.72rem 0.85rem;
+      border-bottom: 1px solid var(--border-soft);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 0.72rem 0.85rem;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: middle;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.2rem 0.58rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .pill-ok   { background: var(--emerald-bg); color: var(--emerald); }
+    .pill-warn { background: var(--amber-bg); color: var(--amber); }
+    .pill-bad  { background: var(--rose-bg); color: var(--rose); }
+    .pill-info { background: var(--sky-bg); color: var(--sky); }
+    .pill-mut  { background: rgba(100, 116, 139, 0.14); color: var(--text-sub); }
+
+    .chart-frame {
+      position: relative;
+      width: 100%;
+      height: 270px;
+    }
+
+    .chart-frame canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .alert-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.8rem 0.9rem;
+      border-radius: var(--r-sm);
+      background: var(--bg-subtle);
+      border-left: 4px solid var(--amber);
+      margin-bottom: 0.65rem;
+    }
+
+    .alert-row.urgent {
+      border-left-color: var(--rose);
+    }
+
+    .alert-row.breeding {
+      border-left-color: var(--violet);
+    }
+
+    /* ==========================================================================
+       6. MODALS, TOASTS & SECTIONS
+       ========================================================================== */
+    .view-section {
+      display: none;
+    }
+    .view-section.active {
+      display: block;
+      animation: fadeUp 0.2s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 60;
+    }
+
+    .modal-bg.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--r-lg);
+      max-width: 600px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 1.4rem;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .toast-stack {
+      position: fixed;
+      bottom: 82px;
+      right: 1.25rem;
+      z-index: 70;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .toast-msg {
+      background: var(--text-main);
+      color: var(--bg-card);
+      padding: 0.72rem 1.05rem;
+      border-radius: var(--r-sm);
+      font-size: 0.84rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* ==========================================================================
+       7. RESPONSIVE MOBILE NAVIGATION & PRINT STYLES
+       ========================================================================== */
+    .bottom-nav {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-soft);
+      z-index: 45;
+      padding: 0.3rem 0.2rem;
+      justify-content: space-around;
+    }
+
+    .bottom-btn {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.12rem;
+      padding: 0.38rem 0.15rem;
+      font-size: 0.65rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .bottom-btn.active {
+      color: var(--emerald);
+      background: var(--emerald-bg);
+    }
+
+    .bottom-btn .b-ico {
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 1024px) {
+      .sidebar {
+        display: none;
+      }
+      .workspace {
+        margin-left: 0;
+        padding-bottom: 74px;
+      }
+      .mobile-brand-pill {
+        display: flex;
+      }
+      .bottom-nav {
+        display: flex;
+      }
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .topbar {
+        padding: 0.75rem 1rem;
+      }
+      .main-container {
+        padding: 1rem;
+      }
+      .kpi-row {
+        grid-template-columns: 1fr 1fr;
+      }
+      .kpi-num {
+        font-size: 1.22rem;
+      }
+    }
+
+    @media print {
+      .sidebar, .topbar, .bottom-nav, .no-print {
+        display: none !important;
+      }
+      .workspace {
+        margin-left: 0 !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+      .card {
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+      }
+    }
+  </style>
 </head>
 <body>
-<div class="app">
-<aside class="sidebar" id="sidebar">
-  <div class="brand"><div class="brand-mark">🐐</div><div><strong>GOAT MASTER</strong><small>එළු පාලන අධ්‍යාපන මධ්‍යස්ථානය</small></div></div>
-  <div class="nav-label">ප්‍රධාන මෙනුව</div>
-  <nav class="nav" id="mainNav">
-    <button class="active" data-page="dashboard"><span class="ico">▦</span> Dashboard</button>
-    <button data-page="lessons"><span class="ico">📚</span> සියලුම පාඩම්</button>
-    <button data-page="breeds"><span class="ico">🐐</span> එළු වර්ග</button>
-    <button data-page="nutrition"><span class="ico">🌿</span> ආහාර හා පෝෂණය</button>
-    <button data-page="health"><span class="ico">✚</span> සෞඛ්‍යය හා රෝග</button>
-    <button data-page="breeding"><span class="ico">🐣</span> අභිජනනය හා පැටවුන්</button>
-    <button data-page="production"><span class="ico">🥛</span> නිෂ්පාදනය</button>
-    <button data-page="business"><span class="ico">📈</span> ව්‍යාපාර කළමනාකරණය</button>
-  </nav>
-  <div class="nav-label">ඉගෙනුම් මෙවලම්</div>
-  <nav class="nav">
-    <button data-page="calculators"><span class="ico">🧮</span> Calculators</button>
-    <button data-page="quiz"><span class="ico">📝</span> Quiz & Exams</button>
-    <button data-page="favorites"><span class="ico">⭐</span> ප්‍රියතම පාඩම්</button>
-    <button data-page="notes"><span class="ico">🗒️</span> මගේ සටහන්</button>
-    <button data-page="glossary"><span class="ico">📖</span> තාක්ෂණික වචන</button>
-    <button data-page="backup"><span class="ico">💾</span> Backup & Restore</button>
-  </nav>
-  <div class="side-bottom">GOAT MASTER v1.0<br>Created for goat education</div>
-</aside>
-<main class="main">
-  <header class="topbar">
-    <div style="display:flex;align-items:center;gap:12px"><button class="icon-btn mobile-menu" id="menuBtn">☰</button><div class="crumb" id="breadcrumb">ප්‍රධාන පිටුව / Dashboard</div></div>
-    <div class="top-actions"><button class="icon-btn" title="සෙවීම" onclick="document.getElementById('globalSearch').focus()">⌕</button><div class="profile"><div class="avatar">GM</div><span>ඉගෙනුම්කරු</span></div></div>
-  </header>
-  <div class="content" id="content"></div>
-</main>
-</div>
-<div class="toast" id="toast"></div>
-<script>
-const lessons=[
-{id:1,cat:"basics",icon:"🐐",title:"එළු පාලනයට හැඳින්වීම",desc:"එළු පාලනයේ මූලික සංකල්ප සහ ගොවිපළ වර්ග.",level:"මූලික",body:[
-["එළු පාලනය යනු කුමක්ද?","එළු පාලනය යනු මස්, කිරි, පැටවුන් සහ අතුරු නිෂ්පාදන ලබාගැනීම සඳහා එළුවන් විද්‍යාත්මකව ඇතිදැඩි කිරීමයි. සාර්ථක පාලනයට සත්ව තේරීම, පෝෂණය, නිවාස, සෞඛ්‍යය, අභිජනනය සහ ව්‍යාපාර කළමනාකරණය එකට සම්බන්ධ වේ."],
-["ගොවිපළ පද්ධති","නිදහස් තෘණ පාලනය, අර්ධ-සීමාගත පාලනය සහ සම්පූර්ණයෙන් කූඩු තුළ පාලනය යන ක්‍රම භාවිත වේ. ඉඩම්, ආහාර සම්පත්, ශ්‍රමය, දේශගුණය සහ සත්ව සුභසාධනය සලකා ක්‍රමය තෝරාගන්න."],
-["සාර්ථකත්වයේ මූලික කරුණු","පිරිසිදු ජලය, සමබර ආහාර, වියළි සහ වාතාශ්‍රය ඇති නිවාස, රෝග වැළැක්වීම, නිවැරදි වාර්තා සහ වෙළඳපොළ සැලැස්ම අත්‍යවශ්‍යය."]
-]},
-{id:2,cat:"breeds",icon:"🧬",title:"එළු වර්ග සහ තේරීම",desc:"දේශීය සහ ජාත්‍යන්තර වර්ග හඳුනාගැනීම.",level:"මධ්‍යම",body:[
-["වර්ග තෝරාගැනීම","ඔබේ අරමුණ—කිරි, මස් හෝ දෙකම—අනුව වර්ගය තෝරන්න. දේශීය දේශගුණයට අනුවර්තනය, රෝග ප්‍රතිරෝධය, ආහාර ලබාගැනීම, ප්‍රජනන ඉතිහාසය සහ සත්වයාගේ සෞඛ්‍යය බලන්න."],
-["Boer","Boer යනු මස් නිෂ්පාදනය සඳහා සංවර්ධනය කළ දකුණු අප්‍රිකානු වර්ගයකි. සාමාන්‍යයෙන් සුදු ශරීරයක් සහ දුඹුරු/රතු පැහැති හිසක් දක්නට ලැබේ. හොඳ වර්ධනයක් සඳහා සමබර පෝෂණය සහ නිසි කළමනාකරණය අවශ්‍යය."],
-["Saanen","Saanen යනු කිරි නිෂ්පාදනයට ප්‍රසිද්ධ ස්විස් වර්ගයකි. බොහෝවිට සුදු හෝ ක්‍රීම් පැහැති වේ. අධික උෂ්ණත්වය සහ තෙතමනය ඇති ප්‍රදේශවල සෙවණ, වාතාශ්‍රය සහ උෂ්ණතා පාලනය වැදගත්ය."],
-["Anglo-Nubian","කිරි සහ මස් යන දෙකටම භාවිත වන වර්ගයකි. දිගු එල්ලෙන කන් සහ උත්තල නාසය කැපී පෙනේ. කිරිවල මේද ප්‍රතිශතය සාපේක්ෂව ඉහළ විය හැකි නමුත් නිෂ්පාදනය සත්වයා සහ පාලනය අනුව වෙනස් වේ."],
-["Jamunapari සහ Alpine","Jamunapari ඉන්දියානු සම්භවයක් ඇති විශාල ශරීරයක් සහ දිගු කන් සහිත වර්ගයකි. Alpine යනු කිරි නිෂ්පාදනයට යොදාගන්නා යුරෝපීය වර්ගයකි. වර්ග නාමයට පමණක් නොව සත්වයාගේ සැබෑ වාර්තාවට ප්‍රමුඛත්වය දෙන්න."]
-]},
-{id:3,cat:"anatomy",icon:"🫀",title:"ශරීර ව්‍යුහය හා ජීර්ණය",desc:"රුමන්, දත්, ශරීර පද්ධති සහ සාමාන්‍ය ලක්ෂණ.",level:"උසස්",body:[
-["රුමන් සත්වයෙක්","එළුවා රුමන් සහිත ජීර්ණ පද්ධතියක් ඇති සත්වයෙකි. ආමාශයට සම්බන්ධ ප්‍රධාන කොටස් හතර රුමන්, රෙටිකුලම්, ඔමසම් සහ ඇබොමසම් වේ."],
-["ක්ෂුද්‍ර ජීවී පැසවීම","රුමන් තුළ ජීවත්වන ක්ෂුද්‍ර ජීවීන් තන්තුමය ආහාර බිඳ දමා සත්වයාට ශක්තිය ලබාදෙන වාෂ්පශීලී මේද අම්ල නිපදවයි. ආහාර වෙනස්කම් ක්‍රමයෙන් සිදු කිරීම වැදගත් වන්නේ මේ නිසාය."],
-["දත් සහ වයස","වයස තක්සේරු කිරීමට පහළ ඉදිරි දත් වෙනස්වීම නිරීක්ෂණය කළ හැක. එහෙත් දත් ගෙවීයාම ආහාර හා පරිසරය අනුව වෙනස් වන බැවින් එය නිශ්චිත වයස් සහතිකයක් නොවේ."]
-]},
-{id:4,cat:"housing",icon:"🏡",title:"ගොවිපළ සහ කූඩු සැලසුම",desc:"ඉඩකඩ, බිම්, වාතාශ්‍රය සහ ආරක්ෂාව.",level:"උසස්",body:[
-["ස්ථානය තෝරාගැනීම","ජලය පහසුවෙන් බැසයන, ගංවතුර අවදානම අඩු, පිරිසිදු ජලය ලබාගත හැකි ස්ථානයක් තෝරන්න. නිවාසය නිවසට, ආහාර ගබඩාවට සහ අපද්‍රව්‍ය ස්ථානයට සුදුසු දුරකින් තබන්න."],
-["වාතාශ්‍රය සහ ආලෝකය","ඇතුළත තෙතමනය, ඇමෝනියා ගන්ධය සහ දූවිලි එකතු නොවන ලෙස ස්වාභාවික වාතාශ්‍රය සලසන්න. සෘජු තද වැසි සහ තද සුළං වලින් ආරක්ෂාව දෙන්න."],
-["බිම් සහ ඉඩකඩ","බිම වියළි, ලිස්සන සුළු නොවන සහ පිරිසිදු කළ හැකි විය යුතුය. අවශ්‍ය ඉඩකඩ සත්වයාගේ ප්‍රමාණය, වයස, අං ඇති/නැති බව, කණ්ඩායම් හැසිරීම සහ දේශීය සත්ව සුභසාධන මාර්ගෝපදේශ අනුව තීරණය කරන්න."],
-["කණ්ඩායම් වෙන් කිරීම","පැටවුන්, ගැබ්ගත් මව්වරුන්, පිරිමි සතුන්, රෝගී සතුන් සහ අලුතින් ගෙනා සතුන් සඳහා අවශ්‍ය විට වෙනම කොටස් සකස් කරන්න."]
-]},
-{id:5,cat:"nutrition",icon:"🌿",title:"ආහාර හා පෝෂණ විද්‍යාව",desc:"තණකොළ, ප්‍රෝටීන්, ශක්තිය සහ ඛනිජ.",level:"වෘත්තීය",body:[
-["පෝෂණයේ ප්‍රධාන කොටස්","ජලය, ශක්තිය, ප්‍රෝටීන්, තන්තු, ඛනිජ සහ විටමින් සමබරව ලැබිය යුතුය. අවශ්‍ය ප්‍රමාණය ශරීර බර, වයස, ගැබ් අවධිය, කිරි නිෂ්පාදනය සහ පරිසරය අනුව වෙනස් වේ."],
-["රළු ආහාර","තණකොළ, හොඳ තත්ත්වයේ වියළි පිදුරු සහ සුදුසු කොළ වර්ග රුමන් ක්‍රියාකාරිත්වයට වැදගත්ය. පුස් බැඳුණු, කුණු වූ හෝ රසායනික ද්‍රව්‍යවලින් දූෂිත ආහාර නොදෙන්න."],
-["සාන්ද්‍ර ආහාර","ධාන්‍ය සහ ප්‍රෝටීන් මූලාශ්‍ර අඩංගු ආහාර අවශ්‍ය අවස්ථාවලදී භාවිත කළ හැක. අධික ධාන්‍ය හදිසියේ ලබාදීමෙන් ඇසිඩෝසිස් වැනි ගැටලු ඇතිවිය හැකි බැවින් ආහාර වෙනස්කම් ක්‍රමයෙන් කරන්න."],
-["ඛනිජ සහ ලුණු","කැල්සියම්, පොස්ෆරස් සහ අනෙකුත් අංශු ඛනිජ නිසි අනුපාතයෙන් අවශ්‍ය වේ. බැටළුවන් සඳහා නිපදවූ ඛනිජ මිශ්‍රණ එළුවන්ට ස්වයංක්‍රීයව සුදුසු නොවේ; තඹ ඇතුළු ඛනිජ මට්ටම් විශේෂයෙන් සැලකිලිමත් විය යුතුය."],
-["විෂ සහිත ශාක","නොදන්නා ශාක, පුස් සහිත ආහාර, පළිබෝධනාශක ඉසූ කොළ සහ දූෂිත ජලය වළක්වන්න. සැක සහිත ආහාරයක් කෑ පසු සත්වයා අසනීප වුවහොත් වහාම පශු වෛද්‍ය උපදෙස් ගන්න."]
-]},
-{id:6,cat:"water",icon:"💧",title:"ජලය හා පරිසර කළමනාකරණය",desc:"ජල ගුණාත්මකභාවය, උෂ්ණත්වය සහ අපද්‍රව්‍ය.",level:"මධ්‍යම",body:[
-["පිරිසිදු ජලය","සෑම විටම පිරිසිදු සහ පහසුවෙන් ළඟා විය හැකි ජලය සපයන්න. ජල අවශ්‍යතාව උෂ්ණත්වය, ආහාරයේ තෙතමනය, කිරි නිෂ්පාදනය සහ සත්ව ප්‍රමාණය අනුව වෙනස් වේ."],
-["උෂ්ණතා ආතතිය","සෙවණ, වාතාශ්‍රය සහ සිසිල් ජලය සලසන්න. අධික උණුසුමකදී හුස්ම ගැනීම වේගවත් වීම, ආහාර ගැනීම අඩුවීම සහ දුර්වල වීම නිරීක්ෂණය කරන්න."],
-["අපද්‍රව්‍ය","ගොම සහ තෙත් ඇඳ ඇතිරිලි නිතර ඉවත් කරන්න. කොම්පෝස්ට් කිරීමේදී නිසි උෂ්ණත්වය, තෙතමනය සහ කාලය පවත්වාගන්න."]
-]},
-{id:7,cat:"breeding",icon:"🧬",title:"අභිජනනය සහ තේරීම",desc:"Estrous cycle, පිරිමි සතුන් සහ පරම්පරා.",level:"වෘත්තීය",body:[
-["අභිජනන සැලැස්ම","සෞඛ්‍ය සම්පන්න, හොඳ ශරීර ව්‍යුහයක් ඇති, දන්නා පරම්පරා සහිත සතුන් තෝරන්න. ඉතා ළාබාල, අඩු බර හෝ රෝගී සතුන් අභිජනනයට යොදා නොගන්න."],
-["Estrous cycle","ගැහැණු එළුවාගේ උෂ්ණ චක්‍රය වර්ගය, සමය සහ පරිසරය අනුව වෙනස් වේ. උෂ්ණ ලක්ෂණ ලෙස නොසන්සුන් බව, වලිගය සෙලවීම, පිරිමි සතා සොයීම සහ යෝනි ප්‍රදේශයේ වෙනස්කම් දැකිය හැක."],
-["Inbreeding වැළැක්වීම","සමීප ඥාතීන් අතර අභිජනනයෙන් පරම්පරා දුර්වලතා සහ සෞඛ්‍ය අවදානම් වැඩි විය හැක. පියා, මව සහ පැටවුන්ගේ හඳුනාගැනීමේ වාර්තා තබාගෙන අභිජනන යුගල සැලසුම් කරන්න."],
-["අභිජනන වාර්තා","පිරිමි සතා, ගැහැණු සතා, යුගල කළ දිනය, ගැබ් තහවුරු කිරීම, උපත් දිනය, පැටවුන් ගණන සහ පැටවුන්ගේ බර සටහන් කරන්න."]
-]},
-{id:8,cat:"kids",icon:"🐐",title:"ගැබ් ගැනීම සහ උපත් කළමනාකරණය",desc:"ගැබ් කාලය, උපත් පෙර සහ පසු රැකවරණය.",level:"වෘත්තීය",body:[
-["ගැබ් කාලය","එළුවන්ගේ ගැබ් කාලය සාමාන්‍යයෙන් දින 150ක් පමණ වන අතර සත්වයා සහ පැටවුන් ගණන අනුව වෙනස් විය හැක. දිනයක් පමණක් මත උපත නිශ්චිතව අනාවැකි නොකියන්න."],
-["උපත් පෙර සූදානම","පිරිසිදු, වියළි සහ නිස්කලංක ස්ථානයක් සකස් කරන්න. මවගේ ආහාර ගැනීම, හැසිරීම සහ ශරීර තත්ත්වය නිරීක්ෂණය කරන්න."],
-["අවදානම් ලක්ෂණ","දිගු වේලාවක් ප්‍රගතියක් නැතිව දැඩි උත්සාහ කිරීම, අසාමාන්‍ය පිටවීම්, මව දැඩි ලෙස දුර්වල වීම හෝ පැටවා වැරදි පිහිටීමක් පෙනීම හදිසි පශු වෛද්‍ය සහාය අවශ්‍ය කරයි."],
-["උපතින් පසු","පැටවා හුස්ම ගන්නා බව සහ උණුසුම්ව සිටින බව බලන්න. නාභි ප්‍රදේශය පිරිසිදුව තබාගැනීම සහ ඉක්මනින් කොලස්ට්‍රම් ලබාගැනීම ඉතා වැදගත්ය. නිවැරදි ක්‍රමය පශු වෛද්‍යවරයාගෙන් තහවුරු කරන්න."]
-]},
-{id:9,cat:"kids",icon:"🍼",title:"පැටවුන්ගේ රැකවරණය හා වර්ධනය",desc:"කොලස්ට්‍රම්, කිරිදීම සහ බර නිරීක්ෂණය.",level:"වෘත්තීය",body:[
-["කොලස්ට්‍රම්","උපතින් පසු පළමු කිරි වන කොලස්ට්‍රම් තුළ ප්‍රතිදේහ සහ පෝෂක අඩංගු වේ. පැටවාට හැකි ඉක්මනින් ප්‍රමාණවත් කොලස්ට්‍රම් ලැබීම ජීවිතාරක්ෂක වැදගත්කමක් දරයි."],
-["පැටවා පරීක්ෂා කිරීම","කිරි උරාබීම, නැගී සිටීම, ශරීර උණුසුම, නාභිය සහ මළපහ නිරීක්ෂණය කරන්න. කිරි නොබීම, සීතල වීම හෝ දුර්වල වීම හදිසි උපදෙස් අවශ්‍ය කරයි."],
-["කිරිවලින් ඉවත් කිරීම","වයස පමණක් නොව පැටවාගේ ආහාර ගැනීම, සෞඛ්‍යය සහ වර්ධනය අනුව ක්‍රමයෙන් කිරිවලින් ඉවත් කරන්න. පිරිසිදු ජලය සහ සුදුසු ආරම්භක ආහාර ලබාදෙන්න."],
-["වර්ධන වාර්තා","උපත් බර සහ නියමිත කාල පරතරවල බර සටහන් කරන්න. බර අඩුවීම හෝ වර්ධනය නතර වීමේදී ආහාර, පරපෝෂිත සහ රෝග හේතු සොයන්න."]
-]},
-{id:10,cat:"health",icon:"🩺",title:"රෝග හඳුනාගැනීම හා වැළැක්වීම",desc:"රෝග ලක්ෂණ, ජෛව ආරක්ෂාව සහ හදිසි අවස්ථා.",level:"වෘත්තීය",body:[
-["දිනපතා නිරීක්ෂණය","ආහාර ගැනීම, ජලය පානය, මළපහ, හුස්ම ගැනීම, ඇවිදීම, ඇස් සහ නාසයෙන් පිටවීම් නිරීක්ෂණය කරන්න. සාමාන්‍ය හැසිරීමෙන් වෙනස්වීම මුල් අනතුරු ඇඟවීමක් විය හැක."],
-["පරපෝෂිතයන්","අභ්‍යන්තර පණුවන් සහ බාහිර කිනිතුල්ලන්/උකුණන් වර්ධනයට හා සෞඛ්‍යයට බලපායි. අසීමිතව නිතර පණු බෙහෙත් දීමෙන් ඖෂධ ප්‍රතිරෝධය ඇතිවිය හැකි බැවින් පශු වෛද්‍ය උපදෙස් සහ අවශ්‍ය පරීක්ෂණ අනුව ක්‍රියා කරන්න."],
-["පොදු රෝග ගැටලු","පාචනය, නියුමෝනියාව, කුර ආසාදන, මැස්ටිටිස් සහ පෝෂණ අසමතුලිතතා විවිධ ලක්ෂණ පෙන්විය හැක. එකම ලක්ෂණය රෝගයක් තහවුරු නොකරයි."],
-["ජෛව ආරක්ෂාව","අලුතින් ගෙනා සතුන් නිරීක්ෂණය/වෙන් කිරීම, උපකරණ පිරිසිදු කිරීම, අමුත්තන්ගේ ගමනාගමනය පාලනය සහ මියගිය සතුන් පිළිබඳ නිසි ක්‍රියාමාර්ග රෝග පැතිරීම අඩු කරයි."]
-]},
-{id:11,cat:"health",icon:"💉",title:"එන්නත් හා පශු වෛද්‍ය කළමනාකරණය",desc:"එන්නත් සැලසුම්, ඖෂධ සහ වාර්තා.",level:"වෘත්තීය",body:[
-["එන්නත් සැලැස්ම","එන්නත් වර්ගය සහ කාලසටහන ප්‍රදේශයේ රෝග අවදානම, සත්ව වයස, මවගේ ප්‍රතිශක්තිය සහ භාවිත වන නිෂ්පාදනය අනුව වෙනස් වේ. ශ්‍රී ලංකාවේ ප්‍රදේශයට අදාළ වැඩසටහන පශු වෛද්‍යවරයාගෙන් ලබාගන්න."],
-["ඖෂධ ආරක්ෂාව","ඖෂධයේ ලේබලය, මාත්‍රාව, ලබාදෙන මාර්ගය, ගබඩා කිරීම සහ කිරි/මස් සඳහා withdrawal period පිළිපදින්න. මිනිසුන්ට හෝ වෙනත් සතුන්ට නියම කළ ඖෂධ අනුමානයෙන් භාවිත නොකරන්න."],
-["සෞඛ්‍ය වාර්තා","සත්ව ID, දිනය, ලක්ෂණ, පරීක්ෂණ, ප්‍රතිකාර, ඖෂධ, මාත්‍රාව සහ පශු වෛද්‍ය උපදෙස් සටහන් කරන්න."]
-]},
-{id:12,cat:"production",icon:"🥛",title:"කිරි නිෂ්පාදනය හා ගුණාත්මකභාවය",desc:"කිරි දොවීම, පිරිසිදුකම සහ ගබඩා කිරීම.",level:"උසස්",body:[
-["කිරි දොවීම","කිරි දොවීමට පෙර අත් සහ උපකරණ පිරිසිදු කරන්න. කිරි බුරුල්ල පරීක්ෂා කර පිරිසිදු ක්‍රමයකින් දොවන්න. සෑම දිනකම සමාන වේලාවන් පවත්වාගැනීම උපකාරී වේ."],
-["Mastitis","බුරුල්ල උණුසුම් වීම, ඉදිමීම, වේදනාව හෝ කිරිවල වෙනස්කම් මැස්ටිටිස් සැකයට හේතු විය හැක. පරීක්ෂණ සහ ප්‍රතිකාර සඳහා පශු වෛද්‍ය උපදෙස් ගන්න."],
-["කිරි සුරක්ෂිතතාව","පිරිසිදු ආහාර-ශ්‍රේණියේ භාජන භාවිත කර කිරි ඉක්මනින් සිසිල් කරන්න. අමු කිරිවලින් රෝග පැතිරිය හැකි බැවින් ආරක්ෂිත තාප සැකසුම සහ දේශීය ආහාර නීති අනුගමනය කරන්න."],
-["නිෂ්පාදන වාර්තා","එළු ID, දිනපතා කිරි ප්‍රමාණය, කිරි දොවූ වේලාව, සෞඛ්‍ය ගැටලු සහ ආහාර වෙනස්කම් සටහන් කරන්න."]
-]},
-{id:13,cat:"production",icon:"🥩",title:"මස් නිෂ්පාදනය හා වර්ධනය",desc:"වර්ධන කාර්යක්ෂමතාව සහ නිෂ්පාදන ප්‍රමිතීන්.",level:"උසස්",body:[
-["වර්ධන කළමනාකරණය","ජානමය හැකියාව, ආහාර ගුණාත්මකභාවය, සෞඛ්‍යය සහ පරිසරය වර්ධනයට බලපායි. නිතිපතා බර මැනීමෙන් වර්ධන ප්‍රවණතාව දැනගත හැක."],
-["සත්ව සුභසාධනය","ප්‍රමාණවත් ආහාර, ජලය, ඉඩකඩ, සෙවණ සහ වේදනාව/බිය අවම කිරීම අත්‍යවශ්‍යය. ප්‍රවාහනය සහ හැසිරවීමේදී ආතතිය අඩු කරන්න."],
-["ආහාර සුරක්ෂිතතාව","මස් සඳහා සතුන් සැකසීම අදාළ නීති, පශු පරීක්ෂණ සහ සනීපාරක්ෂක ප්‍රමිතීන් යටතේ කළ යුතුය."]
-]},
-{id:14,cat:"business",icon:"💼",title:"එළු ගොවිපළ ව්‍යාපාරය",desc:"ආරම්භක සැලැස්ම, වියදම්, ආදායම් සහ වෙළඳපොළ.",level:"වෘත්තීය",body:[
-["ව්‍යාපාර සැලැස්ම","නිෂ්පාදන අරමුණ, ඉලක්කගත පාරිභෝගිකයා, ආරම්භක සතුන් ගණන, ආහාර සම්පත්, නිවාස, ශ්‍රමය සහ අලෙවි මාර්ග සලකා ව්‍යාපාර සැලැස්ම සකස් කරන්න."],
-["වියදම් වර්ග","සතුන් මිලදී ගැනීම, කූඩු, වැට, ආහාර, ජලය, පශු වෛද්‍ය සේවා, ප්‍රවාහනය, ශ්‍රමය සහ නඩත්තුව ඇතුළත් කරන්න. ස්ථාවර හා වෙනස්වන වියදම් වෙන්කර සටහන් කරන්න."],
-["ආදායම් සහ අවදානම්","කිරි, පැටවුන්, මස් සතුන් සහ පොහොර ආදායම් විය හැක. මිල වෙනස්වීම, රෝග, මරණ, ආහාර හිඟය සහ වෙළඳපොළ අවදානම් සඳහා මුදල් සංචිතයක් තබන්න."],
-["වාර්තා සහ තීරණ","සෑම සතෙකුටම ID එකක් ලබාදී මිලදී ගැනීම, බර, ප්‍රතිකාර, අභිජනනය, නිෂ්පාදනය සහ විකිණීම සටහන් කරන්න. වාර්තා මත පදනම්ව තීරණ ගන්න."]
-]},
-{id:15,cat:"management",icon:"📊",title:"වෘත්තීය ගොවිපළ කළමනාකරණය",desc:"වාර්තා, කාර්ය සාධන දර්ශක සහ අවදානම්.",level:"වෘත්තීය",body:[
-["සත්ව හඳුනාගැනීම","කන් ටැග් හෝ වෙනත් අනුමත හඳුනාගැනීමේ ක්‍රමයක් භාවිත කර එක් එක් සත්වයාගේ අනන්‍ය ID, උපන් දිනය, දෙමාපියන් සහ සෞඛ්‍ය තොරතුරු සටහන් කරන්න."],
-["කාර්ය සාධන දර්ශක","පැටවුන් බිහිවීමේ අනුපාතය, පැටවුන්ගේ ජීවත්වීම, දෛනික බර වැඩිවීම, කිරි නිෂ්පාදනය, ආහාර පිරිවැය සහ සත්ව මරණ අනුපාතය නිරීක්ෂණය කරන්න."],
-["මාසික සමාලෝචනය","ආදායම්-වියදම්, ආහාර තොග, සෞඛ්‍ය සිදුවීම්, අභිජනන ප්‍රතිඵල සහ විකිණීම් මාසිකව සමාලෝචනය කරන්න."]
-]}
-];
-const categoryNames={all:"සියලුම පාඩම්",basics:"මූලික දැනුම",breeds:"එළු වර්ග",anatomy:"ශරීර ව්‍යුහය",housing:"නිවාස",nutrition:"පෝෂණය",water:"ජලය",breeding:"අභිජනනය",kids:"පැටවුන්",health:"සෞඛ්‍යය",production:"නිෂ්පාදනය",business:"ව්‍යාපාර",management:"කළමනාකරණය"};
-const glossary=[["Rumen","රුමන්","ආහාර පැසවීම සිදුවන ආමාශයේ ප්‍රධාන කොටස."],["Roughage","රළු ආහාර","තන්තු බහුල තණකොළ, පිදුරු වැනි ආහාර."],["Concentrate","සාන්ද්‍ර ආහාර","ශක්තිය හෝ ප්‍රෝටීන් වැඩි ආහාර මිශ්‍රණ."],["Colostrum","පළමු කිරි","උපතින් පසු මවගෙන් ලැබෙන ප්‍රතිදේහ බහුල කිරි."],["Estrous cycle","උෂ්ණ චක්‍රය","ගැහැණු සත්වයාගේ ප්‍රජනන චක්‍රය."],["Mastitis","බුරුළු ප්‍රදාහය","බුරුල්ලේ ඇතිවන ප්‍රදාහ තත්ත්වය."],["Biosecurity","ජෛව ආරක්ෂාව","රෝග ගොවිපළට ඇතුළුවීම හා පැතිරීම අඩු කරන ක්‍රියාමාර්ග."],["ADG","දෛනික බර වැඩිවීම","කාල පරාසයක බර වෙනස දින ගණනින් බෙදූ අගය."],["Withdrawal period","ඉවත් කිරීමේ කාලය","ඖෂධ භාවිතයෙන් පසු කිරි/මස් භාවිතයට පෙර රැඳී සිටිය යුතු කාලය."],["Inbreeding","සමීප ඥාති අභිජනනය","සමීප ඥාති සතුන් අතර අභිජනනය."]];
-const quizQuestions=[
-["එළුවාගේ ආමාශ පද්ධතියේ ප්‍රධාන පැසවීමේ කොටස කුමක්ද?",["අක්මාව","රුමන්","කුඩා අන්ත්‍රය","පෙනහළු"],1,"රුමන් තුළ ක්ෂුද්‍ර ජීවීන් තන්තුමය ආහාර පැසවීම සිදු කරයි."],
-["පැටවෙකුට උපතින් පසු වැදගත්ම පළමු ආහාරය කුමක්ද?",["පිදුරු","ධාන්‍ය","කොලස්ට්‍රම්","ලුණු"],2,"කොලස්ට්‍රම් මගින් ප්‍රතිදේහ සහ වැදගත් පෝෂක ලැබේ."],
-["එළු ගොවිපළක ජෛව ආරක්ෂාවේ අරමුණ කුමක්ද?",["වර්ණ තෝරාගැනීම","රෝග ඇතුළුවීම හා පැතිරීම අඩු කිරීම","කිරි රස වෙනස් කිරීම","අං වර්ධනය"],1,"ජෛව ආරක්ෂාව රෝග අවදානම අඩු කරයි."],
-["එළුවන්ගේ සාමාන්‍ය ගැබ් කාලය ආසන්න වශයෙන් කොපමණද?",["දින 30","දින 90","දින 150","දින 300"],2,"සාමාන්‍යයෙන් දින 150ක් පමණ වන නමුත් වෙනස් විය හැක."],
-["ආහාර වෙනස් කිරීමේදී සුදුසු ක්‍රමය කුමක්ද?",["එකවර සම්පූර්ණයෙන් වෙනස් කිරීම","ක්‍රමයෙන් වෙනස් කිරීම","ජලය නතර කිරීම","රළු ආහාර ඉවත් කිරීම"],1,"ක්‍රමයෙන් වෙනස් කිරීම රුමන් ක්‍රියාකාරිත්වයට උපකාරී වේ."],
-["කිරි දොවීමට පෙර කළ යුතු වැදගත් ක්‍රියාව කුමක්ද?",["උපකරණ පිරිසිදු කිරීම","ආහාර නතර කිරීම","ජලය ඉවත් කිරීම","සත්වයා දිවවීම"],0,"පිරිසිදු අත් සහ උපකරණ කිරි සුරක්ෂිතතාවයට වැදගත්ය."],
-["ADG යන්නෙන් අදහස් වන්නේ කුමක්ද?",["වාර්ෂික කිරි ප්‍රමාණය","දෛනික බර වැඩිවීම","ගැබ් කාලය","ආහාර වර්ගය"],1,"Average Daily Gain යනු දිනකට සාමාන්‍ය බර වැඩිවීමයි."],
-["අලුතින් මිලදී ගත් සතුන් සම්බන්ධයෙන් සුදුසු ක්‍රියාව කුමක්ද?",["වහාම රංචුවට එක් කිරීම","වෙන්කර නිරීක්ෂණය කිරීම","ආහාර නොදීම","සටහන් නොතැබීම"],1,"වෙන්කර නිරීක්ෂණය කිරීම රෝග පැතිරීමේ අවදානම අඩු කරයි."]
-];
-let state=loadState(), currentPage="dashboard", currentLesson=null, quizIndex=0, quizAnswers=[], activeFilter="all";
-function loadState(){try{return JSON.parse(localStorage.getItem("goatMasterData"))||{completed:[],favorites:[],notes:{},quizBest:0,quizLast:0,history:[]}}catch(e){return{completed:[],favorites:[],notes:{},quizBest:0,quizLast:0,history:[]}}}
-function saveState(){localStorage.setItem("goatMasterData",JSON.stringify(state));updateStats()}
-function toast(msg){let el=document.getElementById("toast");el.textContent=msg;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2300)}
-function updateStats(){let p=Math.round(state.completed.length/lessons.length*100);let n=document.getElementById("statDone");if(n)n.textContent=state.completed.length;let pr=document.getElementById("progressMain");if(pr)pr.style.width=p+"%";let pp=document.getElementById("progressPct");if(pp)pp.textContent=p+"%"}
-function navigate(page){currentPage=page;currentLesson=null;document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===page));document.getElementById("sidebar").classList.remove("open");render();window.scrollTo(0,0)}
-document.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>navigate(b.dataset.page)));
-document.getElementById("menuBtn").onclick=()=>document.getElementById("sidebar").classList.toggle("open");
-function shell(title,sub,html){document.getElementById("breadcrumb").textContent="GOAT MASTER / "+title;document.getElementById("content").innerHTML=`<h1 class="page-title">${title}</h1><p class="muted">${sub||""}</p>${html}`}
-function render(){if(currentLesson){renderLesson();return}switch(currentPage){case"dashboard":dashboard();break;case"lessons":lessonList();break;case"breeds":categoryPage("breeds");break;case"nutrition":categoryPage("nutrition");break;case"health":categoryPage("health");break;case"breeding":categoryPage("kids");break;case"production":categoryPage("production");break;case"business":categoryPage("business");break;case"calculators":calculators();break;case"quiz":quizPage();break;case"favorites":favoritesPage();break;case"notes":notesPage();break;case"glossary":glossaryPage();break;case"backup":backupPage();break;default:dashboard()}}
-function dashboard(){let pct=Math.round(state.completed.length/lessons.length*100);let recent=lessons.find(l=>!state.completed.includes(l.id))||lessons[0];document.getElementById("breadcrumb").textContent="GOAT MASTER / Dashboard";document.getElementById("content").innerHTML=`
-<section class="hero"><div class="eyebrow">WELCOME TO GOAT MASTER</div><h1>එළු පාලනය දැනුමෙන්<br>වෘත්තීය මට්ටමට. 🐐</h1><p>එළු වර්ග, පෝෂණය, සෞඛ්‍යය, අභිජනනය සහ ගොවිපළ ව්‍යාපාර කළමනාකරණය පිළිබඳ සිංහල අධ්‍යාපන මධ්‍යස්ථානය.</p><div class="hero-actions"><button class="btn btn-primary" onclick="navigate('lessons')">පාඩම් ආරම්භ කරන්න →</button><button class="btn btn-light" onclick="navigate('quiz')">දැනුම පරීක්ෂා කරන්න</button></div></section>
-<div class="stats"><div class="stat"><div class="stat-top"><span>සම්පූර්ණ පාඩම්</span><span class="stat-icon">📚</span></div><strong>${lessons.length}</strong><small>ප්‍රධාන පාඩම්</small></div><div class="stat"><div class="stat-top"><span>අවසන් කළ</span><span class="stat-icon">✓</span></div><strong id="statDone">${state.completed.length}</strong><small>පාඩම්</small></div><div class="stat"><div class="stat-top"><span>ප්‍රියතම</span><span class="stat-icon">⭐</span></div><strong>${state.favorites.length}</strong><small>සුරැකි පාඩම්</small></div><div class="stat"><div class="stat-top"><span>හොඳම Quiz ලකුණු</span><span class="stat-icon">🏆</span></div><strong>${state.quizBest}%</strong><small>ඔබගේ හොඳම ප්‍රතිඵලය</small></div></div>
-<div class="section-head"><div><h2>ඉක්මන් ප්‍රවේශය</h2><p>ඔබට අවශ්‍ය අංශය තෝරන්න</p></div></div>
-<div class="quick-grid"><button class="quick" onclick="navigate('breeds')"><span class="qicon">🐐</span><b>එළු වර්ග</b><small>විවිධ වර්ග හඳුනාගන්න</small></button><button class="quick" onclick="navigate('nutrition')"><span class="qicon">🌿</span><b>ආහාර හා පෝෂණය</b><small>සමබර ආහාර සැලසුම්</small></button><button class="quick" onclick="navigate('health')"><span class="qicon">🩺</span><b>සෞඛ්‍යය</b><small>රෝග හා වැළැක්වීම</small></button><button class="quick" onclick="navigate('calculators')"><span class="qicon">🧮</span><b>ගණක</b><small>ගොවිපළ ගණනය කිරීම්</small></button></div>
-<div class="two-col"><div><div class="section-head"><div><h2>ඉගෙනුම් ප්‍රගතිය</h2><p>ඔබගේ පාඩම් සම්පූර්ණ කිරීම</p></div><b style="color:var(--green)">${pct}%</b></div><div class="panel"><div class="progress-row"><span>සම්පූර්ණ කළ පාඩම්</span><b id="progressPct">${pct}%</b></div><div class="bar"><span id="progressMain" style="width:${pct}%"></span></div><p class="muted" style="margin-top:13px">${state.completed.length} / ${lessons.length} පාඩම් සම්පූර්ණයි.</p></div><div class="section-head"><div><h2>ඊළඟට ඉගෙනගන්න</h2><p>ඔබගේ ඉගෙනුම දිගටම කරගෙන යන්න</p></div></div><div class="lesson-card" onclick="openLesson(${recent.id})"><span class="big">${recent.icon}</span><h3>${recent.title}</h3><p>${recent.desc}</p><div class="card-meta"><span class="tag">${recent.level}</span><b>පාඩම බලන්න →</b></div></div></div><div><div class="section-head"><div><h2>අද දවසේ උපදෙස</h2><p>ගොවිපළ කළමනාකරණය</p></div></div><div class="panel"><div style="font-size:30px">💡</div><b>දිනපතා නිරීක්ෂණය කරන්න</b><p class="muted">සෑම එළුවෙකුගේම ආහාර ගැනීම, ජලය පානය, හැසිරීම සහ මළපහ නිරීක්ෂණය කිරීම රෝග ලක්ෂණ ඉක්මනින් හඳුනාගැනීමට උපකාරී වේ.</p><button class="btn btn-soft" onclick="navigate('health')">සෞඛ්‍ය පාඩම් →</button></div><div class="tip" style="margin-top:13px">⚠️ මෙම App එක අධ්‍යාපනික තොරතුරු සඳහාය. රෝග, ඖෂධ සහ එන්නත් පිළිබඳ තීරණ සඳහා සුදුසුකම් ලත් පශු වෛද්‍යවරයෙකුගේ උපදෙස් ලබාගන්න.</div></div></div>
-<div class="footer"><span>© GOAT MASTER · අධ්‍යාපනික භාවිතය සඳහා</span><span>Created by <b>Nilupul Sandaruwan</b> · 0779578425</span></div>`}
-function lessonCard(l){return `<article class="lesson-card" onclick="openLesson(${l.id})"><span class="big">${l.icon}</span><h3>${l.title}</h3><p>${l.desc}</p><div class="card-meta"><span class="tag">${l.level}</span><span>${state.completed.includes(l.id)?"✓ සම්පූර්ණයි":"පාඩම බලන්න →"}</span></div></article>`}
-function lessonList(){shell("සියලුම පාඩම්","Professional මට්ටම දක්වා සකස් කළ එළු පාලන පාඩම්.",`<div class="search-wrap"><input id="globalSearch" placeholder="පාඩමක් සොයන්න..." oninput="filterLessons(this.value)"><button class="btn btn-green" onclick="filterLessons(document.getElementById('globalSearch').value)">සොයන්න</button></div><div class="chips" id="lessonFilters">${Object.entries(categoryNames).map(([k,v])=>`<button class="chip ${k===activeFilter?"active":""}" onclick="setFilter('${k}')">${v}</button>`).join("")}</div><div class="lesson-grid" id="lessonGrid">${lessons.map(lessonCard).join("")}</div>`)}
-function setFilter(k){activeFilter=k;lessonList();if(k!=="all")filterLessons(document.getElementById("globalSearch")?.value||"")}
-function filterLessons(q){let list=lessons.filter(l=>(activeFilter==="all"||l.cat===activeFilter)&&(`${l.title} ${l.desc} ${l.level}`).toLowerCase().includes(q.toLowerCase()));document.getElementById("lessonGrid").innerHTML=list.length?list.map(lessonCard).join(""):'<div class="empty">ගැළපෙන පාඩම් හමු නොවීය.</div>'}
-function categoryPage(cat){let list=lessons.filter(l=>l.cat===cat);shell(categoryNames[cat]||"පාඩම්","තෝරාගත් විෂයයට අදාළ පාඩම්.",`<div class="lesson-grid">${list.map(lessonCard).join("")}</div><div class="callout" style="margin-top:18px">මෙම අංශයේ වැඩිදුර පාඩම් සහ උදාහරණ අනුවාද යාවත්කාලීන කිරීමේදී එක් කළ හැක.</div>`)}
-function openLesson(id){currentLesson=lessons.find(l=>l.id===id);renderLesson();window.scrollTo(0,0)}
-function renderLesson(){let l=currentLesson;if(!l)return;document.getElementById("breadcrumb").textContent="GOAT MASTER / පාඩම් / "+l.title;let isFav=state.favorites.includes(l.id),done=state.completed.includes(l.id);document.getElementById("content").innerHTML=`<button class="back" onclick="currentLesson=null;render()">← පාඩම් වෙත ආපසු</button><div class="lesson-toolbar"><div><span class="tag">${l.level}</span><span class="muted"> · පාඩම ${l.id} / ${lessons.length}</span></div><div><button class="btn btn-outline" onclick="toggleFavorite(${l.id})">${isFav?"★ සුරැකි":"☆ ප්‍රියතමයට"}</button><button class="btn btn-soft" onclick="markDone(${l.id})">${done?"✓ සම්පූර්ණයි":"පාඩම සම්පූර්ණ කරන්න"}</button></div></div><article class="lesson-view"><div style="font-size:38px">${l.icon}</div><h2>${l.title}</h2><p class="muted">${l.desc}</p>${l.body.map(([h,p],i)=>`<h3>${i+1}. ${h}</h3><p>${p}</p>`).join("")}<div class="callout">📌 <b>මතක තබාගන්න:</b> නිරීක්ෂණ, නිවැරදි වාර්තා සහ සත්ව සුභසාධනය සාර්ථක එළු පාලනයේ පදනම වේ.</div><div class="callout warning">⚠️ සෞඛ්‍ය, ඖෂධ, එන්නත් සහ උපත් සංකූලතා පිළිබඳ තොරතුරු ප්‍රායෝගිකව යොදාගැනීමට පෙර පශු වෛද්‍ය උපදෙස් ලබාගන්න.</div><div class="lesson-toolbar"><div><button class="btn btn-outline" onclick="prevLesson(${l.id})">← පෙර පාඩම</button><button class="btn btn-outline" onclick="nextLesson(${l.id})">ඊළඟ පාඩම →</button></div><button class="btn btn-green" onclick="markDone(${l.id})">${done?"සම්පූර්ණ කර ඇත":"සම්පූර්ණ කළ ලෙස සලකුණු කරන්න"}</button></div></article>`}
-function prevLesson(id){openLesson(Math.max(1,id-1))}function nextLesson(id){openLesson(Math.min(lessons.length,id+1))}
-function toggleFavorite(id){state.favorites=state.favorites.includes(id)?state.favorites.filter(x=>x!==id):[...state.favorites,id];saveState();toast("ප්‍රියතම ලැයිස්තුව යාවත්කාලීන කළා");renderLesson()}
-function markDone(id){if(!state.completed.includes(id))state.completed.push(id);saveState();toast("පාඩම සම්පූර්ණ කළා!");renderLesson()}
-function favoritesPage(){let list=lessons.filter(l=>state.favorites.includes(l.id));shell("ප්‍රියතම පාඩම්","ඔබ සුරැකි පාඩම්.",list.length?`<div class="lesson-grid">${list.map(lessonCard).join("")}</div>`:'<div class="panel empty">තවම ප්‍රියතම පාඩම් නැත. පාඩමක් විවෘත කර ☆ බොත්තම ඔබන්න.</div>')}
-function notesPage(){let rows=Object.entries(state.notes);shell("මගේ සටහන්","ඔබගේ පෞද්ගලික ඉගෙනුම් සටහන් මෙම Browser එකේ ගබඩා වේ.",`<div class="panel"><div class="field"><label>සටහනේ මාතෘකාව</label><input id="noteTitle" placeholder="උදා: පැටවුන්ගේ පෝෂණය"></div><div class="field"><label>සටහන</label><textarea id="noteText" placeholder="ඔබගේ සටහන මෙහි ලියන්න..."></textarea></div><button class="btn btn-green" onclick="addNote()">සටහන සුරකින්න</button></div><div class="section-head"><div><h2>සුරැකි සටහන් (${rows.length})</h2></div></div>${rows.length?rows.map(([id,n])=>`<div class="panel" style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;gap:10px"><b>${esc(n.title)}</b><button class="link-btn" onclick="deleteNote('${id}')">මකන්න ×</button></div><p class="muted">${esc(n.text).replace(/\\n/g,"<br>")}</p><small class="muted">${new Date(n.date).toLocaleString("si-LK")}</small></div>`).join(""):'<div class="empty">සටහන් තවම නැත.</div>'}`)}
-function addNote(){let title=document.getElementById("noteTitle").value.trim(),textv=document.getElementById("noteText").value.trim();if(!title||!textv){toast("මාතෘකාව සහ සටහන ඇතුළත් කරන්න");return}let id=Date.now().toString();state.notes[id]={title,text:textv,date:new Date().toISOString()};saveState();toast("සටහන සුරැකුවා");notesPage()}
-function deleteNote(id){if(confirm("මෙම සටහන මකන්නද?")){delete state.notes[id];saveState();notesPage()}}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function glossaryPage(){shell("තාක්ෂණික වචන","එළු පාලනයේදී භාවිත වන English සහ සිංහල වචන.",`<div class="search-wrap"><input id="glossSearch" placeholder="වචනයක් සොයන්න..." oninput="filterGloss(this.value)"></div><div class="panel table-wrap"><table><thead><tr><th>English</th><th>සිංහල</th><th>අර්ථය</th></tr></thead><tbody id="glossRows">${glossRows(glossary)}</tbody></table></div>`)}
-function glossRows(arr){return arr.map(x=>`<tr><td><b>${x[0]}</b></td><td>${x[1]}</td><td>${x[2]}</td></tr>`).join("")}
-function filterGloss(q){document.getElementById("glossRows").innerHTML=glossRows(glossary.filter(x=>x.join(" ").toLowerCase().includes(q.toLowerCase())))}
-function calculators(){shell("Professional Calculators","අධ්‍යාපනික ඇස්තමේන්තු සඳහා සරල ගණක මෙවලම්.",`<div class="calc-grid">
-<div class="panel"><h3>📅 ගැබ් කාලය / උපත් දිනය</h3><p class="muted">අභිජනනය සිදු වූ දිනයෙන් දින 150ක් ඇස්තමේන්තු කරයි.</p><div class="field"><label>අභිජනන දිනය</label><input type="date" id="matingDate"></div><button class="btn btn-green" onclick="calcDue()">ගණනය කරන්න</button><div id="dueResult"></div></div>
-<div class="panel"><h3>⚖️ දෛනික බර වැඩිවීම (ADG)</h3><p class="muted">බර වෙනස ÷ දින ගණන.</p><div class="field"><label>ආරම්භක බර (kg)</label><input type="number" id="w1" min="0" step=".01"></div><div class="field"><label>අවසාන බර (kg)</label><input type="number" id="w2" min="0" step=".01"></div><div class="field"><label>දින ගණන</label><input type="number" id="days" min="1"></div><button class="btn btn-green" onclick="calcAdg()">ගණනය කරන්න</button><div id="adgResult"></div></div>
-<div class="panel"><h3>💰 ව්‍යාපාර ලාභය / පාඩුව</h3><div class="field"><label>මුළු ආදායම (රු.)</label><input type="number" id="income" min="0"></div><div class="field"><label>මුළු වියදම (රු.)</label><input type="number" id="expense" min="0"></div><button class="btn btn-green" onclick="calcProfit()">ගණනය කරන්න</button><div id="profitResult"></div></div>
-<div class="panel"><h3>🌿 ආහාර පිරිවැය</h3><div class="field"><label>දිනකට ආහාර ප්‍රමාණය (kg)</label><input type="number" id="feedKg" min="0" step=".01"></div><div class="field"><label>කිලෝවක මිල (රු.)</label><input type="number" id="feedPrice" min="0" step=".01"></div><div class="field"><label>එළුවන් ගණන</label><input type="number" id="goatCount" min="1"></div><button class="btn btn-green" onclick="calcFeed()">ගණනය කරන්න</button><div id="feedResult"></div></div>
-<div class="panel"><h3>🥛 කිරි නිෂ්පාදන සාරාංශය</h3><div class="field"><label>එළු දෙනුන් ගණන</label><input type="number" id="milkers" min="1"></div><div class="field"><label>එළුවෙකුගෙන් දිනකට කිරි (L)</label><input type="number" id="milkEach" min="0" step=".1"></div><div class="field"><label>ලීටරයක විකුණුම් මිල (රු.)</label><input type="number" id="milkPrice" min="0"></div><button class="btn btn-green" onclick="calcMilk()">ගණනය කරන්න</button><div id="milkResult"></div></div>
-<div class="panel"><h3>📈 ප්‍රතිශත වෙනස</h3><div class="field"><label>පැරණි අගය</label><input type="number" id="oldVal"></div><div class="field"><label>නව අගය</label><input type="number" id="newVal"></div><button class="btn btn-green" onclick="calcChange()">ගණනය කරන්න</button><div id="changeResult"></div></div>
-</div><div class="callout warning" style="margin-top:15px">සටහන: ආහාර ප්‍රමාණ ගණකය වියදම ගණනය කිරීමට පමණි. එළුවෙකුට අවශ්‍ය සැබෑ ආහාර ප්‍රමාණය ශරීර බර, වයස, ගැබ්/කිරි අවධිය සහ ආහාරයේ පෝෂක අගය අනුව පෝෂණවේදියෙකු හෝ පශු වෛද්‍යවරයෙකු සමඟ තීරණය කරන්න.</div>`)}
-function val(id){return Number(document.getElementById(id).value)}
-function out(id,msg){document.getElementById(id).innerHTML=`<div class="result">${msg}</div>`}
-function calcDue(){let d=document.getElementById("matingDate").value;if(!d)return toast("දිනය තෝරන්න");let x=new Date(d+"T12:00:00");x.setDate(x.getDate()+150);out("dueResult","ඇස්තමේන්තු උපත් දිනය: "+x.toLocaleDateString("si-LK"))}
-function calcAdg(){let a=val("w1"),b=val("w2"),d=val("days");if(d<=0||b<a)return toast("බර සහ දින නිවැරදිව ඇතුළත් කරන්න");out("adgResult",`දෛනික බර වැඩිවීම: ${((b-a)/d*1000).toFixed(1)} g/day`)}
-function calcProfit(){let n=val("income")-val("expense");out("profitResult",`${n>=0?"ඇස්තමේන්තු ලාභය":"ඇස්තමේන්තු පාඩුව"}: රු. ${Math.abs(n).toLocaleString("en-US")}`)}
-function calcFeed(){let k=val("feedKg"),p=val("feedPrice"),g=val("goatCount");if(g<=0)return toast("එළුවන් ගණන ඇතුළත් කරන්න");let day=k*p*g;out("feedResult",`දිනක වියදම: රු. ${day.toFixed(2)}<br>මාස 30ක ඇස්තමේන්තුව: රු. ${(day*30).toFixed(2)}`)}
-function calcMilk(){let g=val("milkers"),m=val("milkEach"),p=val("milkPrice");let l=g*m;out("milkResult",`දිනක කිරි: ${l.toFixed(2)} L<br>දිනක දළ ආදායම: රු. ${(l*p).toFixed(2)}`)}
-function calcChange(){let a=val("oldVal"),b=val("newVal");if(a===0)return toast("පැරණි අගය ශුන්‍ය විය නොහැක");let p=(b-a)/Math.abs(a)*100;out("changeResult",`වෙනස: ${p.toFixed(2)}% (${p>=0?"වැඩිවීම":"අඩුවීම"})`)}
-function quizPage(){shell("Quiz & Exams","ඔබගේ දැනුම ප්‍රශ්න 8කින් පරීක්ෂා කරන්න.",`<div class="panel"><div style="display:flex;justify-content:space-between;align-items:center"><b>GOAT MASTER Knowledge Test</b><span class="tag">ප්‍රශ්න ${quizQuestions.length}</span></div><p class="muted">සෑම ප්‍රශ්නයකටම එක් පිළිතුරක් තෝරන්න. අවසානයේ ඔබගේ ලකුණු පෙන්වනු ඇත.</p><div class="stats" style="grid-template-columns:repeat(2,1fr)"><div class="stat"><small>හොඳම ලකුණු</small><strong>${state.quizBest}%</strong></div><div class="stat"><small>අවසන් ලකුණු</small><strong>${state.quizLast}%</strong></div></div><button class="btn btn-green" onclick="startQuiz()">Quiz එක ආරම්භ කරන්න →</button></div><div id="quizArea"></div>`)}
-function startQuiz(){quizIndex=0;quizAnswers=[];showQuestion()}
-function showQuestion(){let q=quizQuestions[quizIndex],area=document.getElementById("quizArea");area.innerHTML=`<div class="panel" style="margin-top:14px"><div class="progress-row"><span>ප්‍රශ්නය ${quizIndex+1} / ${quizQuestions.length}</span><b>${Math.round(quizIndex/quizQuestions.length*100)}%</b></div><div class="bar"><span style="width:${quizIndex/quizQuestions.length*100}%"></span></div><h3 style="margin-top:18px">${q[0]}</h3>${q[1].map((a,i)=>`<label class="quiz-option"><input type="radio" name="answer" value="${i}"> ${a}</label>`).join("")}<button class="btn btn-green" style="margin-top:12px" onclick="submitAnswer()">${quizIndex===quizQuestions.length-1?"ප්‍රතිඵල බලන්න":"ඊළඟ ප්‍රශ්නය →"}</button></div>`}
-function submitAnswer(){let a=document.querySelector('input[name="answer"]:checked');if(!a)return toast("පිළිතුරක් තෝරන්න");quizAnswers.push(Number(a.value));quizIndex++;if(quizIndex<quizQuestions.length)showQuestion();else showResults()}
-function showResults(){let correct=quizAnswers.filter((a,i)=>a===quizQuestions[i][2]).length,p=Math.round(correct/quizQuestions.length*100);state.quizLast=p;state.quizBest=Math.max(state.quizBest,p);state.history.unshift({date:new Date().toISOString(),score:p});state.history=state.history.slice(0,20);saveState();document.getElementById("quizArea").innerHTML=`<div class="panel" style="margin-top:14px;text-align:center"><div style="font-size:42px">${p>=75?"🏆":"📘"}</div><h2>ඔබගේ ප්‍රතිඵලය</h2><strong style="font-size:42px;color:var(--green)">${p}%</strong><p class="muted">නිවැරදි පිළිතුරු ${correct} / ${quizQuestions.length}</p><button class="btn btn-green" onclick="startQuiz()">නැවත උත්සාහ කරන්න</button><button class="btn btn-outline" onclick="reviewQuiz()" style="margin-left:6px">පිළිතුරු සමාලෝචනය</button></div>`}
-function reviewQuiz(){document.getElementById("quizArea").innerHTML=`<div class="panel" style="margin-top:14px"><h3>පිළිතුරු සමාලෝචනය</h3>${quizQuestions.map((q,i)=>`<div style="padding:12px 0;border-bottom:1px solid var(--line)"><b>${i+1}. ${q[0]}</b><p style="font-size:12px;color:${quizAnswers[i]===q[2]?"#247b58":"#b45b43"}">ඔබේ පිළිතුර: ${q[1][quizAnswers[i]]} ${quizAnswers[i]===q[2]?"✓":"✗"}</p><small class="muted">නිවැරදි පිළිතුර: ${q[1][q[2]]}. ${q[4]}</small></div>`).join("")}</div>`}
-function backupPage(){shell("Backup & Restore","ඔබගේ ඉගෙනුම් ප්‍රගතිය සහ සටහන් වෙනත් Browser එකකට ගෙනයාමට.",`<div class="panel"><h3>💾 Backup Export</h3><p class="muted">ප්‍රියතම පාඩම්, සම්පූර්ණ කළ පාඩම්, සටහන් සහ Quiz ලකුණු JSON ගොනුවක් ලෙස බාගත කරගන්න.</p><button class="btn btn-green" onclick="exportBackup()">Backup බාගත කරන්න</button></div><div class="panel" style="margin-top:14px"><h3>📥 Backup Import</h3><p class="muted">කලින් සුරැකි GOAT MASTER JSON backup ගොනුවක් තෝරන්න. Import කිරීමෙන් දැනට ඇති දත්ත ප්‍රතිස්ථාපනය වේ.</p><input type="file" id="backupFile" accept=".json,application/json"><button class="btn btn-outline" style="margin-top:12px" onclick="importBackup()">Backup Restore කරන්න</button></div><div class="panel" style="margin-top:14px"><h3>🧹 දත්ත කළමනාකරණය</h3><p class="muted">සියලුම දේශීය දත්ත මකා දැමීමට පෙර Backup එකක් ලබාගන්න.</p><button class="btn btn-outline" onclick="resetData()">සියලු දත්ත මකන්න</button></div><div class="callout warning">දත්ත මෙම Browser එකේ පමණක් ගබඩා වේ. Browser history/cache/data මකා දැමීමෙන් දත්ත නැති විය හැක. Backup නිතර ලබාගන්න.</div>`)}
-function exportBackup(){let data={app:"GOAT MASTER",version:1,exportedAt:new Date().toISOString(),state};let blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});let a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="goat-master-backup-"+new Date().toISOString().slice(0,10)+".json";a.click();URL.revokeObjectURL(a.href);toast("Backup ගොනුව සකස් කළා")}
-function importBackup(){let f=document.getElementById("backupFile").files[0];if(!f)return toast("Backup ගොනුවක් තෝරන්න");let r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result);if(d.app!=="GOAT MASTER"||!d.state)throw Error();if(!confirm("දැනට ඇති දත්ත වෙනුවට Backup දත්ත යොදන්නද?"))return;state={completed:Array.isArray(d.state.completed)?d.state.completed:[],favorites:Array.isArray(d.state.favorites)?d.state.favorites:[],notes:d.state.notes||{},quizBest:d.state.quizBest||0,quizLast:d.state.quizLast||0,history:d.state.history||[]};saveState();toast("Backup Restore සාර්ථකයි");backupPage()}catch(e){toast("මෙය වලංගු GOAT MASTER backup එකක් නොවේ")}};r.readAsText(f)}
-function resetData(){if(confirm("ඔබගේ සියලුම ප්‍රගතිය, සටහන් සහ ප්‍රියතම දත්ත මකා දැමීමට විශ්වාසද?")){localStorage.removeItem("goatMasterData");state=loadState();toast("දත්ත මකා දැමුවා");dashboard()}}
-render();
-</script>
+  <div class="shell">
+    <!-- ======================================================================
+         DESKTOP SIDEBAR
+         ====================================================================== -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">🐐</div>
+        <div>
+          <h1 data-i18n="appTitle">එළු ගොවිපළ කළමනාකරණය</h1>
+          <span data-i18n="appSub">Dairy • Meat • Breeding</span>
+        </div>
+      </div>
+
+      <ul class="nav-menu">
+        <li><button class="nav-item-btn active" data-tab="dashboard"><span class="nav-ico">📊</span><span data-i18n="navDash">ප්‍රධාන පුවරුව</span></button></li>
+        <li><button class="nav-item-btn" data-tab="goats"><span class="nav-ico">🐐</span><span data-i18n="navGoats">එළුවන් සහ අභිජනනය</span></button></li>
+        <li><button class="nav-item-btn" data-tab="health"><span class="nav-ico">🩺</span><span data-i18n="navHealth">රෝග, ලක්ෂණ සහ බෙහෙත්</span></button></li>
+        <li><button class="nav-item-btn" data-tab="reports"><span class="nav-ico">📋</span><span data-i18n="navReports">දෛනික සහ මාසික වාර්තා</span></button></li>
+        <li><button class="nav-item-btn" data-tab="efficiency"><span class="nav-ico">📈</span><span data-i18n="navEff">නිෂ්පාදන කාර්යක්ෂමතාව</span></button></li>
+        <li><button class="nav-item-btn" data-tab="accounting"><span class="nav-ico">💰</span><span data-i18n="navAcc">ගොවිපළ ගිණුම්</span></button></li>
+        <li><button class="nav-item-btn" data-tab="risks"><span class="nav-ico">⚠️</span><span data-i18n="navRisk">අවදානම් කළමනාකරණය</span></button></li>
+      </ul>
+
+      <div class="sidebar-actions">
+        <button class="btn btn-secondary btn-sm" id="btnExportJson">💾 <span data-i18n="exportJson">JSON උපස්ථය (Backup)</span></button>
+        <label class="btn btn-secondary btn-sm" style="cursor:pointer; margin:0;">
+          📂 <span data-i18n="importJson">දත්ත ප්‍රතිසාධනය (Restore)</span>
+          <input type="file" id="inputRestoreJson" accept=".json" style="display:none;" />
+        </label>
+        <button class="btn btn-secondary btn-sm" id="btnSeedDemo">🔄 <span data-i18n="loadSample">නියැදි දත්ත පූරණය</span></button>
+      </div>
+    </aside>
+
+    <!-- ======================================================================
+         MAIN WORKSPACE
+         ====================================================================== -->
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="mobile-brand-pill">
+            <span>🐐</span>
+            <span>GoatPro</span>
+          </div>
+          <div class="topbar-title">
+            <h2 id="activePageTitle" data-i18n="navDash">ප්‍රධාන පුවරුව</h2>
+            <p id="activeDateLine"></p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="lang-group" role="group" aria-label="Language Selector">
+            <button class="lang-pill active" data-lang="si">සිංහල</button>
+            <button class="lang-pill" data-lang="ta">தமிழ்</button>
+            <button class="lang-pill" data-lang="en">English</button>
+          </div>
+          <button class="icon-action" id="btnTheme" title="Theme">🌓</button>
+          <button class="icon-action no-print" id="btnOpenDataModal" title="Backup & Data">⚙️</button>
+        </div>
+      </header>
+
+      <main class="main-container">
+        <!-- ==================================================================
+             1. DASHBOARD VIEW
+             ================================================================== -->
+        <section id="view-dashboard" class="view-section active">
+          <div class="kpi-row">
+            <div class="kpi-box">
+              <div>
+                <div class="kpi-title" data-i18n="kpiGoats">මුළු එළුවන් සංඛ්‍යාව</div>
+                <div class="kpi-num" id="kpiGoatCount">0</div>
+                <div class="kpi-meta" id="kpiGoatSub">-</div>
+              </div>
+              <div class="kpi-icon-wrap c-emerald">🐐</div>
+            </div>
+
+            <div class="kpi-box">
+              <div>
+                <div class="kpi-title" data-i18n="kpiMilkMonth">මෙම මස කිරි අස්වැන්න</div>
+                <div class="kpi-num" id="kpiMilkMonthVal">0.0 L</div>
+                <div class="kpi-meta" id="kpiMilkTodaySub">-</div>
+              </div>
+              <div class="kpi-icon-wrap c-sky">🥛</div>
+            </div>
+
+            <div class="kpi-box">
+              <div>
+                <div class="kpi-title" data-i18n="kpiSickGoats">සක්‍රීය රෝගී එළුවන්</div>
+                <div class="kpi-num" id="kpiSickVal" style="color:var(--rose);">0</div>
+                <div class="kpi-meta" id="kpiPregnantSub">-</div>
+              </div>
+              <div class="kpi-icon-wrap c-rose">🩺</div>
+            </div>
+
+            <div class="kpi-box">
+              <div>
+                <div class="kpi-title" data-i18n="kpiProfit">ශුද්ධ ලාභය / අලාභය</div>
+                <div class="kpi-num" id="kpiProfitVal">Rs. 0</div>
+                <div class="kpi-meta" id="kpiCashFlowSub">-</div>
+              </div>
+              <div class="kpi-icon-wrap c-amber">💰</div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-head">
+                <h3>📈 <span data-i18n="chDailyMilk">දෛනික කිරි අස්වැන්න (අවසන් දින 7)</span></h3>
+              </div>
+              <div class="chart-frame">
+                <canvas id="chartDashMilk"></canvas>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h3>📊 <span data-i18n="chFinCompare">ආදායම් vs වියදම්</span></h3>
+              </div>
+              <div class="chart-frame">
+                <canvas id="chartDashFin"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>🔔 <span data-i18n="smartAlerts">අභිජනන, සෞඛ්‍ය (Withdrawal) සහ අවදානම් ඇඟවීම්</span></h3>
+            </div>
+            <div id="dashboardAlertsContainer"></div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             2. GOATS, BREEDING & BREED GUIDE VIEW
+             ================================================================== -->
+        <section id="view-goats" class="view-section">
+          <div class="subtab-bar">
+            <button class="subtab-btn active" data-subtab="registry">🐐 <span data-i18n="subRegistry">එළු ලේඛනය</span></button>
+            <button class="subtab-btn" data-subtab="breeding">🍼 <span data-i18n="subBreeding">අභිජනනය සහ පැටවුන් (Kidding)</span></button>
+            <button class="subtab-btn" data-subtab="breeds">📚 <span data-i18n="subBreedGuide">එළු වර්ග මාර්ගෝපදේශය</span></button>
+          </div>
+
+          <!-- Sub-tab 2A: Goat Registry -->
+          <div id="subtab-registry" class="subtab-panel">
+            <div class="card">
+              <div class="card-head">
+                <h3>➕ <span id="goatFormTitle" data-i18n="addGoatTitle">නව එළුවෙකු ලියාපදිංචි කිරීම</span></h3>
+              </div>
+              <form id="formGoat">
+                <input type="hidden" id="goatEditId" />
+                <div class="form-grid">
+                  <div class="field">
+                    <label data-i18n="lblTag">Tag ID *</label>
+                    <input type="text" id="goatTag" placeholder="GT-001" required />
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblName">නම *</label>
+                    <input type="text" id="goatName" placeholder="සුදු මැණිකේ" required />
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblBreed">එළු වර්ගය (Breed)</label>
+                    <select id="goatBreed">
+                      <option value="Saanen">Saanen (කිරි)</option>
+                      <option value="Alpine">Alpine (කිරි)</option>
+                      <option value="Boer">Boer (මස්)</option>
+                      <option value="Jamnapari">Jamnapari (කිරි + මස්)</option>
+                      <option value="Beetal">Beetal (කිරි + මස්)</option>
+                      <option value="Barbari">Barbari (මස් / කුඩා)</option>
+                      <option value="Kottukachchiya">Kottukachchiya (දේශීය)</option>
+                      <option value="Local Crossbred">Local Crossbred (මිශ්‍ර)</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblSex">ලිංගය (Sex)</label>
+                    <select id="goatSex">
+                      <option value="Doe" data-i18n="sexDoe">ගැහැණු (Doe)</option>
+                      <option value="Buck" data-i18n="sexBuck">පිරිමි (Buck)</option>
+                      <option value="Kid" data-i18n="sexKid">පැටවා (Kid)</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblPurpose">ප්‍රධාන අරමුණ</label>
+                    <select id="goatPurpose">
+                      <option value="Dairy" data-i18n="purDairy">කිරි (Dairy)</option>
+                      <option value="Meat" data-i18n="purMeat">මස් (Meat)</option>
+                      <option value="Breeding" data-i18n="purBreeding">අභිජනනය (Breeding)</option>
+                      <option value="Dual" data-i18n="purDual">කිරි සහ මස් (Dual)</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblDob">උපන් / මිලදී ගත් දිනය</label>
+                    <input type="date" id="goatDob" />
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblWeightKg">බර (kg)</label>
+                    <input type="number" step="0.1" id="goatWeight" placeholder="42.5" />
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblDamSire">මව / පියා Tag ID</label>
+                    <input type="text" id="goatPedigree" placeholder="Dam: GT-002, Sire: GT-B01" />
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblGoatStatus">තත්ත්වය</label>
+                    <select id="goatStatus">
+                      <option value="Lactating" data-i18n="gsLactating">කිරි දෙන (Lactating)</option>
+                      <option value="Pregnant" data-i18n="gsPregnant">ගැබ්බර (Pregnant)</option>
+                      <option value="Active" data-i18n="gsActive">සක්‍රීය / වර්ධනය (Active)</option>
+                      <option value="Dry" data-i18n="gsDry">වියළි කාලය (Dry)</option>
+                      <option value="Sick" data-i18n="gsSick">රෝගී (Sick)</option>
+                      <option value="Sold" data-i18n="gsSold">විකුණන ලදී (Sold)</option>
+                    </select>
+                  </div>
+                </div>
+                <div style="margin-top:1rem; display:flex; gap:0.5rem; flex-wrap:wrap;">
+                  <button type="submit" class="btn btn-primary">💾 <span data-i18n="btnSaveGoat">එළුවා සුරකින්න</span></button>
+                  <button type="button" class="btn btn-secondary" id="btnCancelGoatEdit" style="display:none;" data-i18n="btnCancel">අවලංගු කරන්න</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h3>🐐 <span data-i18n="goatListTitle">ලියාපදිංචි එළු ලේඛනය</span></h3>
+                <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                  <input type="text" id="searchGoat" placeholder="Tag / නම / වර්ගය..." style="width:190px;" />
+                  <select id="filterGoatPurpose" style="width:140px;">
+                    <option value="ALL" data-i18n="allPurposes">සියලු අරමුණු</option>
+                    <option value="Dairy">Dairy</option>
+                    <option value="Meat">Meat</option>
+                    <option value="Breeding">Breeding</option>
+                    <option value="Dual">Dual</option>
+                  </select>
+                </div>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th data-i18n="thTag">Tag ID</th>
+                      <th data-i18n="thName">නම</th>
+                      <th data-i18n="thBreed">වර්ගය</th>
+                      <th data-i18n="thSexPurpose">ලිංගය / අරමුණ</th>
+                      <th data-i18n="thWeight">බර (kg)</th>
+                      <th data-i18n="thPedigree">මව / පියා</th>
+                      <th data-i18n="thStatus">තත්ත්වය</th>
+                      <th data-i18n="thActions">ක්‍රියා</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbodyGoats"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-tab 2B: Breeding & Kidding Tracker -->
+          <div id="subtab-breeding" class="subtab-panel" style="display:none;">
+            <div class="card">
+              <div class="card-head">
+                <h3>🍼 <span data-i18n="addBreedingTitle">නව අභිජනන / මුහුන් කිරීමේ සටහන</span></h3>
+              </div>
+              <form id="formBreeding">
+                <div class="form-grid">
+                  <div class="field">
+                    <label data-i18n="lblDoeTag">ගැහැණු එළුවා (Doe Tag) *</label>
+                    <input type="text" id="breedDoe" placeholder="GT-001" required />
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblBuckTag">පිරිමි එළුවා (Buck Tag) *</label>
+                    <input type="text" id="breedBuck" placeholder="GT-B01" required />
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblMatingDate">මුහුන් කළ දිනය (Mating Date) *</label>
+                    <input type="date" id="breedMatingDate" required />
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblGestDays">ගැබ් කාලය (දින - සාමාන්‍ය 150)</label>
+                    <input type="number" id="breedGestDays" value="150" min="140" max="160" />
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblBreedStatus">තත්ත්වය</label>
+                    <select id="breedStatus">
+                      <option value="Pregnant" data-i18n="bsPregnant">ගැබ්බර (Pregnant)</option>
+                      <option value="Kidded" data-i18n="bsKidded">පැටවුන් බිහි කර ඇත (Kidded)</option>
+                      <option value="Repeat" data-i18n="bsRepeat">නැවත මුහුන් කළ යුතුයි</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblKidsOutcome">පැටවුන් විස්තර / සටහන්</label>
+                    <input type="text" id="breedOutcome" placeholder="උදා: නිවුන් පැටවුන් 2ක් (1.8kg, 1.9kg)" />
+                  </div>
+                </div>
+                <div style="margin-top:1rem;">
+                  <button type="submit" class="btn btn-primary">💾 <span data-i18n="btnSaveBreeding">අභිජනන වාර්තාව සුරකින්න</span></button>
+                </div>
+              </form>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h3>📅 <span data-i18n="breedingLogTitle">අභිජනන සහ පැටවුන් බිහි කිරීමේ ලේඛනය</span></h3>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th data-i18n="thDoe">Doe</th>
+                      <th data-i18n="thBuck">Buck</th>
+                      <th data-i18n="thMating">මුහුන් දිනය</th>
+                      <th data-i18n="thExpKidding">අපේක්ෂිත දිනය (+150d)</th>
+                      <th data-i18n="thStatus">තත්ත්වය</th>
+                      <th data-i18n="thOutcome">පැටවුන් / සටහන්</th>
+                      <th data-i18n="thActions">ක්‍රියා</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbodyBreeding"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-tab 2C: Goat Breed Guide -->
+          <div id="subtab-breeds" class="subtab-panel" style="display:none;">
+            <div class="card">
+              <div class="card-head">
+                <h3>📚 <span data-i18n="breedGuideHeading">ප්‍රධාන එළු වර්ග සහ ලක්ෂණ (Goat Breeds Guide)</span></h3>
+              </div>
+              <div class="grid-3" id="breedCardsGrid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             3. ILLNESS, SYMPTOMS & MEDICATION VIEW (ලෙඩ රෝග, ලක්ෂණ සහ බෙහෙත්)
+             ================================================================== -->
+        <section id="view-health" class="view-section">
+          <div class="card">
+            <div class="card-head">
+              <h3>🩺 <span data-i18n="addHealthTitle">නව රෝග වාර්තාවක් සහ ප්‍රතිකාරයක් ඇතුළත් කිරීම</span></h3>
+            </div>
+            <form id="formHealth">
+              <div class="form-grid">
+                <div class="field">
+                  <label data-i18n="lblGoatRef">එළුවා (Tag ID / නම) *</label>
+                  <select id="healthGoatSelect"></select>
+                </div>
+                <div class="field">
+                  <label data-i18n="lblOnsetDate">රෝගය හඳුනාගත් දිනය *</label>
+                  <input type="date" id="healthDate" required />
+                </div>
+                <div class="field">
+                  <label data-i18n="lblDiseaseCat">රෝග කාණ්ඩය</label>
+                  <select id="healthCategory">
+                    <option value="Respiratory / Pneumonia" data-i18n="dcResp">ශ්වසන / නියුමෝනියා (Respiratory)</option>
+                    <option value="Digestive / Bloat / Diarrhea" data-i18n="dcDigest">ආහාර ජීර්ණ / බඩ පිපීම / බඩඑළිය</option>
+                    <option value="Parasites (Internal/External)" data-i18n="dcPara">පණු රෝග / කිනිතුල්ලන්</option>
+                    <option value="Hoof / Foot Rot" data-i18n="dcHoof">පාද රෝග / Foot Rot</option>
+                    <option value="Mastitis / Udder" data-i18n="dcMast">කිරි බුරුලේ රෝග (Mastitis)</option>
+                    <option value="Injury / Wound" data-i18n="dcInj">තුවාල / සීරීම්</option>
+                    <option value="Kidding / Reproductive" data-i18n="dcRepro">පැටවුන් බිහි කිරීමේ ගැටලු</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label data-i18n="lblSeverity">බරපතළකම</label>
+                  <select id="healthSeverity">
+                    <option value="Low" data-i18n="sevLow">අඩු (Low)</option>
+                    <option value="Medium" data-i18n="sevMed">මධ්‍යම (Medium)</option>
+                    <option value="High" data-i18n="sevHigh">ඉහළ (High)</option>
+                    <option value="Critical" data-i18n="sevCrit">අතිශය බරපතල (Critical)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label data-i18n="lblSymptoms">රෝග ලක්ෂණ (Symptoms) *</label>
+                  <input type="text" id="healthSymptoms" placeholder="උදා: උණ, කැස්ස, නාසයෙන් ස්‍රාවය, ආහාර අරුචිය" required />
+                </div>
+                <div class="field">
+                  <label data-i18n="lblMedication">ලබා දුන් බෙහෙත් / ප්‍රතිකාරය *</label>
+                  <input type="text" id="healthMed" placeholder="උදා: Oxytetracycline 2ml IM + Meloxicam" required />
+                </div>
+                <div class="field">
+                  <label data-i18n="lblWithdrawalDays">Withdrawal කාලය (දින - කිරි/මස්)</label>
+                  <input type="number" min="0" id="healthWithdrawal" value="0" placeholder="3" />
+                </div>
+                <div class="field">
+                  <label data-i18n="lblFollowUp">ඊළඟ පරීක්ෂා / බෙහෙත් දිනය</label>
+                  <input type="date" id="healthFollowUp" />
+                </div>
+                <div class="field">
+                  <label data-i18n="lblMedCost">ප්‍රතිකාර වියදම (Rs.)</label>
+                  <input type="number" step="0.01" min="0" id="healthCost" value="0" />
+                </div>
+                <div class="field">
+                  <label data-i18n="lblCaseStatus">ප්‍රතිකාර තත්ත්වය</label>
+                  <select id="healthStatus">
+                    <option value="Active" data-i18n="hsActive">සක්‍රීය ප්‍රතිකාර (Active)</option>
+                    <option value="Recovering" data-i18n="hsRecov">සුව වෙමින් පවතී (Recovering)</option>
+                    <option value="Recovered" data-i18n="hsCured">සම්පූර්ණයෙන් සුවයි (Recovered)</option>
+                  </select>
+                </div>
+                <div class="field span-all">
+                  <label class="checkbox-inline">
+                    <input type="checkbox" id="healthLogToAccounting" checked />
+                    <span data-i18n="chkLogExpense">මෙම ප්‍රතිකාර වියදම ගොවිපළ ගිණුම් (Expenses) වෙතද ස්වයංක්‍රීයව ඇතුළත් කරන්න</span>
+                  </label>
+                </div>
+              </div>
+              <div style="margin-top:1rem;">
+                <button type="submit" class="btn btn-primary">💾 <span data-i18n="btnSaveHealth">රෝග සහ ප්‍රතිකාර වාර්තාව සුරකින්න</span></button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>📋 <span data-i18n="healthLogTitle">රෝග, රෝග ලක්ෂණ සහ බෙහෙත් ලේඛනය</span></h3>
+              <select id="filterHealthStatus" style="width:170px;">
+                <option value="ALL" data-i18n="allStatuses">සියලු තත්ත්වයන්</option>
+                <option value="Active">Active</option>
+                <option value="Recovering">Recovering</option>
+                <option value="Recovered">Recovered</option>
+              </select>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th data-i18n="thDate">දිනය</th>
+                    <th data-i18n="thGoat">එළුවා</th>
+                    <th data-i18n="thDiseaseSym">රෝගය සහ ලක්ෂණ</th>
+                    <th data-i18n="thMed">බෙහෙත් / ප්‍රතිකාරය</th>
+                    <th data-i18n="thWithdraw">Withdrawal</th>
+                    <th data-i18n="thCost">වියදම</th>
+                    <th data-i18n="thStatus">තත්ත්වය</th>
+                    <th data-i18n="thActions">ක්‍රියා</th>
+                  </tr>
+                </thead>
+                <tbody id="tbodyHealth"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             4. DAILY & MONTHLY REPORTS VIEW
+             ================================================================== -->
+        <section id="view-reports" class="view-section">
+          <div class="card no-print">
+            <div class="card-head">
+              <h3>📝 <span data-i18n="dailyLogHeading">දෛනික කිරි, බර සහ ආහාර වාර්තාව</span></h3>
+            </div>
+            <form id="formDaily">
+              <div class="form-grid">
+                <div class="field">
+                  <label data-i18n="lblDate">දිනය *</label>
+                  <input type="date" id="repDate" required />
+                </div>
+                <div class="field">
+                  <label data-i18n="lblGoatOrHerd">එළුවා / රංචුව</label>
+                  <select id="repGoatSelect"></select>
+                </div>
+                <div class="field">
+                  <label data-i18n="lblMilkL">කිරි අස්වැන්න (Liters)</label>
+                  <input type="number" step="0.1" min="0" id="repMilk" value="0" />
+                </div>
+                <div class="field">
+                  <label data-i18n="lblWeightMeas">බර මැනීම (kg - Meat/Growth)</label>
+                  <input type="number" step="0.1" min="0" id="repWeight" placeholder="0" />
+                </div>
+                <div class="field">
+                  <label data-i18n="lblFeedKg">ආහාර / තණකොළ (kg) *</label>
+                  <input type="number" step="0.1" min="0" id="repFeed" required />
+                </div>
+                <div class="field">
+                  <label data-i18n="lblRepNotes">සටහන්</label>
+                  <input type="text" id="repNotes" placeholder="උදෑසන/සවස කිරි හෝ තණකොළ වර්ගය" />
+                </div>
+              </div>
+              <div style="margin-top:1rem;">
+                <button type="submit" class="btn btn-primary">➕ <span data-i18n="btnAddRep">දෛනික වාර්තාව එක් කරන්න</span></button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>📅 <span data-i18n="monthlyRepHeading">මාසික සාරාංශ වාර්තාව</span></h3>
+              <div style="display:flex; gap:0.5rem; flex-wrap:wrap;" class="no-print">
+                <input type="month" id="repMonthSelect" style="width:165px;" />
+                <button class="btn btn-secondary btn-sm" id="btnRepCsv">📥 <span data-i18n="btnCsv">CSV බාගන්න</span></button>
+                <button class="btn btn-secondary btn-sm" onclick="window.print()">🖨️ <span data-i18n="btnPrint">මුද්‍රණය</span></button>
+              </div>
+            </div>
+
+            <div class="kpi-row" style="margin-bottom:1rem;">
+              <div class="kpi-box">
+                <div>
+                  <div class="kpi-title" data-i18n="mMilkTotal">මාසික මුළු කිරි</div>
+                  <div class="kpi-num" id="mMilkVal">0.0 L</div>
+                </div>
+                <div class="kpi-icon-wrap c-sky">🥛</div>
+              </div>
+              <div class="kpi-box">
+                <div>
+                  <div class="kpi-title" data-i18n="mAvgMilk">දෛනික සාමාන්‍ය කිරි</div>
+                  <div class="kpi-num" id="mAvgMilkVal">0.0 L</div>
+                </div>
+                <div class="kpi-icon-wrap c-emerald">📊</div>
+              </div>
+              <div class="kpi-box">
+                <div>
+                  <div class="kpi-title" data-i18n="mFeedTotal">මුළු ආහාර (kg)</div>
+                  <div class="kpi-num" id="mFeedVal">0.0 kg</div>
+                </div>
+                <div class="kpi-icon-wrap c-amber">🌿</div>
+              </div>
+              <div class="kpi-box">
+                <div>
+                  <div class="kpi-title" data-i18n="mLatestWeight">නවතම බර (kg)</div>
+                  <div class="kpi-num" id="mLatestWeightVal">- kg</div>
+                </div>
+                <div class="kpi-icon-wrap c-violet">⚖️</div>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th data-i18n="thDate">දිනය</th>
+                    <th data-i18n="thGoat">එළුවා / රංචුව</th>
+                    <th data-i18n="thMilk">කිරි (L)</th>
+                    <th data-i18n="thWeight">බර (kg)</th>
+                    <th data-i18n="thFeed">ආහාර (kg)</th>
+                    <th data-i18n="thNotes">සටහන්</th>
+                    <th class="no-print" data-i18n="thActions">ක්‍රියා</th>
+                  </tr>
+                </thead>
+                <tbody id="tbodyDaily"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             5. PRODUCTION EFFICIENCY VIEW
+             ================================================================== -->
+        <section id="view-efficiency" class="view-section">
+          <div class="kpi-row">
+            <div class="kpi-box">
+              <div>
+                <div class="kpi-title" data-i18n="effRatio">ආහාර 1kg කට කිරි (L/kg)</div>
+                <div class="kpi-num" id="effRatioVal">0.00</div>
+                <div class="kpi-meta" data-i18n="effRatioSub">Milk Liters per kg Feed</div>
+              </div>
+              <div class="kpi-icon-wrap c-emerald">⚡</div>
+            </div>
+            <div class="kpi-box">
+              <div>
+                <div class="kpi-title" data-i18n="effPerGoat">කිරි දෙන එළුවෙකුට සාමාන්‍යය</div>
+                <div class="kpi-num" id="effPerGoatVal">0.0 L</div>
+                <div class="kpi-meta" data-i18n="effPerGoatSub">Avg Daily Yield per Lactating Doe</div>
+              </div>
+              <div class="kpi-icon-wrap c-sky">🐐</div>
+            </div>
+            <div class="kpi-box">
+              <div>
+                <div class="kpi-title" data-i18n="effMedBurden">මුළු ප්‍රතිකාර වියදම</div>
+                <div class="kpi-num" id="effMedCostVal">Rs. 0</div>
+                <div class="kpi-meta" data-i18n="effMedSub">Total Health & Medication Cost</div>
+              </div>
+              <div class="kpi-icon-wrap c-rose">💊</div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-head">
+                <h3>⚖️ <span data-i18n="chFeedVsMilk">ආහාර (kg) vs කිරි අස්වැන්න (L)</span></h3>
+              </div>
+              <div class="chart-frame">
+                <canvas id="chartEffFeedMilk"></canvas>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h3>🏆 <span data-i18n="breedRankTitle">එළු වර්ගය (Breed) අනුව කිරි අස්වැන්න</span></h3>
+              </div>
+              <div class="chart-frame">
+                <canvas id="chartEffBreed"></canvas>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             6. FARM ACCOUNTING VIEW
+             ================================================================== -->
+        <section id="view-accounting" class="view-section">
+          <div class="kpi-row">
+            <div class="kpi-box">
+              <div>
+                <div class="kpi-title" data-i18n="accInc">මුළු ආදායම</div>
+                <div class="kpi-num" id="accIncVal" style="color:var(--emerald);">Rs. 0</div>
+              </div>
+              <div class="kpi-icon-wrap c-emerald">📈</div>
+            </div>
+            <div class="kpi-box">
+              <div>
+                <div class="kpi-title" data-i18n="accExp">මුළු වියදම</div>
+                <div class="kpi-num" id="accExpVal" style="color:var(--rose);">Rs. 0</div>
+              </div>
+              <div class="kpi-icon-wrap c-rose">📉</div>
+            </div>
+            <div class="kpi-box">
+              <div>
+                <div class="kpi-title" data-i18n="accNet">ශුද්ධ ලාභය / අලාභය</div>
+                <div class="kpi-num" id="accNetVal">Rs. 0</div>
+              </div>
+              <div class="kpi-icon-wrap c-sky">🏦</div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-head">
+                <h3>💳 <span data-i18n="addTxTitle">නව ගනුදෙනුවක් ඇතුළත් කිරීම</span></h3>
+              </div>
+              <form id="formTx">
+                <div class="form-grid">
+                  <div class="field">
+                    <label data-i18n="lblDate">දිනය *</label>
+                    <input type="date" id="txDate" required />
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblTxType">වර්ගය</label>
+                    <select id="txType">
+                      <option value="Income" data-i18n="tyIncome">ආදායම (Income)</option>
+                      <option value="Expense" data-i18n="tyExpense">වියදම (Expense)</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblTxCat">කාණ්ඩය</label>
+                    <select id="txCat">
+                      <option value="Goat Milk Sales" data-i18n="cMilkSale">එළු කිරි විකුණුම්</option>
+                      <option value="Meat / Goat Sales" data-i18n="cMeatSale">මස් / එළු විකුණුම්</option>
+                      <option value="Breeding Stock Sales" data-i18n="cBreedSale">අභිජනන පැටවුන් විකුණුම්</option>
+                      <option value="Feed & Fodder" data-i18n="cFeed">ආහාර සහ තණකොළ</option>
+                      <option value="Medicine & Vet" data-i18n="cMed">බෙහෙත් සහ පශු වෛද්‍ය</option>
+                      <option value="Shelter & Labor" data-i18n="cShelter">කූඩු නඩත්තු සහ ශ්‍රමය</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label data-i18n="lblAmount">මුදල (Rs.) *</label>
+                    <input type="number" step="0.01" min="0" id="txAmount" required />
+                  </div>
+                  <div class="field span-all">
+                    <label data-i18n="lblDesc">විස්තරය *</label>
+                    <input type="text" id="txDesc" placeholder="උදා: එළු කිරි ලීටර් 35 විකුණුම" required />
+                  </div>
+                </div>
+                <div style="margin-top:1rem;">
+                  <button type="submit" class="btn btn-primary">💾 <span data-i18n="btnSaveTx">ගනුදෙනුව සුරකින්න</span></button>
+                </div>
+              </form>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h3>🍩 <span data-i18n="chExpCat">කාණ්ඩ අනුව වියදම්</span></h3>
+              </div>
+              <div class="chart-frame">
+                <canvas id="chartExpDonut"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>📒 <span data-i18n="ledgerHeading">ගොවිපළ ගිණුම් ලේඛනය</span></h3>
+              <button class="btn btn-secondary btn-sm" id="btnAccCsv">📥 <span data-i18n="btnCsv">CSV බාගන්න</span></button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th data-i18n="thDate">දිනය</th>
+                    <th data-i18n="thType">වර්ගය</th>
+                    <th data-i18n="thCat">කාණ්ඩය</th>
+                    <th data-i18n="thDesc">විස්තරය</th>
+                    <th data-i18n="thAmount">මුදල (Rs.)</th>
+                    <th data-i18n="thActions">ක්‍රියා</th>
+                  </tr>
+                </thead>
+                <tbody id="tbodyTx"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             7. RISK MANAGEMENT VIEW
+             ================================================================== -->
+        <section id="view-risks" class="view-section">
+          <div class="card">
+            <div class="card-head">
+              <h3>🛡️ <span data-i18n="addRiskTitle">නව අවදානමක් සටහන් කිරීම</span></h3>
+            </div>
+            <form id="formRisk">
+              <div class="form-grid">
+                <div class="field">
+                  <label data-i18n="lblRiskName">අවදානමේ නම *</label>
+                  <input type="text" id="riskTitle" placeholder="උදා: වැසි සමයේ Foot Rot සහ Pneumonia" required />
+                </div>
+                <div class="field">
+                  <label data-i18n="lblRiskCat">අවදානම් කාණ්ඩය</label>
+                  <select id="riskCat">
+                    <option value="Disease & Parasites" data-i18n="rcDis">රෝග සහ පරපෝෂිතයන්</option>
+                    <option value="Rain / Foot Rot / Cold" data-i18n="rcRain">වැසි / තෙතමනය / සීතල</option>
+                    <option value="Fodder & Feed Shortage" data-i18n="rcFeed">තණකොළ සහ ආහාර හිඟය</option>
+                    <option value="Inbreeding Risk" data-i18n="rcInbreed">Inbreeding අවදානම</option>
+                    <option value="Shelter & Theft" data-i18n="rcShelter">කූඩු ආරක්ෂාව / සොරකම්</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label data-i18n="lblLike">සම්භාවිතාව (Likelihood 1-5)</label>
+                  <select id="riskLike">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3" selected>3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label data-i18n="lblImp">බලපෑම (Impact 1-5)</label>
+                  <select id="riskImp">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4" selected>4</option>
+                    <option value="5">5</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label data-i18n="lblRiskSt">තත්ත්වය</label>
+                  <select id="riskStatus">
+                    <option value="Open" data-i18n="rsOpen">විවෘත (Open)</option>
+                    <option value="Monitoring" data-i18n="rsMon">අධීක්ෂණය (Monitoring)</option>
+                    <option value="Mitigated" data-i18n="rsMit">පාලනය කර ඇත (Mitigated)</option>
+                  </select>
+                </div>
+                <div class="field span-all">
+                  <label data-i18n="lblMitPlan">වැළැක්වීමේ සහ පාලන සැලැස්ම (Mitigation Plan) *</label>
+                  <input type="text" id="riskMit" placeholder="උදා: කූඩුවේ බිම වියළිව තබා ගැනීම, Foot bath භාවිතය සහ පණු බෙහෙත් ලබා දීම" required />
+                </div>
+              </div>
+              <div style="margin-top:1rem;">
+                <button type="submit" class="btn btn-primary">🛡️ <span data-i18n="btnSaveRisk">අවදානම සුරකින්න</span></button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>📋 <span data-i18n="riskListTitle">එළු ගොවිපළ අවදානම් ලේඛනය</span></h3>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th data-i18n="thRisk">අවදානම</th>
+                    <th data-i18n="thCat">කාණ්ඩය</th>
+                    <th data-i18n="thScore">ලකුණු</th>
+                    <th data-i18n="thLevel">මට්ටම</th>
+                    <th data-i18n="thMit">පාලන සැලැස්ම</th>
+                    <th data-i18n="thStatus">තත්ත්වය</th>
+                    <th data-i18n="thActions">ක්‍රියා</th>
+                  </tr>
+                </thead>
+                <tbody id="tbodyRisks"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- ======================================================================
+         MOBILE BOTTOM NAV
+         ====================================================================== -->
+    <nav class="bottom-nav">
+      <button class="bottom-btn active" data-tab="dashboard"><span class="b-ico">📊</span><span data-i18n="mDash">පුවරුව</span></button>
+      <button class="bottom-btn" data-tab="goats"><span class="b-ico">🐐</span><span data-i18n="mGoats">එළුවන්</span></button>
+      <button class="bottom-btn" data-tab="health"><span class="b-ico">🩺</span><span data-i18n="mHealth">බෙහෙත්</span></button>
+      <button class="bottom-btn" data-tab="reports"><span class="b-ico">📋</span><span data-i18n="mRep">වාර්තා</span></button>
+      <button class="bottom-btn" data-tab="accounting"><span class="b-ico">💰</span><span data-i18n="mAcc">ගිණුම්</span></button>
+      <button class="bottom-btn" data-tab="risks"><span class="b-ico">⚠️</span><span data-i18n="mRisk">අවදානම්</span></button>
+    </nav>
+  </div>
+
+  <!-- ========================================================================
+       DATA BACKUP & RESET MODAL
+       ======================================================================== -->
+  <div class="modal-bg" id="dataModal">
+    <div class="modal-card">
+      <div class="card-head">
+        <h3>⚙️ <span data-i18n="modalTitle">දත්ත උපස්ථ සහ සැකසුම්</span></h3>
+        <button class="icon-action" id="btnCloseModal">✕</button>
+      </div>
+      <p style="font-size:0.86rem; color:var(--text-sub); margin-bottom:1rem;" data-i18n="modalDesc">
+        සියලුම දත්ත මෙම උපාංගයේ IndexedDB තුළ ගබඩා වේ. JSON Backup ගොනුවක් මඟින් දත්ත සුරක්ෂිතව තබා ගත හැක.
+      </p>
+      <div style="display:flex; flex-direction:column; gap:0.7rem;">
+        <button class="btn btn-primary" id="mBtnExport">💾 <span data-i18n="exportJson">JSON උපස්ථය බාගන්න</span></button>
+        <label class="btn btn-secondary" style="cursor:pointer;">
+          📂 <span data-i18n="importJson">JSON ගොනුවකින් ප්‍රතිසාධනය</span>
+          <input type="file" id="mInputRestore" accept=".json" style="display:none;" />
+        </label>
+        <button class="btn btn-secondary" id="mBtnDemo">🔄 <span data-i18n="loadSample">නියැදි දත්ත පූරණය</span></button>
+        <button class="btn btn-danger" id="mBtnClear">🗑️ <span data-i18n="clearAll">සියලු දත්ත මකන්න</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack"></div>
+
+  <!-- ========================================================================
+       VANILLA JAVASCRIPT ENGINE (I18N + IndexedDB + Charts + All Modules)
+       ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* --------------------------------------------------------------------
+         1. BREED KNOWLEDGE BASE (Dairy, Meat & Breeding)
+         -------------------------------------------------------------------- */
+      const BREED_GUIDE = [
+        {
+          name: 'Saanen',
+          purpose: 'Dairy',
+          origin: 'Switzerland',
+          traitSi: 'ඉහළ කිරි අස්වැන්නක් (දිනකට 2L–3.5L+) ලබා දෙන සුදු පැහැති කිරි එළු වර්ගයකි. සිසිල්/මධ්‍යස්ථ පරිසරයට වඩාත් සුදුසුයි.',
+          traitTa: 'அதிக பால் மகசூல் (தினம் 2L–3.5L+) தரும் வெள்ளை நிற பால் ஆடு. குளிர்/மிதமான காலநிலைக்கு ஏற்றது.',
+          traitEn: 'High-yielding white dairy breed (2L–3.5L+/day). Thrives best in cool or moderate climates.'
+        },
+        {
+          name: 'Alpine',
+          purpose: 'Dairy',
+          origin: 'Alps',
+          traitSi: 'හොඳ කිරි නිෂ්පාදනයක් සහ ශක්තිමත් ශරීර සෞඛ්‍යයක් ඇති, විවිධ දේශගුණවලට අනුවර්තනය විය හැකි කිරි එළු වර්ගයකි.',
+          traitTa: 'நல்ல பால் உற்பத்தி மற்றும் திடமான உடல் ஆரோக்கியம் கொண்ட பால் ஆடு. பல்வேறு சூழல்களுக்கு ஏற்றது.',
+          traitEn: 'Hardy dairy breed with steady milk yield and strong adaptability across varied climates.'
+        },
+        {
+          name: 'Boer',
+          purpose: 'Meat',
+          origin: 'Southern Africa',
+          traitSi: 'වේගවත් මස්/බර වර්ධනයක් සහ මාංශපේශී වර්ධනයක් ඇති ප්‍රසිද්ධ මස් එළු වර්ගයකි. සුදු ශරීරය සහ දුඹුරු හිස.',
+          traitTa: 'வேகமான இறைச்சி மற்றும் எடை வளர்ச்சி கொண்ட பிரபலமான இறைச்சி ஆடு. வெள்ளை உடல், பழுப்பு தலை.',
+          traitEn: 'Premier meat breed known for rapid growth rate, muscle mass, white coat, and brown head.'
+        },
+        {
+          name: 'Jamnapari',
+          purpose: 'Dual',
+          origin: 'India',
+          traitSi: 'දිගු එල්ලා වැටෙන කන් ඇති, කිරි සහ මස් යන දෙකටම (Dual-purpose) සහ අභිජනනයට සුදුසු උණුසුම් දේශගුණයට ඔරොත්තු දෙන වර්ගයකි.',
+          traitTa: 'நீண்ட தொங்கும் காதுகளைக் கொண்ட பால் மற்றும் இறைச்சி (Dual) இரண்டிற்கும் ஏற்ற வெப்பத்தை தாங்கும் இனம்.',
+          traitEn: 'Large dual-purpose dairy & meat breed with long pendulous ears; well-suited to warm climates.'
+        },
+        {
+          name: 'Beetal',
+          purpose: 'Dual',
+          origin: 'Punjab',
+          traitSi: 'කිරි නිෂ්පාදනය, මස් වර්ධනය සහ නිවුන් පැටවුන් බිහි කිරීමේ හැකියාව ඇති අභිජනනයට හිතකර වර්ගයකි.',
+          traitTa: 'பால், இறைச்சி மற்றும் இரட்டை குட்டிகள் ஈனும் திறன் கொண்ட இனப்பெருக்கத்திற்கு ஏற்ற ஆடு.',
+          traitEn: 'Adaptable dual-purpose breed valued for milk, meat, and good prolificacy/breeding.'
+        },
+        {
+          name: 'Barbari',
+          purpose: 'Meat',
+          origin: 'South Asia',
+          traitSi: 'කුඩා හෝ මධ්‍යම ප්‍රමාණයේ, කූඩු තුළ පහසුවෙන් නඩත්තු කළ හැකි සහ ඉක්මනින් ප්‍රජනනය වන මස්/කිරි එළු වර්ගයකි.',
+          traitTa: 'சிறிய/நடுத்தர அளவு, கொட்டகையில் எளிதாக வளர்க்கக்கூடிய மற்றும் விரைவாக இனப்பெருக்கம் செய்யும் இனம்.',
+          traitEn: 'Compact, stall-friendly breed with quick reproduction cycles and good meat/milk balance.'
+        },
+        {
+          name: 'Kottukachchiya',
+          purpose: 'Dual',
+          origin: 'Sri Lanka',
+          traitSi: 'ශ්‍රී ලංකාවේ දේශීය දේශගුණයට, කොළ/පලා වර්ගවලට සහ රෝගවලට හොඳින් ඔරොත්තු දෙන දේශීය එළු වර්ගයකි.',
+          traitTa: 'இலங்கை காலநிலை, தழை தீவனங்கள் மற்றும் நோய்களை நன்கு தாங்கும் உள்நாட்டு ஆட்டு இனம்.',
+          traitEn: 'Sri Lankan indigenous breed with strong heat tolerance, browse adaptability, and disease resilience.'
+        },
+        {
+          name: 'Local Crossbred',
+          purpose: 'Breeding',
+          origin: 'Sri Lanka',
+          traitSi: 'දේශීය එළුවන් සමඟ Boer, Saanen හෝ Jamnapari මුහුන් කිරීමෙන් ලැබෙන, සමබර අස්වැන්නක් සහිත අභිජනන වර්ගයකි.',
+          traitTa: 'உள்நாட்டு ஆடுகளுடன் மேம்பட்ட இனங்களைக் கலந்து உருவாக்கப்படும் சமச்சீரான இனப்பெருக்க ஆடு.',
+          traitEn: 'Crossbred line combining local resilience with improved dairy or meat genetics for breeding.'
+        }
+      ];
+
+      /* --------------------------------------------------------------------
+         2. MULTILINGUAL DICTIONARY (SINHALA / TAMIL / ENGLISH)
+         -------------------------------------------------------------------- */
+      const DICT = {
+        si: {
+          appTitle: 'එළු ගොවිපළ කළමනාකරණය',
+          appSub: 'Dairy • Meat • Breeding',
+          navDash: 'ප්‍රධාන පුවරුව',
+          navGoats: 'එළුවන් සහ අභිජනනය',
+          navHealth: 'රෝග, ලක්ෂණ සහ බෙහෙත්',
+          navReports: 'දෛනික සහ මාසික වාර්තා',
+          navEff: 'නිෂ්පාදන කාර්යක්ෂමතාව',
+          navAcc: 'ගොවිපළ ගිණුම්',
+          navRisk: 'අවදානම් කළමනාකරණය',
+          mDash: 'පුවරුව',
+          mGoats: 'එළුවන්',
+          mHealth: 'බෙහෙත්',
+          mRep: 'වාර්තා',
+          mAcc: 'ගිණුම්',
+          mRisk: 'අවදානම්',
+          exportJson: 'JSON උපස්ථය (Backup)',
+          importJson: 'දත්ත ප්‍රතිසාධනය (Restore)',
+          loadSample: 'නියැදි දත්ත පූරණය',
+          clearAll: 'සියලු දත්ත මකන්න',
+          modalTitle: 'දත්ත උපස්ථ සහ සැකසුම්',
+          modalDesc: 'සියලුම දත්ත මෙම උපාංගයේ IndexedDB තුළ ගබඩා වේ. JSON Backup ගොනුවක් මඟින් දත්ත සුරක්ෂිතව තබා ගත හැක.',
+          kpiGoats: 'මුළු එළුවන් සංඛ්‍යාව',
+          kpiMilkMonth: 'මෙම මස කිරි අස්වැන්න',
+          kpiSickGoats: 'සක්‍රීය රෝගී එළුවන්',
+          kpiProfit: 'ශුද්ධ ලාභය / අලාභය',
+          chDailyMilk: 'දෛනික කිරි අස්වැන්න (අවසන් දින 7)',
+          chFinCompare: 'ආදායම් vs වියදම්',
+          smartAlerts: 'අභිජනන, සෞඛ්‍ය (Withdrawal) සහ අවදානම් ඇඟවීම්',
+          subRegistry: 'එළු ලේඛනය',
+          subBreeding: 'අභිජනනය සහ පැටවුන් (Kidding)',
+          subBreedGuide: 'එළු වර්ග මාර්ගෝපදේශය',
+          addGoatTitle: 'නව එළුවෙකු ලියාපදිංචි කිරීම',
+          editGoatTitle: 'එළු තොරතුරු සංස්කරණය',
+          lblTag: 'Tag ID *',
+          lblName: 'නම *',
+          lblBreed: 'එළු වර්ගය (Breed)',
+          lblSex: 'ලිංගය (Sex)',
+          sexDoe: 'ගැහැණු (Doe)',
+          sexBuck: 'පිරිමි (Buck)',
+          sexKid: 'පැටවා (Kid)',
+          lblPurpose: 'ප්‍රධාන අරමුණ',
+          purDairy: 'කිරි (Dairy)',
+          purMeat: 'මස් (Meat)',
+          purBreeding: 'අභිජනනය (Breeding)',
+          purDual: 'කිරි සහ මස් (Dual)',
+          lblDob: 'උපන් / මිලදී ගත් දිනය',
+          lblWeightKg: 'බර (kg)',
+          lblDamSire: 'මව / පියා Tag ID',
+          lblGoatStatus: 'තත්ත්වය',
+          gsLactating: 'කිරි දෙන (Lactating)',
+          gsPregnant: 'ගැබ්බර (Pregnant)',
+          gsActive: 'සක්‍රීය / වර්ධනය (Active)',
+          gsDry: 'වියළි කාලය (Dry)',
+          gsSick: 'රෝගී (Sick)',
+          gsSold: 'විකුණන ලදී (Sold)',
+          btnSaveGoat: 'එළුවා සුරකින්න',
+          btnCancel: 'අවලංගු කරන්න',
+          goatListTitle: 'ලියාපදිංචි එළු ලේඛනය',
+          allPurposes: 'සියලු අරමුණු',
+          thTag: 'Tag ID',
+          thName: 'නම',
+          thBreed: 'වර්ගය',
+          thSexPurpose: 'ලිංගය / අරමුණ',
+          thWeight: 'බර (kg)',
+          thPedigree: 'මව / පියා',
+          thStatus: 'තත්ත්වය',
+          thActions: 'ක්‍රියා',
+          addBreedingTitle: 'නව අභිජනන / මුහුන් කිරීමේ සටහන',
+          lblDoeTag: 'ගැහැණු එළුවා (Doe Tag) *',
+          lblBuckTag: 'පිරිමි එළුවා (Buck Tag) *',
+          lblMatingDate: 'මුහුන් කළ දිනය (Mating Date) *',
+          lblGestDays: 'ගැබ් කාලය (දින - සාමාන්‍ය 150)',
+          lblBreedStatus: 'තත්ත්වය',
+          bsPregnant: 'ගැබ්බර (Pregnant)',
+          bsKidded: 'පැටවුන් බිහි කර ඇත (Kidded)',
+          bsRepeat: 'නැවත මුහුන් කළ යුතුයි',
+          lblKidsOutcome: 'පැටවුන් විස්තර / සටහන්',
+          btnSaveBreeding: 'අභිජනන වාර්තාව සුරකින්න',
+          breedingLogTitle: 'අභිජනන සහ පැටවුන් බිහි කිරීමේ ලේඛනය',
+          thDoe: 'Doe',
+          thBuck: 'Buck',
+          thMating: 'මුහුන් දිනය',
+          thExpKidding: 'අපේක්ෂිත දිනය (+150d)',
+          thOutcome: 'පැටවුන් / සටහන්',
+          breedGuideHeading: 'ප්‍රධාන එළු වර්ග සහ ලක්ෂණ (Goat Breeds Guide)',
+          addHealthTitle: 'නව රෝග වාර්තාවක් සහ ප්‍රතිකාරයක් ඇතුළත් කිරීම',
+          lblGoatRef: 'එළුවා (Tag ID / නම) *',
+          lblOnsetDate: 'රෝගය හඳුනාගත් දිනය *',
+          lblDiseaseCat: 'රෝග කාණ්ඩය',
+          dcResp: 'ශ්වසන / නියුමෝනියා (Respiratory)',
+          dcDigest: 'ආහාර ජීර්ණ / බඩ පිපීම / බඩඑළිය',
+          dcPara: 'පණු රෝග / කිනිතුල්ලන්',
+          dcHoof: 'පාද රෝග / Foot Rot',
+          dcMast: 'කිරි බුරුලේ රෝග (Mastitis)',
+          dcInj: 'තුවාල / සීරීම්',
+          dcRepro: 'පැටවුන් බිහි කිරීමේ ගැටලු',
+          lblSeverity: 'බරපතළකම',
+          sevLow: 'අඩු (Low)',
+          sevMed: 'මධ්‍යම (Medium)',
+          sevHigh: 'ඉහළ (High)',
+          sevCrit: 'අතිශය බරපතල (Critical)',
+          lblSymptoms: 'රෝග ලක්ෂණ (Symptoms) *',
+          lblMedication: 'ලබා දුන් බෙහෙත් / ප්‍රතිකාරය *',
+          lblWithdrawalDays: 'Withdrawal කාලය (දින - කිරි/මස්)',
+          lblFollowUp: 'ඊළඟ පරීක්ෂා / බෙහෙත් දිනය',
+          lblMedCost: 'ප්‍රතිකාර වියදම (Rs.)',
+          lblCaseStatus: 'ප්‍රතිකාර තත්ත්වය',
+          hsActive: 'සක්‍රීය ප්‍රතිකාර (Active)',
+          hsRecov: 'සුව වෙමින් පවතී (Recovering)',
+          hsCured: 'සම්පූර්ණයෙන් සුවයි (Recovered)',
+          chkLogExpense: 'මෙම ප්‍රතිකාර වියදම ගොවිපළ ගිණුම් (Expenses) වෙතද ස්වයංක්‍රීයව ඇතුළත් කරන්න',
+          btnSaveHealth: 'රෝග සහ ප්‍රතිකාර වාර්තාව සුරකින්න',
+          healthLogTitle: 'රෝග, රෝග ලක්ෂණ සහ බෙහෙත් ලේඛනය',
+          allStatuses: 'සියලු තත්ත්වයන්',
+          thDate: 'දිනය',
+          thGoat: 'එළුවා',
+          thDiseaseSym: 'රෝගය සහ ලක්ෂණ',
+          thMed: 'බෙහෙත් / ප්‍රතිකාරය',
+          thWithdraw: 'Withdrawal',
+          thCost: 'වියදම',
+          dailyLogHeading: 'දෛනික කිරි, බර සහ ආහාර වාර්තාව',
+          lblGoatOrHerd: 'එළුවා / රංචුව',
+          lblMilkL: 'කිරි අස්වැන්න (Liters)',
+          lblWeightMeas: 'බර මැනීම (kg - Meat/Growth)',
+          lblFeedKg: 'ආහාර / තණකොළ (kg) *',
+          lblRepNotes: 'සටහන්',
+          btnAddRep: 'දෛනික වාර්තාව එක් කරන්න',
+          monthlyRepHeading: 'මාසික සාරාංශ වාර්තාව',
+          btnCsv: 'CSV බාගන්න',
+          btnPrint: 'මුද්‍රණය',
+          mMilkTotal: 'මාසික මුළු කිරි',
+          mAvgMilk: 'දෛනික සාමාන්‍ය කිරි',
+          mFeedTotal: 'මුළු ආහාර (kg)',
+          mLatestWeight: 'නවතම බර (kg)',
+          thMilk: 'කිරි (L)',
+          thFeed: 'ආහාර (kg)',
+          thNotes: 'සටහන්',
+          effRatio: 'ආහාර 1kg කට කිරි (L/kg)',
+          effRatioSub: 'Milk Liters per kg Feed',
+          effPerGoat: 'කිරි දෙන එළුවෙකුට සාමාන්‍යය',
+          effPerGoatSub: 'Avg Daily Yield per Lactating Doe',
+          effMedBurden: 'මුළු ප්‍රතිකාර වියදම',
+          effMedSub: 'Total Health & Medication Cost',
+          chFeedVsMilk: 'ආහාර (kg) vs කිරි අස්වැන්න (L)',
+          breedRankTitle: 'එළු වර්ගය (Breed) අනුව කිරි අස්වැන්න',
+          accInc: 'මුළු ආදායම',
+          accExp: 'මුළු වියදම',
+          accNet: 'ශුද්ධ ලාභය / අලාභය',
+          addTxTitle: 'නව ගනුදෙනුවක් ඇතුළත් කිරීම',
+          lblTxType: 'වර්ගය',
+          tyIncome: 'ආදායම (Income)',
+          tyExpense: 'වියදම (Expense)',
+          lblTxCat: 'කාණ්ඩය',
+          cMilkSale: 'එළු කිරි විකුණුම්',
+          cMeatSale: 'මස් / එළු විකුණුම්',
+          cBreedSale: 'අභිජනන පැටවුන් විකුණුම්',
+          cFeed: 'ආහාර සහ තණකොළ',
+          cMed: 'බෙහෙත් සහ පශු වෛද්‍ය',
+          cShelter: 'කූඩු නඩත්තු සහ ශ්‍රමය',
+          lblAmount: 'මුදල (Rs.) *',
+          lblDesc: 'විස්තරය *',
+          btnSaveTx: 'ගනුදෙනුව සුරකින්න',
+          chExpCat: 'කාණ්ඩ අනුව වියදම්',
+          ledgerHeading: 'ගොවිපළ ගිණුම් ලේඛනය',
+          thType: 'වර්ගය',
+          thCat: 'කාණ්ඩය',
+          thDesc: 'විස්තරය',
+          thAmount: 'මුදල (Rs.)',
+          addRiskTitle: 'නව අවදානමක් සටහන් කිරීම',
+          lblRiskName: 'අවදානමේ නම *',
+          lblRiskCat: 'අවදානම් කාණ්ඩය',
+          rcDis: 'රෝග සහ පරපෝෂිතයන්',
+          rcRain: 'වැසි / තෙතමනය / සීතල',
+          rcFeed: 'තණකොළ සහ ආහාර හිඟය',
+          rcInbreed: 'Inbreeding අවදානම',
+          rcShelter: 'කූඩු ආරක්ෂාව / සොරකම්',
+          lblLike: 'සම්භාවිතාව (Likelihood 1-5)',
+          lblImp: 'බලපෑම (Impact 1-5)',
+          lblRiskSt: 'තත්ත්වය',
+          rsOpen: 'විවෘත (Open)',
+          rsMon: 'අධීක්ෂණය (Monitoring)',
+          rsMit: 'පාලනය කර ඇත (Mitigated)',
+          lblMitPlan: 'වැළැක්වීමේ සහ පාලන සැලැස්ම (Mitigation Plan) *',
+          btnSaveRisk: 'අවදානම සුරකින්න',
+          riskListTitle: 'එළු ගොවිපළ අවදානම් ලේඛනය',
+          thRisk: 'අවදානම',
+          thScore: 'ලකුණු',
+          thLevel: 'මට්ටම',
+          thMit: 'පාලන සැලැස්ම',
+          wholeHerd: 'සමස්ත රංචුව (Whole Herd)',
+          savedToast: 'සාර්ථකව සුරකින ලදී!',
+          deletedToast: 'වාර්තාව මකා දමන ලදී.',
+          backupToast: 'JSON උපස්ථය බාගත විය.',
+          restoreToast: 'දත්ත සාර්ථකව ප්‍රතිසාධනය විය!',
+          noAlertMsg: 'දැනට හදිසි අභිජනන, රෝග හෝ අවදානම් ඇඟවීම් නොමැත.'
+        },
+
+        ta: {
+          appTitle: 'ஆட்டுப் பண்ணை மேலாண்மை',
+          appSub: 'Dairy • Meat • Breeding',
+          navDash: 'முகப்பு பலகை',
+          navGoats: 'ஆடுகள் & இனப்பெருக்கம்',
+          navHealth: 'நோய், அறிகுறி & மருந்து',
+          navReports: 'தினசரி & மாதாந்திர அறிக்கை',
+          navEff: 'உற்பத்தி திறன்',
+          navAcc: 'பண்ணை கணக்கியல்',
+          navRisk: 'இடர் மேலாண்மை',
+          mDash: 'முகப்பு',
+          mGoats: 'ஆடுகள்',
+          mHealth: 'மருந்து',
+          mRep: 'அறிக்கை',
+          mAcc: 'கணக்கு',
+          mRisk: 'இடர்',
+          exportJson: 'JSON காப்புப்பிரதி (Backup)',
+          importJson: 'தரவு மீட்டெடுப்பு (Restore)',
+          loadSample: 'மாதிரி தரவை ஏற்றுக',
+          clearAll: 'அனைத்து தரவையும் அழி',
+          modalTitle: 'தரவு காப்புப்பிரதி & அமைப்புகள்',
+          modalDesc: 'அனைத்து தரவும் இந்த சாதனத்தின் IndexedDB-ல் சேமிக்கப்படுகிறது. JSON Backup மூலம் பாதுகாக்கலாம்.',
+          kpiGoats: 'மொத்த ஆடுகள்',
+          kpiMilkMonth: 'இந்த மாத பால் உற்பத்தி',
+          kpiSickGoats: 'சிகிச்சையில் உள்ள ஆடுகள்',
+          kpiProfit: 'நிகர லாபம் / நட்டம்',
+          chDailyMilk: 'தினசரி பால் உற்பத்தி (கடந்த 7 நாட்கள்)',
+          chFinCompare: 'வருமானம் vs செலவு',
+          smartAlerts: 'குட்டி ஈனும் காலம், சுகாதார & இடர் எச்சரிக்கைகள்',
+          subRegistry: 'ஆடுகள் பட்டியல்',
+          subBreeding: 'இனப்பெருக்கம் & குட்டி (Kidding)',
+          subBreedGuide: 'ஆட்டு இன வழிகாட்டி',
+          addGoatTitle: 'புதிய ஆடு பதிவு',
+          editGoatTitle: 'ஆடு விவரம் திருத்துக',
+          lblTag: 'Tag ID *',
+          lblName: 'பெயர் *',
+          lblBreed: 'ஆட்டு இனம் (Breed)',
+          lblSex: 'பாலினம்',
+          sexDoe: 'பெண் ஆடு (Doe)',
+          sexBuck: 'கிடா / ஆண் (Buck)',
+          sexKid: 'குட்டி (Kid)',
+          lblPurpose: 'முக்கிய நோக்கம்',
+          purDairy: 'பால் (Dairy)',
+          purMeat: 'இறைச்சி (Meat)',
+          purBreeding: 'இனப்பெருக்கம் (Breeding)',
+          purDual: 'பால் & இறைச்சி (Dual)',
+          lblDob: 'பிறந்த / வாங்கிய தேதி',
+          lblWeightKg: 'எடை (kg)',
+          lblDamSire: 'தாய் / தந்தை Tag ID',
+          lblGoatStatus: 'நிலை',
+          gsLactating: 'பால் கறக்கும் (Lactating)',
+          gsPregnant: 'சினை (Pregnant)',
+          gsActive: 'செயலில் (Active)',
+          gsDry: 'பால் வற்றிய (Dry)',
+          gsSick: 'நோயுற்றது (Sick)',
+          gsSold: 'விற்கப்பட்டது (Sold)',
+          btnSaveGoat: 'ஆட்டை சேமி',
+          btnCancel: 'ரத்து செய்',
+          goatListTitle: 'பதிவு செய்யப்பட்ட ஆடுகள்',
+          allPurposes: 'அனைத்து நோக்கங்கள்',
+          thTag: 'Tag ID',
+          thName: 'பெயர்',
+          thBreed: 'இனம்',
+          thSexPurpose: 'பாலினம் / நோக்கம்',
+          thWeight: 'எடை (kg)',
+          thPedigree: 'தாய் / தந்தை',
+          thStatus: 'நிலை',
+          thActions: 'செயல்கள்',
+          addBreedingTitle: 'புதிய இனப்பெருக்க / சேர்க்கை பதிவு',
+          lblDoeTag: 'பெண் ஆடு (Doe Tag) *',
+          lblBuckTag: 'ஆண் கிடா (Buck Tag) *',
+          lblMatingDate: 'சேர்க்கை தேதி (Mating Date) *',
+          lblGestDays: 'சினை காலம் (நாட்கள் - 150)',
+          lblBreedStatus: 'நிலை',
+          bsPregnant: 'சினை (Pregnant)',
+          bsKidded: 'குட்டி ஈன்றுள்ளது (Kidded)',
+          bsRepeat: 'மீண்டும் சேர்க்க வேண்டும்',
+          lblKidsOutcome: 'குட்டிகள் விவரம் / குறிப்பு',
+          btnSaveBreeding: 'இனப்பெருக்க பதிவை சேமி',
+          breedingLogTitle: 'இனப்பெருக்க & குட்டி ஈனும் பதிவேடு',
+          thDoe: 'Doe',
+          thBuck: 'Buck',
+          thMating: 'சேர்க்கை தேதி',
+          thExpKidding: 'எதிர்பார்க்கப்படும் தேதி (+150d)',
+          thOutcome: 'குட்டிகள் / குறிப்பு',
+          breedGuideHeading: 'முக்கிய ஆட்டு இனங்கள் & குணங்கள்',
+          addHealthTitle: 'புதிய நோய் & சிகிச்சை பதிவு',
+          lblGoatRef: 'ஆடு (Tag ID / பெயர்) *',
+          lblOnsetDate: 'நோய் கண்டறியப்பட்ட தேதி *',
+          lblDiseaseCat: 'நோய் வகை',
+          dcResp: 'சுவாசம் / நிமோனியா',
+          dcDigest: 'செரிமானம் / வயிற்று உப்புசம் / பேதி',
+          dcPara: 'புழு / ஒட்டுண்ணி நோய்',
+          dcHoof: 'குளம்பு நோய் (Foot Rot)',
+          dcMast: 'மடி நோய் (Mastitis)',
+          dcInj: 'காயம் / புண்',
+          dcRepro: 'குட்டி ஈனும் சிக்கல்',
+          lblSeverity: 'தீவிரம்',
+          sevLow: 'குறைவு (Low)',
+          sevMed: 'நடுத்தரம் (Medium)',
+          sevHigh: 'அதிகம் (High)',
+          sevCrit: 'மிகத் தீவிரம் (Critical)',
+          lblSymptoms: 'நோய் அறிகுறிகள் *',
+          lblMedication: 'வழங்கப்பட்ட மருந்து / சிகிச்சை *',
+          lblWithdrawalDays: 'மருந்து தங்கு காலம் (நாட்கள்)',
+          lblFollowUp: 'அடுத்த பரிசோதனை / மருந்து தேதி',
+          lblMedCost: 'சிகிச்சை செலவு (Rs.)',
+          lblCaseStatus: 'சிகிச்சை நிலை',
+          hsActive: 'சிகிச்சையில் (Active)',
+          hsRecov: 'குணமாகி வருகிறது (Recovering)',
+          hsCured: 'முழுமையாக குணமானது (Recovered)',
+          chkLogExpense: 'இந்த சிகிச்சை செலவை பண்ணை கணக்கு (Expenses) பதிவில் சேர்க்கவும்',
+          btnSaveHealth: 'நோய் & சிகிச்சை பதிவை சேமி',
+          healthLogTitle: 'நோய், அறிகுறி & மருந்து பதிவேடு',
+          allStatuses: 'அனைத்து நிலைகள்',
+          thDate: 'தேதி',
+          thGoat: 'ஆடு',
+          thDiseaseSym: 'நோய் & அறிகுறி',
+          thMed: 'மருந்து / சிகிச்சை',
+          thWithdraw: 'Withdrawal',
+          thCost: 'செலவு',
+          dailyLogHeading: 'தினசரி பால், எடை & தீவன பதிவு',
+          lblGoatOrHerd: 'ஆடு / மந்தை',
+          lblMilkL: 'பால் மகசூல் (Liters)',
+          lblWeightMeas: 'எடை அளவீடு (kg)',
+          lblFeedKg: 'தீவனம் / தழை (kg) *',
+          lblRepNotes: 'குறிப்புகள்',
+          btnAddRep: 'தினசரி பதிவை சேர்',
+          monthlyRepHeading: 'மாதாந்திர சுருக்க அறிக்கை',
+          btnCsv: 'CSV பதிவிறக்கு',
+          btnPrint: 'அச்சிடு',
+          mMilkTotal: 'மாத மொத்த பால்',
+          mAvgMilk: 'தினசரி சராசரி பால்',
+          mFeedTotal: 'மொத்த தீவனம் (kg)',
+          mLatestWeight: 'சமீபத்திய எடை (kg)',
+          thMilk: 'பால் (L)',
+          thFeed: 'தீவனம் (kg)',
+          thNotes: 'குறிப்புகள்',
+          effRatio: '1kg தீவனத்திற்கு பால் (L/kg)',
+          effRatioSub: 'Milk Liters per kg Feed',
+          effPerGoat: 'ஒரு ஆட்டின் சராசரி பால்',
+          effPerGoatSub: 'Avg Daily Yield per Lactating Doe',
+          effMedBurden: 'மொத்த மருத்துவ செலவு',
+          effMedSub: 'Total Health & Medication Cost',
+          chFeedVsMilk: 'தீவனம் (kg) vs பால் மகசூல் (L)',
+          breedRankTitle: 'இனம் வாரியான பால் மகசூல்',
+          accInc: 'மொத்த வருமானம்',
+          accExp: 'மொத்த செலவு',
+          accNet: 'நிகர லாபம் / நட்டம்',
+          addTxTitle: 'புதிய பரிவர்த்தனை பதிவு',
+          lblTxType: 'வகை',
+          tyIncome: 'வருமானம் (Income)',
+          tyExpense: 'செலவு (Expense)',
+          lblTxCat: 'பிரிவு',
+          cMilkSale: 'ஆட்டுப் பால் விற்பனை',
+          cMeatSale: 'இறைச்சி / ஆடு விற்பனை',
+          cBreedSale: 'இனப்பெருக்க குட்டி விற்பனை',
+          cFeed: 'தீவனம் & தழை',
+          cMed: 'மருந்து & கால்நடை மருத்துவம்',
+          cShelter: 'கொட்டகை & கூலி',
+          lblAmount: 'தொகை (Rs.) *',
+          lblDesc: 'விவரம் *',
+          btnSaveTx: 'பரிவர்த்தனையை சேமி',
+          chExpCat: 'பிரிவு வாரியான செலவு',
+          ledgerHeading: 'பண்ணை கணக்கு பதிவேடு',
+          thType: 'வகை',
+          thCat: 'பிரிவு',
+          thDesc: 'விவரம்',
+          thAmount: 'தொகை (Rs.)',
+          addRiskTitle: 'புதிய இடர் பதிவு',
+          lblRiskName: 'இடர் பெயர் *',
+          lblRiskCat: 'இடர் பிரிவு',
+          rcDis: 'நோய் & ஒட்டுண்ணிகள்',
+          rcRain: 'மழை / ஈரப்பதம் / குளிர்',
+          rcFeed: 'தீவன & தழை பற்றாக்குறை',
+          rcInbreed: 'உள் இனப்பெருக்க இடர்',
+          rcShelter: 'கொட்டகை பாதுகாப்பு',
+          lblLike: 'நிகழ்தகவு (Likelihood 1-5)',
+          lblImp: 'பாதிப்பு (Impact 1-5)',
+          lblRiskSt: 'நிலை',
+          rsOpen: 'திறந்த நிலை (Open)',
+          rsMon: 'கண்காணிப்பு (Monitoring)',
+          rsMit: 'கட்டுப்படுத்தப்பட்டது (Mitigated)',
+          lblMitPlan: 'தடுப்பு & கட்டுப்பாட்டு திட்டம் *',
+          btnSaveRisk: 'இடரை சேமி',
+          riskListTitle: 'ஆட்டுப் பண்ணை இடர் பதிவேடு',
+          thRisk: 'இடர்',
+          thScore: 'மதிப்பெண்',
+          thLevel: 'நிலை',
+          thMit: 'கட்டுப்பாட்டு திட்டம்',
+          wholeHerd: 'முழு மந்தை (Whole Herd)',
+          savedToast: 'வெற்றிகரமாக சேமிக்கப்பட்டது!',
+          deletedToast: 'பதிவு நீக்கப்பட்டது.',
+          backupToast: 'JSON காப்புப்பிரதி பதிவிறக்கப்பட்டது.',
+          restoreToast: 'தரவு மீட்டெடுக்கப்பட்டது!',
+          noAlertMsg: 'தற்போது அவசர இனப்பெருக்க, நோய் அல்லது இடர் எச்சரிக்கைகள் இல்லை.'
+        },
+
+        en: {
+          appTitle: 'Goat Farm Management',
+          appSub: 'Dairy • Meat • Breeding',
+          navDash: 'Dashboard',
+          navGoats: 'Goats & Breeding',
+          navHealth: 'Illness & Medication',
+          navReports: 'Daily & Monthly Reports',
+          navEff: 'Production Efficiency',
+          navAcc: 'Farm Accounting',
+          navRisk: 'Risk Management',
+          mDash: 'Home',
+          mGoats: 'Goats',
+          mHealth: 'Health',
+          mRep: 'Reports',
+          mAcc: 'Accounts',
+          mRisk: 'Risks',
+          exportJson: 'JSON Backup (Export)',
+          importJson: 'Restore Backup (Import)',
+          loadSample: 'Load Sample Data',
+          clearAll: 'Clear All Data',
+          modalTitle: 'Data Backup & Settings',
+          modalDesc: 'All farm records are stored locally in IndexedDB on this device. Export JSON backups for safekeeping.',
+          kpiGoats: 'Total Goats',
+          kpiMilkMonth: 'Monthly Milk Yield',
+          kpiSickGoats: 'Active Illness Cases',
+          kpiProfit: 'Net Profit / Loss',
+          chDailyMilk: 'Daily Milk Yield (Last 7 Days)',
+          chFinCompare: 'Income vs Expense',
+          smartAlerts: 'Kidding, Health (Withdrawal) & Risk Alerts',
+          subRegistry: 'Goat Registry',
+          subBreeding: 'Breeding & Kidding',
+          subBreedGuide: 'Goat Breed Guide',
+          addGoatTitle: 'Register New Goat',
+          editGoatTitle: 'Edit Goat Record',
+          lblTag: 'Tag ID *',
+          lblName: 'Name *',
+          lblBreed: 'Breed',
+          lblSex: 'Sex',
+          sexDoe: 'Doe (Female)',
+          sexBuck: 'Buck (Male)',
+          sexKid: 'Kid',
+          lblPurpose: 'Primary Purpose',
+          purDairy: 'Dairy',
+          purMeat: 'Meat',
+          purBreeding: 'Breeding',
+          purDual: 'Dual (Milk & Meat)',
+          lblDob: 'Birth / Purchase Date',
+          lblWeightKg: 'Weight (kg)',
+          lblDamSire: 'Dam / Sire Tag ID',
+          lblGoatStatus: 'Status',
+          gsLactating: 'Lactating',
+          gsPregnant: 'Pregnant',
+          gsActive: 'Active / Growing',
+          gsDry: 'Dry',
+          gsSick: 'Sick',
+          gsSold: 'Sold',
+          btnSaveGoat: 'Save Goat',
+          btnCancel: 'Cancel',
+          goatListTitle: 'Registered Goats',
+          allPurposes: 'All Purposes',
+          thTag: 'Tag ID',
+          thName: 'Name',
+          thBreed: 'Breed',
+          thSexPurpose: 'Sex / Purpose',
+          thWeight: 'Weight (kg)',
+          thPedigree: 'Dam / Sire',
+          thStatus: 'Status',
+          thActions: 'Actions',
+          addBreedingTitle: 'Log Mating / Breeding Record',
+          lblDoeTag: 'Doe Tag ID *',
+          lblBuckTag: 'Buck Tag ID *',
+          lblMatingDate: 'Mating Date *',
+          lblGestDays: 'Gestation Days (Default 150)',
+          lblBreedStatus: 'Status',
+          bsPregnant: 'Pregnant',
+          bsKidded: 'Kidded',
+          bsRepeat: 'Repeat Mating',
+          lblKidsOutcome: 'Kids / Kidding Notes',
+          btnSaveBreeding: 'Save Breeding Record',
+          breedingLogTitle: 'Breeding & Kidding Schedule',
+          thDoe: 'Doe',
+          thBuck: 'Buck',
+          thMating: 'Mating Date',
+          thExpKidding: 'Expected Kidding (+150d)',
+          thOutcome: 'Kids / Notes',
+          breedGuideHeading: 'Goat Breeds Guide (Dairy, Meat & Breeding)',
+          addHealthTitle: 'Log Illness, Symptoms & Medication',
+          lblGoatRef: 'Goat (Tag ID / Name) *',
+          lblOnsetDate: 'Date Noticed *',
+          lblDiseaseCat: 'Disease Category',
+          dcResp: 'Respiratory / Pneumonia',
+          dcDigest: 'Digestive / Bloat / Scours',
+          dcPara: 'Parasites (Internal/External)',
+          dcHoof: 'Hoof / Foot Rot',
+          dcMast: 'Mastitis / Udder',
+          dcInj: 'Injury / Wound',
+          dcRepro: 'Kidding / Reproductive',
+          lblSeverity: 'Severity',
+          sevLow: 'Low',
+          sevMed: 'Medium',
+          sevHigh: 'High',
+          sevCrit: 'Critical',
+          lblSymptoms: 'Observed Symptoms *',
+          lblMedication: 'Medication / Treatment *',
+          lblWithdrawalDays: 'Withdrawal Days (Milk/Meat)',
+          lblFollowUp: 'Next Follow-up / Dose Date',
+          lblMedCost: 'Treatment Cost (Rs.)',
+          lblCaseStatus: 'Case Status',
+          hsActive: 'Active Treatment',
+          hsRecov: 'Recovering',
+          hsCured: 'Recovered',
+          chkLogExpense: 'Also record this treatment cost in Farm Accounting expenses',
+          btnSaveHealth: 'Save Illness & Treatment',
+          healthLogTitle: 'Illness, Symptoms & Medication Log',
+          allStatuses: 'All Statuses',
+          thDate: 'Date',
+          thGoat: 'Goat',
+          thDiseaseSym: 'Disease & Symptoms',
+          thMed: 'Medication',
+          thWithdraw: 'Withdrawal',
+          thCost: 'Cost',
+          dailyLogHeading: 'Log Daily Milk, Weight & Feed',
+          lblGoatOrHerd: 'Goat / Herd',
+          lblMilkL: 'Milk Yield (Liters)',
+          lblWeightMeas: 'Weight Measurement (kg)',
+          lblFeedKg: 'Feed / Fodder (kg) *',
+          lblRepNotes: 'Notes',
+          btnAddRep: 'Add Daily Log',
+          monthlyRepHeading: 'Monthly Summary Report',
+          btnCsv: 'Export CSV',
+          btnPrint: 'Print',
+          mMilkTotal: 'Monthly Milk',
+          mAvgMilk: 'Avg Daily Milk',
+          mFeedTotal: 'Total Feed (kg)',
+          mLatestWeight: 'Latest Weight (kg)',
+          thMilk: 'Milk (L)',
+          thFeed: 'Feed (kg)',
+          thNotes: 'Notes',
+          effRatio: 'Milk per kg Feed (L/kg)',
+          effRatioSub: 'Output efficiency per kg feed',
+          effPerGoat: 'Avg Yield per Lactating Doe',
+          effPerGoatSub: 'Daily average across lactating goats',
+          effMedBurden: 'Total Medication Cost',
+          effMedSub: 'Cumulative treatment expenditure',
+          chFeedVsMilk: 'Feed (kg) vs Milk Yield (L)',
+          breedRankTitle: 'Milk Output by Breed',
+          accInc: 'Total Income',
+          accExp: 'Total Expenses',
+          accNet: 'Net Profit / Loss',
+          addTxTitle: 'Record Transaction',
+          lblTxType: 'Type',
+          tyIncome: 'Income',
+          tyExpense: 'Expense',
+          lblTxCat: 'Category',
+          cMilkSale: 'Goat Milk Sales',
+          cMeatSale: 'Meat / Goat Sales',
+          cBreedSale: 'Breeding Stock Sales',
+          cFeed: 'Feed & Fodder',
+          cMed: 'Medicine & Vet',
+          cShelter: 'Shelter & Labor',
+          lblAmount: 'Amount (Rs.) *',
+          lblDesc: 'Description *',
+          btnSaveTx: 'Save Transaction',
+          chExpCat: 'Expenses by Category',
+          ledgerHeading: 'Farm Accounting Ledger',
+          thType: 'Type',
+          thCat: 'Category',
+          thDesc: 'Description',
+          thAmount: 'Amount (Rs.)',
+          addRiskTitle: 'Identify New Risk',
+          lblRiskName: 'Risk Title *',
+          lblRiskCat: 'Risk Category',
+          rcDis: 'Disease & Parasites',
+          rcRain: 'Rain / Moisture / Cold',
+          rcFeed: 'Fodder & Feed Shortage',
+          rcInbreed: 'Inbreeding Risk',
+          rcShelter: 'Shelter & Security',
+          lblLike: 'Likelihood (1-5)',
+          lblImp: 'Impact (1-5)',
+          lblRiskSt: 'Status',
+          rsOpen: 'Open',
+          rsMon: 'Monitoring',
+          rsMit: 'Mitigated',
+          lblMitPlan: 'Mitigation & Control Plan *',
+          btnSaveRisk: 'Save Risk',
+          riskListTitle: 'Goat Farm Risk Register',
+          thRisk: 'Risk',
+          thCat: 'Category',
+          thScore: 'Score',
+          thLevel: 'Severity',
+          thMit: 'Mitigation Plan',
+          wholeHerd: 'Whole Herd',
+          savedToast: 'Saved successfully!',
+          deletedToast: 'Record removed.',
+          backupToast: 'JSON backup downloaded.',
+          restoreToast: 'Data restored successfully!',
+          noAlertMsg: 'No urgent kidding, illness, or risk alerts right now.'
+        }
+      };
+
+      /* --------------------------------------------------------------------
+         3. INDEXEDDB + LOCALSTORAGE PERSISTENCE ENGINE
+         -------------------------------------------------------------------- */
+      const DB_NAME = 'GoatProDB_v1';
+      const STORES = ['goats', 'breeding', 'health', 'dailyLogs', 'transactions', 'risks'];
+      let db = null;
+
+      const state = {
+        lang: localStorage.getItem('goatpro_lang') || 'si',
+        theme: localStorage.getItem('goatpro_theme') || 'light',
+        tab: localStorage.getItem('goatpro_tab') || 'dashboard',
+        subtab: 'registry',
+        goats: [],
+        breeding: [],
+        health: [],
+        dailyLogs: [],
+        transactions: [],
+        risks: []
+      };
+
+      function openDB() {
+        return new Promise((resolve, reject) => {
+          const req = indexedDB.open(DB_NAME, 1);
+          req.onupgradeneeded = (e) => {
+            const database = e.target.result;
+            STORES.forEach((s) => {
+              if (!database.objectStoreNames.contains(s)) {
+                database.createObjectStore(s, { keyPath: 'id' });
+              }
+            });
+          };
+          req.onsuccess = (e) => {
+            db = e.target.result;
+            resolve(db);
+          };
+          req.onerror = (e) => reject(e.target.error);
+        });
+      }
+
+      function getAll(store) {
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(store, 'readonly');
+          const req = tx.objectStore(store).getAll();
+          req.onsuccess = () => resolve(req.result || []);
+          req.onerror = () => reject(req.error);
+        });
+      }
+
+      function putItem(store, item) {
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(store, 'readwrite');
+          const req = tx.objectStore(store).put(item);
+          req.onsuccess = () => resolve();
+          req.onerror = () => reject(req.error);
+        });
+      }
+
+      function delItem(store, id) {
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(store, 'readwrite');
+          const req = tx.objectStore(store).delete(id);
+          req.onsuccess = () => resolve();
+          req.onerror = () => reject(req.error);
+        });
+      }
+
+      function clearStore(store) {
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(store, 'readwrite');
+          const req = tx.objectStore(store).clear();
+          req.onsuccess = () => resolve();
+          req.onerror = () => reject(req.error);
+        });
+      }
+
+      async function reloadState() {
+        for (const s of STORES) {
+          state[s] = await getAll(s);
+        }
+      }
+
+      /* --------------------------------------------------------------------
+         4. DEMO DATA SEEDER (Dairy, Meat, Breeding, Illness & Risk)
+         -------------------------------------------------------------------- */
+      function daysAgoIso(n) {
+        const d = new Date();
+        d.setDate(d.getDate() - n);
+        return d.toISOString().split('T')[0];
+      }
+
+      function addDaysIso(isoStr, days) {
+        const d = new Date(isoStr + 'T00:00:00');
+        d.setDate(d.getDate() + Number(days));
+        return d.toISOString().split('T')[0];
+      }
+
+      async function seedDemoData() {
+        for (const s of STORES) await clearStore(s);
+
+        const goats = [
+          { id: 'g-1', tag: 'GT-001', name: 'සුදු මැණිකේ', breed: 'Saanen', sex: 'Doe', purpose: 'Dairy', dob: '2023-03-10', weight: 46, pedigree: 'Dam: GT-000, Sire: GT-B01', status: 'Lactating' },
+          { id: 'g-2', tag: 'GT-002', name: 'ජම්නා', breed: 'Jamnapari', sex: 'Doe', purpose: 'Dual', dob: '2022-08-15', weight: 52, pedigree: 'Dam: K-02, Sire: GT-B01', status: 'Pregnant' },
+          { id: 'g-3', tag: 'GT-003', name: 'බෝයර්-1', breed: 'Boer', sex: 'Kid', purpose: 'Meat', dob: '2026-04-02', weight: 34.5, pedigree: 'Dam: GT-002, Sire: BR-01', status: 'Active' },
+          { id: 'g-4', tag: 'GT-B01', name: 'රජා', breed: 'Beetal', sex: 'Buck', purpose: 'Breeding', dob: '2022-01-20', weight: 68, pedigree: 'Sire: BT-99', status: 'Active' }
+        ];
+
+        const breeding = [
+          {
+            id: 'br-1',
+            doe: 'GT-002',
+            buck: 'GT-B01',
+            matingDate: daysAgoIso(138),
+            gestDays: 150,
+            expectedKidding: addDaysIso(daysAgoIso(138), 150),
+            status: 'Pregnant',
+            outcome: 'පැටවුන් බිහි කිරීමට ආසන්නයි - වෙනම කූඩුවකට මාරු කරන්න'
+          }
+        ];
+
+        const health = [
+          {
+            id: 'hl-1',
+            goat: 'GT-001 - සුදු මැණිකේ',
+            date: daysAgoIso(1),
+            category: 'Respiratory / Pneumonia',
+            severity: 'High',
+            symptoms: 'උදෑසන සුළු කැස්ස සහ කිරි අස්වැන්න අඩුවීම',
+            medication: 'Oxytetracycline LA 2.5ml IM + Vitamin B-Complex',
+            withdrawalDays: 3,
+            followUp: addDaysIso(daysAgoIso(0), 2),
+            cost: 1850,
+            status: 'Active'
+          }
+        ];
+
+        const dailyLogs = [];
+        for (let i = 6; i >= 0; i--) {
+          dailyLogs.push({
+            id: `dl-${i}`,
+            date: daysAgoIso(i),
+            goat: 'GT-001',
+            milk: Number((2.2 + (i % 3) * 0.25).toFixed(2)),
+            weight: i === 0 ? 46.2 : 0,
+            feed: 4.5,
+            notes: 'කොළ තණකොළ + Concentrate'
+          });
+        }
+
+        const transactions = [
+          { id: 'tx-1', date: daysAgoIso(2), type: 'Income', category: 'Goat Milk Sales', amount: 14500, desc: 'එළු කිරි ලීටර් 29 විකුණුම' },
+          { id: 'tx-2', date: daysAgoIso(4), type: 'Expense', category: 'Feed & Fodder', amount: 5200, desc: 'සත්ව ආහාර සහ ඛනිජ ලවණ' },
+          { id: 'tx-3', date: daysAgoIso(1), type: 'Expense', category: 'Medicine & Vet', amount: 1850, desc: 'GT-001 ශ්වසන ප්‍රතිකාරය' }
+        ];
+
+        const risks = [
+          {
+            id: 'rk-1',
+            title: 'වැසි සමයේ Foot Rot සහ Pneumonia අවදානම',
+            category: 'Rain / Foot Rot / Cold',
+            likelihood: 4,
+            impact: 4,
+            status: 'Monitoring',
+            mitigation: 'කූඩුවේ බිම වියළිව තබා ගැනීම, සුළං බාධක යෙදීම සහ කුර පරීක්ෂාව.'
+          }
+        ];
+
+        for (const x of goats) await putItem('goats', x);
+        for (const x of breeding) await putItem('breeding', x);
+        for (const x of health) await putItem('health', x);
+        for (const x of dailyLogs) await putItem('dailyLogs', x);
+        for (const x of transactions) await putItem('transactions', x);
+        for (const x of risks) await putItem('risks', x);
+
+        localStorage.setItem('goatpro_seeded', '1');
+        await reloadState();
+      }
+
+      /* --------------------------------------------------------------------
+         5. TRANSLATION, THEME & NAVIGATION
+         -------------------------------------------------------------------- */
+      function t(key) {
+        return (DICT[state.lang] && DICT[state.lang][key]) || DICT.en[key] || key;
+      }
+
+      function formatRs(val) {
+        const n = Number(val) || 0;
+        return `Rs. ${n.toLocaleString('en-LK', { maximumFractionDigits: 0 })}`;
+      }
+
+      function applyI18n() {
+        document.documentElement.lang = state.lang;
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const k = el.getAttribute('data-i18n');
+          if (DICT[state.lang] && DICT[state.lang][k]) {
+            el.textContent = DICT[state.lang][k];
+          }
+        });
+        document.querySelectorAll('.lang-pill').forEach((btn) => {
+          btn.classList.toggle('active', btn.dataset.lang === state.lang);
+        });
+
+        const pageKeys = {
+          dashboard: 'navDash',
+          goats: 'navGoats',
+          health: 'navHealth',
+          reports: 'navReports',
+          efficiency: 'navEff',
+          accounting: 'navAcc',
+          risks: 'navRisk'
+        };
+        document.getElementById('activePageTitle').textContent = t(pageKeys[state.tab]);
+        renderAll();
+      }
+
+      function applyTheme() {
+        document.documentElement.setAttribute('data-theme', state.theme);
+        document.getElementById('btnTheme').textContent = state.theme === 'dark' ? '☀️' : '🌙';
+        renderCharts();
+      }
+
+      function switchTab(tab) {
+        state.tab = tab;
+        localStorage.setItem('goatpro_tab', tab);
+        document.querySelectorAll('.view-section').forEach((v) => {
+          v.classList.toggle('active', v.id === `view-${tab}`);
+        });
+        document.querySelectorAll('.nav-item-btn, .bottom-btn').forEach((b) => {
+          b.classList.toggle('active', b.dataset.tab === tab);
+        });
+        applyI18n();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function switchSubtab(sub) {
+        state.subtab = sub;
+        document.querySelectorAll('.subtab-btn').forEach((b) => {
+          b.classList.toggle('active', b.dataset.subtab === sub);
+        });
+        document.querySelectorAll('.subtab-panel').forEach((p) => {
+          p.style.display = p.id === `subtab-${sub}` ? 'block' : 'none';
+        });
+      }
+
+      function toast(msg) {
+        const stack = document.getElementById('toastStack');
+        const div = document.createElement('div');
+        div.className = 'toast-msg';
+        div.textContent = msg;
+        stack.appendChild(div);
+        setTimeout(() => div.remove(), 2800);
+      }
+
+      /* --------------------------------------------------------------------
+         6. RESPONSIVE HTML5 CANVAS CHARTS
+         -------------------------------------------------------------------- */
+      function setupCanvas(id) {
+        const canvas = document.getElementById(id);
+        if (!canvas) return null;
+        const rect = canvas.parentElement.getBoundingClientRect();
+        const w = Math.max(280, rect.width);
+        const h = Math.max(210, rect.height);
+        const dpr = window.devicePixelRatio || 1;
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        const ctx = canvas.getContext('2d');
+        ctx.scale(dpr, dpr);
+        return { ctx, w, h };
+      }
+
+      function drawSeriesChart(canvasId, labels, seriesList, kind = 'bar') {
+        const c = setupCanvas(canvasId);
+        if (!c) return;
+        const { ctx, w, h } = c;
+        const dark = state.theme === 'dark';
+        const txt = dark ? '#94a3b8' : '#475569';
+        const grid = dark ? '#1e293b' : '#e2e8f0';
+
+        ctx.clearRect(0, 0, w, h);
+        const pL = 46, pR = 16, pT = 28, pB = 34;
+        const cw = w - pL - pR;
+        const ch = h - pT - pB;
+
+        let maxY = 5;
+        seriesList.forEach((s) => s.values.forEach((v) => { if (v > maxY) maxY = v; }));
+        maxY = Math.ceil(maxY * 1.15);
+
+        ctx.font = '11px "Plus Jakarta Sans", sans-serif';
+        ctx.textAlign = 'right';
+        ctx.textBaseline = 'middle';
+        for (let i = 0; i <= 4; i++) {
+          const y = pT + ch - (ch * i) / 4;
+          ctx.strokeStyle = grid;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(pL, y);
+          ctx.lineTo(w - pR, y);
+          ctx.stroke();
+
+          ctx.fillStyle = txt;
+          ctx.fillText(Math.round((maxY / 4) * i).toString(), pL - 7, y);
+        }
+
+        if (!labels.length) return;
+        const stepW = cw / labels.length;
+
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'top';
+        labels.forEach((lbl, idx) => {
+          ctx.fillStyle = txt;
+          ctx.fillText(lbl, pL + stepW * idx + stepW / 2, pT + ch + 9);
+        });
+
+        let lx = pL;
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'top';
+        seriesList.forEach((s) => {
+          ctx.fillStyle = s.color;
+          ctx.fillRect(lx, 6, 11, 11);
+          ctx.fillStyle = txt;
+          ctx.fillText(s.label, lx + 15, 6);
+          lx += ctx.measureText(s.label).width + 32;
+        });
+
+        if (kind === 'line') {
+          seriesList.forEach((s) => {
+            ctx.strokeStyle = s.color;
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            s.values.forEach((v, i) => {
+              const x = pL + stepW * i + stepW / 2;
+              const y = pT + ch - (v / maxY) * ch;
+              if (i === 0) ctx.moveTo(x, y);
+              else ctx.lineTo(x, y);
+            });
+            ctx.stroke();
+
+            s.values.forEach((v, i) => {
+              const x = pL + stepW * i + stepW / 2;
+              const y = pT + ch - (v / maxY) * ch;
+              ctx.fillStyle = s.color;
+              ctx.beginPath();
+              ctx.arc(x, y, 4.5, 0, Math.PI * 2);
+              ctx.fill();
+            });
+          });
+        } else {
+          const n = seriesList.length;
+          const bw = Math.min(26, (stepW * 0.65) / n);
+          seriesList.forEach((s, sIdx) => {
+            ctx.fillStyle = s.color;
+            s.values.forEach((v, i) => {
+              const cx = pL + stepW * i + stepW / 2;
+              const off = (sIdx - (n - 1) / 2) * (bw + 4);
+              const bh = (v / maxY) * ch;
+              ctx.fillRect(cx + off - bw / 2, pT + ch - bh, bw, bh);
+            });
+          });
+        }
+      }
+
+      function drawDonut(canvasId, items) {
+        const c = setupCanvas(canvasId);
+        if (!c) return;
+        const { ctx, w, h } = c;
+        const dark = state.theme === 'dark';
+        const txt = dark ? '#cbd5e1' : '#334155';
+        ctx.clearRect(0, 0, w, h);
+
+        const sum = items.reduce((acc, x) => acc + x.value, 0);
+        if (sum <= 0) {
+          ctx.fillStyle = txt;
+          ctx.font = '12px "Plus Jakarta Sans", sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText('No expense breakdown', w / 2, h / 2);
+          return;
+        }
+
+        const cx = Math.min(w * 0.3, 120);
+        const cy = h / 2;
+        const rad = Math.min(cx - 14, cy - 14, 80);
+        let angle = -Math.PI / 2;
+
+        items.forEach((it) => {
+          const slice = (it.value / sum) * Math.PI * 2;
+          ctx.beginPath();
+          ctx.moveTo(cx, cy);
+          ctx.arc(cx, cy, rad, angle, angle + slice);
+          ctx.closePath();
+          ctx.fillStyle = it.color;
+          ctx.fill();
+          angle += slice;
+        });
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, rad * 0.55, 0, Math.PI * 2);
+        ctx.fillStyle = dark ? '#111827' : '#ffffff';
+        ctx.fill();
+
+        let ly = 24;
+        const lx = cx + rad + 22;
+        ctx.font = '12px "Plus Jakarta Sans", "Noto Sans Sinhala", sans-serif';
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'middle';
+        items.forEach((it) => {
+          if (ly > h - 14) return;
+          ctx.fillStyle = it.color;
+          ctx.fillRect(lx, ly - 5, 11, 11);
+          ctx.fillStyle = txt;
+          ctx.fillText(`${it.label} (${Math.round((it.value / sum) * 100)}%)`, lx + 16, ly);
+          ly += 24;
+        });
+      }
+
+      /* --------------------------------------------------------------------
+         7. RENDERERS FOR ALL MODULES
+         -------------------------------------------------------------------- */
+      function renderDashboard() {
+        const activeGoats = state.goats.filter((g) => g.status !== 'Sold');
+        document.getElementById('kpiGoatCount').textContent = activeGoats.length;
+        const milkers = activeGoats.filter((g) => g.purpose === 'Dairy' || g.purpose === 'Dual' || g.status === 'Lactating').length;
+        const meaters = activeGoats.filter((g) => g.purpose === 'Meat' || g.purpose === 'Dual').length;
+        document.getElementById('kpiGoatSub').textContent = `Milk/Dual: ${milkers} • Meat/Dual: ${meaters}`;
+
+        const month = new Date().toISOString().slice(0, 7);
+        const today = new Date().toISOString().split('T')[0];
+        const mMilk = state.dailyLogs
+          .filter((l) => l.date.startsWith(month))
+          .reduce((s, l) => s + Number(l.milk || 0), 0);
+        const tMilk = state.dailyLogs
+          .filter((l) => l.date === today)
+          .reduce((s, l) => s + Number(l.milk || 0), 0);
+        document.getElementById('kpiMilkMonthVal').textContent = `${mMilk.toFixed(1)} L`;
+        document.getElementById('kpiMilkTodaySub').textContent = `Today: ${tMilk.toFixed(1)} L`;
+
+        const activeSick = state.health.filter((h) => h.status !== 'Recovered');
+        document.getElementById('kpiSickVal').textContent = activeSick.length;
+        const pregCount = state.breeding.filter((b) => b.status === 'Pregnant').length;
+        document.getElementById('kpiPregnantSub').textContent = `Pregnant: ${pregCount}`;
+
+        const inc = state.transactions.filter((x) => x.type === 'Income').reduce((s, x) => s + Number(x.amount || 0), 0);
+        const exp = state.transactions.filter((x) => x.type === 'Expense').reduce((s, x) => s + Number(x.amount || 0), 0);
+        const net = inc - exp;
+        const pEl = document.getElementById('kpiProfitVal');
+        pEl.textContent = formatRs(net);
+        pEl.style.color = net >= 0 ? 'var(--emerald)' : 'var(--rose)';
+        document.getElementById('kpiCashFlowSub').textContent = `+${formatRs(inc)} / -${formatRs(exp)}`;
+
+        // Smart Alerts (Kidding, Health/Withdrawal, Risks)
+        const alertBox = document.getElementById('dashboardAlertsContainer');
+        alertBox.innerHTML = '';
+        const alerts = [];
+
+        state.breeding
+          .filter((b) => b.status === 'Pregnant')
+          .forEach((b) => {
+            alerts.push({
+              cls: 'breeding',
+              title: `🍼 ${b.doe} (Sire: ${b.buck}) — Expected Kidding: ${b.expectedKidding}`,
+              sub: b.outcome || 'Prepare kidding pen & mineral support'
+            });
+          });
+
+        activeSick.forEach((h) => {
+          const wdText = Number(h.withdrawalDays) > 0 ? ` • Withdrawal: ${h.withdrawalDays}d` : '';
+          const fuText = h.followUp ? ` • Follow-up: ${h.followUp}` : '';
+          alerts.push({
+            cls: 'urgent',
+            title: `🩺 ${h.goat} [${h.severity}] — ${h.category}${wdText}${fuText}`,
+            sub: `${h.symptoms} → ${h.medication}`
+          });
+        });
+
+        state.risks
+          .filter((r) => r.status !== 'Mitigated' && r.likelihood * r.impact >= 12)
+          .forEach((r) => {
+            alerts.push({
+              cls: 'urgent',
+              title: `⚠️ ${r.title} (Risk Score: ${r.likelihood * r.impact})`,
+              sub: r.mitigation
+            });
+          });
+
+        if (!alerts.length) {
+          alertBox.innerHTML = `<p style="color:var(--text-muted); font-size:0.88rem;">✅ ${t('noAlertMsg')}</p>`;
+        } else {
+          alerts.forEach((a) => {
+            const d = document.createElement('div');
+            d.className = `alert-row ${a.cls}`;
+            d.innerHTML = `<div><strong>${a.title}</strong><div style="font-size:0.82rem; color:var(--text-sub); margin-top:2px;">${a.sub}</div></div>`;
+            alertBox.appendChild(d);
+          });
+        }
+      }
+
+      function renderGoatsAndBreeding() {
+        const q = document.getElementById('searchGoat').value.toLowerCase();
+        const pur = document.getElementById('filterGoatPurpose').value;
+        const tbody = document.getElementById('tbodyGoats');
+        tbody.innerHTML = '';
+
+        state.goats
+          .filter((g) => {
+            const matchText =
+              g.tag.toLowerCase().includes(q) ||
+              g.name.toLowerCase().includes(q) ||
+              g.breed.toLowerCase().includes(q);
+            const matchPur = pur === 'ALL' || g.purpose === pur;
+            return matchText && matchPur;
+          })
+          .forEach((g) => {
+            let badge = 'pill-ok';
+            if (g.status === 'Sick') badge = 'pill-bad';
+            else if (g.status === 'Pregnant' || g.status === 'Dry') badge = 'pill-warn';
+            else if (g.status === 'Sold') badge = 'pill-mut';
+
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+              <td><strong>${g.tag}</strong></td>
+              <td>${g.name}</td>
+              <td><span class="pill pill-info">${g.breed}</span></td>
+              <td>${g.sex} / <strong>${g.purpose}</strong></td>
+              <td>${g.weight || '-'}</td>
+              <td style="font-size:0.8rem;">${g.pedigree || '-'}</td>
+              <td><span class="pill ${badge}">${g.status}</span></td>
+              <td style="white-space:nowrap;">
+                <button class="btn btn-secondary btn-sm" onclick="window.editGoat('${g.id}')">✏️</button>
+                <button class="btn btn-danger btn-sm" onclick="window.delRecord('goats', '${g.id}')">🗑️</button>
+              </td>
+            `;
+            tbody.appendChild(tr);
+          });
+
+        // Breeding table
+        const bBody = document.getElementById('tbodyBreeding');
+        bBody.innerHTML = '';
+        state.breeding.forEach((b) => {
+          const tr = document.createElement('tr');
+          tr.innerHTML = `
+            <td><strong>${b.doe}</strong></td>
+            <td>${b.buck}</td>
+            <td>${b.matingDate}</td>
+            <td><span class="pill pill-info">${b.expectedKidding}</span></td>
+            <td><span class="pill ${b.status === 'Pregnant' ? 'pill-warn' : 'pill-ok'}">${b.status}</span></td>
+            <td style="font-size:0.82rem;">${b.outcome || '-'}</td>
+            <td><button class="btn btn-danger btn-sm" onclick="window.delRecord('breeding', '${b.id}')">🗑️</button></td>
+          `;
+          bBody.appendChild(tr);
+        });
+
+        // Breed Guide Cards
+        const grid = document.getElementById('breedCardsGrid');
+        grid.innerHTML = '';
+        BREED_GUIDE.forEach((br) => {
+          const desc = state.lang === 'si' ? br.traitSi : state.lang === 'ta' ? br.traitTa : br.traitEn;
+          const card = document.createElement('div');
+          card.className = 'breed-card';
+          card.innerHTML = `
+            <div class="breed-top">
+              <span class="breed-name">🐐 ${br.name}</span>
+              <span class="pill pill-ok">${br.purpose}</span>
+            </div>
+            <div style="font-size:0.76rem; color:var(--text-muted); font-weight:600;">Origin: ${br.origin}</div>
+            <p class="breed-spec">${desc}</p>
+          `;
+          grid.appendChild(card);
+        });
+
+        // Populate Goat dropdowns in Health & Reports
+        const hSel = document.getElementById('healthGoatSelect');
+        const rSel = document.getElementById('repGoatSelect');
+        const prevH = hSel.value;
+        const prevR = rSel.value;
+
+        hSel.innerHTML = '';
+        rSel.innerHTML = `<option value="Whole Herd">${t('wholeHerd')}</option>`;
+
+        state.goats.forEach((g) => {
+          const label = `${g.tag} - ${g.name} (${g.breed})`;
+          const o1 = document.createElement('option');
+          o1.value = label;
+          o1.textContent = label;
+          hSel.appendChild(o1);
+
+          const o2 = document.createElement('option');
+          o2.value = g.tag;
+          o2.textContent = label;
+          rSel.appendChild(o2);
+        });
+
+        if (prevH) hSel.value = prevH;
+        if (prevR) rSel.value = prevR;
+      }
+
+      function renderHealth() {
+        const stFilter = document.getElementById('filterHealthStatus').value;
+        const tbody = document.getElementById('tbodyHealth');
+        tbody.innerHTML = '';
+
+        state.health
+          .filter((h) => stFilter === 'ALL' || h.status === stFilter)
+          .sort((a, b) => b.date.localeCompare(a.date))
+          .forEach((h) => {
+            let sevPill = 'pill-info';
+            if (h.severity === 'Critical' || h.severity === 'High') sevPill = 'pill-bad';
+            else if (h.severity === 'Medium') sevPill = 'pill-warn';
+
+            let stPill = 'pill-warn';
+            if (h.status === 'Recovered') stPill = 'pill-ok';
+            else if (h.status === 'Active') stPill = 'pill-bad';
+
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+              <td>${h.date}</td>
+              <td><strong>${h.goat}</strong></td>
+              <td>
+                <div><span class="pill ${sevPill}">${h.category} (${h.severity})</span></div>
+                <div style="font-size:0.82rem; margin-top:3px;">${h.symptoms}</div>
+              </td>
+              <td style="font-size:0.83rem;">
+                <div><strong>${h.medication}</strong></div>
+                ${h.followUp ? `<div style="font-size:0.75rem; color:var(--text-muted);">Follow-up: ${h.followUp}</div>` : ''}
+              </td>
+              <td>${h.withdrawalDays > 0 ? `<span class="pill pill-warn">${h.withdrawalDays}d</span>` : '-'}</td>
+              <td>${formatRs(h.cost)}</td>
+              <td><span class="pill ${stPill}">${h.status}</span></td>
+              <td><button class="btn btn-danger btn-sm" onclick="window.delRecord('health', '${h.id}')">🗑️</button></td>
+            `;
+            tbody.appendChild(tr);
+          });
+      }
+
+      function renderReports() {
+        const m = document.getElementById('repMonthSelect').value || new Date().toISOString().slice(0, 7);
+        const rows = state.dailyLogs
+          .filter((l) => l.date.startsWith(m))
+          .sort((a, b) => b.date.localeCompare(a.date));
+
+        const milkSum = rows.reduce((s, l) => s + Number(l.milk || 0), 0);
+        const feedSum = rows.reduce((s, l) => s + Number(l.feed || 0), 0);
+        const daysCount = new Set(rows.map((l) => l.date)).size || 1;
+        const weights = rows.map((l) => Number(l.weight || 0)).filter((w) => w > 0);
+        const latestW = weights.length ? weights[0] : '-';
+
+        document.getElementById('mMilkVal').textContent = `${milkSum.toFixed(1)} L`;
+        document.getElementById('mAvgMilkVal').textContent = `${(milkSum / daysCount).toFixed(1)} L`;
+        document.getElementById('mFeedVal').textContent = `${feedSum.toFixed(1)} kg`;
+        document.getElementById('mLatestWeightVal').textContent = latestW === '-' ? '- kg' : `${latestW} kg`;
+
+        const tbody = document.getElementById('tbodyDaily');
+        tbody.innerHTML = '';
+        rows.forEach((l) => {
+          const tr = document.createElement('tr');
+          tr.innerHTML = `
+            <td>${l.date}</td>
+            <td><strong>${l.goat}</strong></td>
+            <td><strong>${Number(l.milk || 0).toFixed(1)}</strong></td>
+            <td>${l.weight > 0 ? l.weight : '-'}</td>
+            <td>${Number(l.feed || 0).toFixed(1)}</td>
+            <td style="font-size:0.82rem;">${l.notes || '-'}</td>
+            <td class="no-print"><button class="btn btn-danger btn-sm" onclick="window.delRecord('dailyLogs', '${l.id}')">🗑️</button></td>
+          `;
+          tbody.appendChild(tr);
+        });
+      }
+
+      function renderEfficiency() {
+        const totalMilk = state.dailyLogs.reduce((s, l) => s + Number(l.milk || 0), 0);
+        const totalFeed = state.dailyLogs.reduce((s, l) => s + Number(l.feed || 0), 0);
+        const ratio = totalFeed > 0 ? totalMilk / totalFeed : 0;
+
+        const lactating = state.goats.filter((g) => g.status === 'Lactating').length || 1;
+        const uniqueDays = new Set(state.dailyLogs.map((l) => l.date)).size || 1;
+        const perGoat = totalMilk / uniqueDays / lactating;
+
+        const medCost = state.health.reduce((s, h) => s + Number(h.cost || 0), 0);
+
+        document.getElementById('effRatioVal').textContent = ratio.toFixed(2);
+        document.getElementById('effPerGoatVal').textContent = `${perGoat.toFixed(1)} L`;
+        document.getElementById('effMedCostVal').textContent = formatRs(medCost);
+      }
+
+      function renderAccounting() {
+        const inc = state.transactions.filter((x) => x.type === 'Income').reduce((s, x) => s + Number(x.amount || 0), 0);
+        const exp = state.transactions.filter((x) => x.type === 'Expense').reduce((s, x) => s + Number(x.amount || 0), 0);
+        const net = inc - exp;
+
+        document.getElementById('accIncVal').textContent = formatRs(inc);
+        document.getElementById('accExpVal').textContent = formatRs(exp);
+        const nEl = document.getElementById('accNetVal');
+        nEl.textContent = formatRs(net);
+        nEl.style.color = net >= 0 ? 'var(--emerald)' : 'var(--rose)';
+
+        const tbody = document.getElementById('tbodyTx');
+        tbody.innerHTML = '';
+        [...state.transactions]
+          .sort((a, b) => b.date.localeCompare(a.date))
+          .forEach((tx) => {
+            const isInc = tx.type === 'Income';
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+              <td>${tx.date}</td>
+              <td><span class="pill ${isInc ? 'pill-ok' : 'pill-bad'}">${tx.type}</span></td>
+              <td>${tx.category}</td>
+              <td>${tx.desc}</td>
+              <td style="font-weight:700; color:${isInc ? 'var(--emerald)' : 'var(--rose)'};">
+                ${isInc ? '+' : '-'}${formatRs(tx.amount)}
+              </td>
+              <td><button class="btn btn-danger btn-sm" onclick="window.delRecord('transactions', '${tx.id}')">🗑️</button></td>
+            `;
+            tbody.appendChild(tr);
+          });
+      }
+
+      function renderRisks() {
+        const tbody = document.getElementById('tbodyRisks');
+        tbody.innerHTML = '';
+        [...state.risks]
+          .sort((a, b) => b.likelihood * b.impact - a.likelihood * a.impact)
+          .forEach((r) => {
+            const sc = r.likelihood * r.impact;
+            let lvl = 'Low', pill = 'pill-ok';
+            if (sc >= 16) { lvl = 'Critical'; pill = 'pill-bad'; }
+            else if (sc >= 12) { lvl = 'High'; pill = 'pill-warn'; }
+            else if (sc >= 6) { lvl = 'Medium'; pill = 'pill-info'; }
+
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+              <td><strong>${r.title}</strong></td>
+              <td>${r.category}</td>
+              <td><strong>${sc}</strong> (${r.likelihood}×${r.impact})</td>
+              <td><span class="pill ${pill}">${lvl}</span></td>
+              <td style="font-size:0.82rem; max-width:250px;">${r.mitigation}</td>
+              <td><span class="pill pill-mut">${r.status}</span></td>
+              <td><button class="btn btn-danger btn-sm" onclick="window.delRecord('risks', '${r.id}')">🗑️</button></td>
+            `;
+            tbody.appendChild(tr);
+          });
+      }
+
+      function renderCharts() {
+        const last7 = [];
+        for (let i = 6; i >= 0; i--) last7.push(daysAgoIso(i));
+        const lbls = last7.map((d) => d.slice(5));
+
+        const milk7 = last7.map((d) =>
+          state.dailyLogs.filter((l) => l.date === d).reduce((s, l) => s + Number(l.milk || 0), 0)
+        );
+        const feed7 = last7.map((d) =>
+          state.dailyLogs.filter((l) => l.date === d).reduce((s, l) => s + Number(l.feed || 0), 0)
+        );
+
+        drawSeriesChart('chartDashMilk', lbls, [{ label: 'Milk (L)', values: milk7, color: '#10b981' }], 'line');
+
+        const inc = state.transactions.filter((x) => x.type === 'Income').reduce((s, x) => s + Number(x.amount || 0), 0);
+        const exp = state.transactions.filter((x) => x.type === 'Expense').reduce((s, x) => s + Number(x.amount || 0), 0);
+        drawSeriesChart(
+          'chartDashFin',
+          ['Total'],
+          [
+            { label: 'Income', values: [inc], color: '#059669' },
+            { label: 'Expense', values: [exp], color: '#e11d48' }
+          ],
+          'bar'
+        );
+
+        drawSeriesChart(
+          'chartEffFeedMilk',
+          lbls,
+          [
+            { label: 'Feed (kg)', values: feed7, color: '#d97706' },
+            { label: 'Milk (L)', values: milk7, color: '#0284c7' }
+          ],
+          'bar'
+        );
+
+        // Milk output grouped by Goat Breed
+        const breedMilk = {};
+        state.dailyLogs.forEach((l) => {
+          const g = state.goats.find((item) => item.tag === l.goat);
+          const bName = g ? g.breed : 'Herd';
+          breedMilk[bName] = (breedMilk[bName] || 0) + Number(l.milk || 0);
+        });
+        const bKeys = Object.keys(breedMilk);
+        drawSeriesChart(
+          'chartEffBreed',
+          bKeys.length ? bKeys : ['Saanen'],
+          [{ label: 'Milk (L)', values: bKeys.length ? bKeys.map((k) => breedMilk[k]) : [0], color: '#7c3aed' }],
+          'bar'
+        );
+
+        // Expense Donut
+        const palette = ['#059669', '#0284c7', '#d97706', '#e11d48', '#7c3aed', '#64748b'];
+        const byCat = {};
+        state.transactions
+          .filter((x) => x.type === 'Expense')
+          .forEach((x) => { byCat[x.category] = (byCat[x.category] || 0) + Number(x.amount || 0); });
+        const segs = Object.entries(byCat).map(([k, v], i) => ({
+          label: k,
+          value: v,
+          color: palette[i % palette.length]
+        }));
+        drawDonut('chartExpDonut', segs);
+      }
+
+      function renderAll() {
+        renderDashboard();
+        renderGoatsAndBreeding();
+        renderHealth();
+        renderReports();
+        renderEfficiency();
+        renderAccounting();
+        renderRisks();
+        renderCharts();
+      }
+
+      /* --------------------------------------------------------------------
+         8. GLOBAL ACTIONS, CSV & JSON BACKUP/RESTORE
+         -------------------------------------------------------------------- */
+      window.delRecord = async function (store, id) {
+        await delItem(store, id);
+        await reloadState();
+        renderAll();
+        toast(t('deletedToast'));
+      };
+
+      window.editGoat = function (id) {
+        const g = state.goats.find((x) => x.id === id);
+        if (!g) return;
+        document.getElementById('goatEditId').value = g.id;
+        document.getElementById('goatTag').value = g.tag;
+        document.getElementById('goatName').value = g.name;
+        document.getElementById('goatBreed').value = g.breed;
+        document.getElementById('goatSex').value = g.sex;
+        document.getElementById('goatPurpose').value = g.purpose;
+        document.getElementById('goatDob').value = g.dob || '';
+        document.getElementById('goatWeight').value = g.weight || '';
+        document.getElementById('goatPedigree').value = g.pedigree || '';
+        document.getElementById('goatStatus').value = g.status;
+        document.getElementById('goatFormTitle').textContent = t('editGoatTitle');
+        document.getElementById('btnCancelGoatEdit').style.display = 'inline-flex';
+        document.getElementById('formGoat').scrollIntoView({ behavior: 'smooth' });
+      };
+
+      function downloadCsv(filename, headers, rows) {
+        const content =
+          '\uFEFF' +
+          [headers.join(','), ...rows.map((r) => r.map((v) => `"${String(v ?? '').replace(/"/g, '""')}"`).join(','))].join('\n');
+        const blob = new Blob([content], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        a.click();
+        URL.revokeObjectURL(url);
+      }
+
+      function exportBackup() {
+        const payload = {
+          app: 'GoatPro ERP',
+          version: 1,
+          exportedAt: new Date().toISOString(),
+          data: {
+            goats: state.goats,
+            breeding: state.breeding,
+            health: state.health,
+            dailyLogs: state.dailyLogs,
+            transactions: state.transactions,
+            risks: state.risks
+          }
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `GoatPro_Backup_${new Date().toISOString().slice(0, 10)}.json`;
+        a.click();
+        URL.revokeObjectURL(url);
+        toast(t('backupToast'));
+      }
+
+      async function restoreBackup(file) {
+        if (!file) return;
+        const parsed = JSON.parse(await file.text());
+        if (!parsed.data) return;
+        for (const s of STORES) {
+          await clearStore(s);
+          for (const item of parsed.data[s] || []) {
+            await putItem(s, item);
+          }
+        }
+        await reloadState();
+        renderAll();
+        toast(t('restoreToast'));
+      }
+
+      /* --------------------------------------------------------------------
+         9. BOOTSTRAP & EVENT BINDINGS
+         -------------------------------------------------------------------- */
+      async function init() {
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('activeDateLine').textContent = new Date().toLocaleDateString('en-LK', {
+          weekday: 'long',
+          year: 'numeric',
+          month: 'short',
+          day: 'numeric'
+        });
+
+        document.getElementById('breedMatingDate').value = today;
+        document.getElementById('healthDate').value = today;
+        document.getElementById('repDate').value = today;
+        document.getElementById('txDate').value = today;
+        document.getElementById('repMonthSelect').value = today.slice(0, 7);
+
+        await openDB();
+        await reloadState();
+
+        if (!localStorage.getItem('goatpro_seeded') && state.goats.length === 0) {
+          await seedDemoData();
+        }
+
+        // Main Nav & Sub-tabs
+        document.querySelectorAll('.nav-item-btn, .bottom-btn').forEach((b) => {
+          b.addEventListener('click', () => switchTab(b.dataset.tab));
+        });
+        document.querySelectorAll('.subtab-btn').forEach((b) => {
+          b.addEventListener('click', () => switchSubtab(b.dataset.subtab));
+        });
+
+        // Language & Theme
+        document.querySelectorAll('.lang-pill').forEach((b) => {
+          b.addEventListener('click', () => {
+            state.lang = b.dataset.lang;
+            localStorage.setItem('goatpro_lang', state.lang);
+            applyI18n();
+          });
+        });
+
+        document.getElementById('btnTheme').addEventListener('click', () => {
+          state.theme = state.theme === 'dark' ? 'light' : 'dark';
+          localStorage.setItem('goatpro_theme', state.theme);
+          applyTheme();
+        });
+
+        // Goat Form
+        document.getElementById('formGoat').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const editId = document.getElementById('goatEditId').value;
+          await putItem('goats', {
+            id: editId || `g-${Date.now()}`,
+            tag: document.getElementById('goatTag').value.trim(),
+            name: document.getElementById('goatName').value.trim(),
+            breed: document.getElementById('goatBreed').value,
+            sex: document.getElementById('goatSex').value,
+            purpose: document.getElementById('goatPurpose').value,
+            dob: document.getElementById('goatDob').value,
+            weight: Number(document.getElementById('goatWeight').value || 0),
+            pedigree: document.getElementById('goatPedigree').value.trim(),
+            status: document.getElementById('goatStatus').value
+          });
+          e.target.reset();
+          document.getElementById('goatEditId').value = '';
+          document.getElementById('goatFormTitle').textContent = t('addGoatTitle');
+          document.getElementById('btnCancelGoatEdit').style.display = 'none';
+          await reloadState();
+          renderAll();
+          toast(t('savedToast'));
+        });
+
+        document.getElementById('btnCancelGoatEdit').addEventListener('click', () => {
+          document.getElementById('formGoat').reset();
+          document.getElementById('goatEditId').value = '';
+          document.getElementById('goatFormTitle').textContent = t('addGoatTitle');
+          document.getElementById('btnCancelGoatEdit').style.display = 'none';
+        });
+
+        document.getElementById('searchGoat').addEventListener('input', renderGoatsAndBreeding);
+        document.getElementById('filterGoatPurpose').addEventListener('change', renderGoatsAndBreeding);
+
+        // Breeding Form (Auto-calculates Expected Kidding Date)
+        document.getElementById('formBreeding').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const mating = document.getElementById('breedMatingDate').value;
+          const gest = Number(document.getElementById('breedGestDays').value || 150);
+          await putItem('breeding', {
+            id: `br-${Date.now()}`,
+            doe: document.getElementById('breedDoe').value.trim(),
+            buck: document.getElementById('breedBuck').value.trim(),
+            matingDate: mating,
+            gestDays: gest,
+            expectedKidding: addDaysIso(mating, gest),
+            status: document.getElementById('breedStatus').value,
+            outcome: document.getElementById('breedOutcome').value.trim()
+          });
+          e.target.reset();
+          document.getElementById('breedMatingDate').value = today;
+          document.getElementById('breedGestDays').value = 150;
+          await reloadState();
+          renderAll();
+          toast(t('savedToast'));
+        });
+
+        // Health / Illness / Medication Form
+        document.getElementById('formHealth').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const goatLabel = document.getElementById('healthGoatSelect').value || 'Herd';
+          const dateVal = document.getElementById('healthDate').value;
+          const costVal = Number(document.getElementById('healthCost').value || 0);
+          const medVal = document.getElementById('healthMed').value.trim();
+
+          await putItem('health', {
+            id: `hl-${Date.now()}`,
+            goat: goatLabel,
+            date: dateVal,
+            category: document.getElementById('healthCategory').value,
+            severity: document.getElementById('healthSeverity').value,
+            symptoms: document.getElementById('healthSymptoms').value.trim(),
+            medication: medVal,
+            withdrawalDays: Number(document.getElementById('healthWithdrawal').value || 0),
+            followUp: document.getElementById('healthFollowUp').value,
+            cost: costVal,
+            status: document.getElementById('healthStatus').value
+          });
+
+          if (document.getElementById('healthLogToAccounting').checked && costVal > 0) {
+            await putItem('transactions', {
+              id: `tx-hl-${Date.now()}`,
+              date: dateVal,
+              type: 'Expense',
+              category: 'Medicine & Vet',
+              amount: costVal,
+              desc: `${goatLabel}: ${medVal}`
+            });
+          }
+
+          e.target.reset();
+          document.getElementById('healthDate').value = today;
+          document.getElementById('healthWithdrawal').value = 0;
+          document.getElementById('healthCost').value = 0;
+          document.getElementById('healthLogToAccounting').checked = true;
+          await reloadState();
+          renderAll();
+          toast(t('savedToast'));
+        });
+
+        document.getElementById('filterHealthStatus').addEventListener('change', renderHealth);
+
+        // Daily Reports Form
+        document.getElementById('formDaily').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          await putItem('dailyLogs', {
+            id: `dl-${Date.now()}`,
+            date: document.getElementById('repDate').value,
+            goat: document.getElementById('repGoatSelect').value,
+            milk: Number(document.getElementById('repMilk').value || 0),
+            weight: Number(document.getElementById('repWeight').value || 0),
+            feed: Number(document.getElementById('repFeed').value || 0),
+            notes: document.getElementById('repNotes').value.trim()
+          });
+          document.getElementById('repMilk').value = 0;
+          document.getElementById('repWeight').value = '';
+          document.getElementById('repNotes').value = '';
+          await reloadState();
+          renderAll();
+          toast(t('savedToast'));
+        });
+
+        document.getElementById('repMonthSelect').addEventListener('change', renderReports);
+
+        document.getElementById('btnRepCsv').addEventListener('click', () => {
+          const m = document.getElementById('repMonthSelect').value;
+          const rows = state.dailyLogs
+            .filter((l) => l.date.startsWith(m))
+            .map((l) => [l.date, l.goat, l.milk, l.weight, l.feed, l.notes]);
+          downloadCsv(`GoatPro_Report_${m}.csv`, ['Date', 'Goat', 'Milk(L)', 'Weight(kg)', 'Feed(kg)', 'Notes'], rows);
+        });
+
+        // Accounting Form
+        document.getElementById('formTx').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          await putItem('transactions', {
+            id: `tx-${Date.now()}`,
+            date: document.getElementById('txDate').value,
+            type: document.getElementById('txType').value,
+            category: document.getElementById('txCat').value,
+            amount: Number(document.getElementById('txAmount').value || 0),
+            desc: document.getElementById('txDesc').value.trim()
+          });
+          document.getElementById('txAmount').value = '';
+          document.getElementById('txDesc').value = '';
+          await reloadState();
+          renderAll();
+          toast(t('savedToast'));
+        });
+
+        document.getElementById('btnAccCsv').addEventListener('click', () => {
+          const rows = state.transactions.map((x) => [x.date, x.type, x.category, x.desc, x.amount]);
+          downloadCsv(`GoatPro_Accounts_${today}.csv`, ['Date', 'Type', 'Category', 'Description', 'Amount(Rs)'], rows);
+        });
+
+        // Risk Form
+        document.getElementById('formRisk').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          await putItem('risks', {
+            id: `rk-${Date.now()}`,
+            title: document.getElementById('riskTitle').value.trim(),
+            category: document.getElementById('riskCat').value,
+            likelihood: Number(document.getElementById('riskLike').value),
+            impact: Number(document.getElementById('riskImp').value),
+            status: document.getElementById('riskStatus').value,
+            mitigation: document.getElementById('riskMit').value.trim()
+          });
+          e.target.reset();
+          await reloadState();
+          renderAll();
+          toast(t('savedToast'));
+        });
+
+        // Backup Modal & Actions
+        const modal = document.getElementById('dataModal');
+        document.getElementById('btnOpenDataModal').addEventListener('click', () => modal.classList.add('open'));
+        document.getElementById('btnCloseModal').addEventListener('click', () => modal.classList.remove('open'));
+        modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
+
+        document.getElementById('btnExportJson').addEventListener('click', exportBackup);
+        document.getElementById('mBtnExport').addEventListener('click', exportBackup);
+
+        document.getElementById('inputRestoreJson').addEventListener('change', (e) => restoreBackup(e.target.files[0]));
+        document.getElementById('mInputRestore').addEventListener('change', async (e) => {
+          await restoreBackup(e.target.files[0]);
+          modal.classList.remove('open');
+        });
+
+        const loadDemoAction = async () => {
+          await seedDemoData();
+          renderAll();
+          toast(t('restoreToast'));
+          modal.classList.remove('open');
+        };
+        document.getElementById('btnSeedDemo').addEventListener('click', loadDemoAction);
+        document.getElementById('mBtnDemo').addEventListener('click', loadDemoAction);
+
+        document.getElementById('mBtnClear').addEventListener('click', async () => {
+          for (const s of STORES) await clearStore(s);
+          await reloadState();
+          renderAll();
+          toast(t('deletedToast'));
+          modal.classList.remove('open');
+        });
+
+        window.addEventListener('resize', renderCharts);
+
+        applyTheme();
+        switchTab(state.tab);
+      }
+
+      window.addEventListener('DOMContentLoaded', init);
+    })();
+  </script>
 </body>
 </html>
+```
